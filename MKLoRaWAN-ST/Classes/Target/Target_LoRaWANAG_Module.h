@@ -1,0 +1,25 @@
+//
+//  Target_LoRaWANAG_Module.h
+//  MKLoRaWAN-ST_Example
+//
+//  Created by aa on 2024/7/2.
+//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
+//
+
+#import <Foundation/Foundation.h>
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface Target_LoRaWANAG_Module : NSObject
+
+
+/// 扫描页面
+/// - Parameter params: @{@"deviceType":@"0"}
+- (UIViewController *)Action_LoRaWANAG_Module_ScanController:(NSDictionary *)params;
+
+/// 关于页面
+- (UIViewController *)Action_LoRaWANAG_Module_AboutController:(NSDictionary *)params;
+
+@end
+
+NS_ASSUME_NONNULL_END
