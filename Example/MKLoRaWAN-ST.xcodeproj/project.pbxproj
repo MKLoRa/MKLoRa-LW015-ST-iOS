@@ -58,7 +58,7 @@
 		71719F9E1E33DC2100824A3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		8DBCD1450EC137E953FD279D /* Pods-MKLoRaWAN-ST_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MKLoRaWAN-ST_Example.debug.xcconfig"; path = "Target Support Files/Pods-MKLoRaWAN-ST_Example/Pods-MKLoRaWAN-ST_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		98DEA2410BC0905D446F8697 /* Pods_MKLoRaWAN_ST_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MKLoRaWAN_ST_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		AE91FFC3CE33935C05171B8C /* MKLoRaWAN-ST.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = "MKLoRaWAN-ST.podspec"; path = "../MKLoRaWAN-ST.podspec"; sourceTree = "<group>"; };
+		AE91FFC3CE33935C05171B8C /* MKLoRaWAN-ST.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = "MKLoRaWAN-ST.podspec"; path = "../MKLoRaWAN-ST.podspec"; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */

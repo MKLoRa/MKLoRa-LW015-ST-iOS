@@ -30,7 +30,8 @@
 #import "MKAGBleSettingsController.h"
 
 @interface MKAGGeneralController ()<UITableViewDelegate,
-UITableViewDataSource>
+UITableViewDataSource,
+MKTextFieldCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
