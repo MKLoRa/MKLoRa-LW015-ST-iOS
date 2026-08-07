@@ -126,12 +126,14 @@ UITableViewDataSource>
 
 - (void)loadSection0Datas {
     MKAGSelftestCellModel *cellModel = [[MKAGSelftestCellModel alloc] init];
-    if ([self.dataModel.gps integerValue] == 0 && [self.dataModel.acceData integerValue] == 0 && [self.dataModel.flash integerValue] == 0) {
+    if ([self.dataModel.gps integerValue] == 0 && [self.dataModel.acceData integerValue] == 0 && [self.dataModel.flash integerValue] == 0 &&
+        [self.dataModel.th integerValue] == 0) {
         cellModel.value0 = @"0";
     }
-    cellModel.value1 = ([self.dataModel.gps integerValue] == 1 ? @"3" : @"");
+    cellModel.value1 = ([self.dataModel.flash integerValue] == 1 ? @"1" : @"");
     cellModel.value2 = ([self.dataModel.acceData integerValue] == 1 ? @"2" : @"");
-    cellModel.value3 = ([self.dataModel.flash integerValue] == 1 ? @"1" : @"");
+    cellModel.value3 = ([self.dataModel.gps integerValue] == 1 ? @"3" : @"");
+    cellModel.value4 = ([self.dataModel.th integerValue] == 1 ? @"4" : @"");
     
     [self.section0List addObject:cellModel];
 }

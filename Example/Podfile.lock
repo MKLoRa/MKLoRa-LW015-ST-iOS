@@ -672,27 +672,27 @@ PODS:
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MLInputDodger
-  - MKLoRaWAN-ST (0.1.0):
-    - MKLoRaWAN-ST/ConnectModule (= 0.1.0)
-    - MKLoRaWAN-ST/CTMediator (= 0.1.0)
-    - MKLoRaWAN-ST/DatabaseManager (= 0.1.0)
-    - MKLoRaWAN-ST/Expand (= 0.1.0)
-    - MKLoRaWAN-ST/Functions (= 0.1.0)
-    - MKLoRaWAN-ST/SDK (= 0.1.0)
-    - MKLoRaWAN-ST/Target (= 0.1.0)
-  - MKLoRaWAN-ST/ConnectModule (0.1.0):
+  - MKLoRaWAN-ST (0.0.1):
+    - MKLoRaWAN-ST/ConnectModule (= 0.0.1)
+    - MKLoRaWAN-ST/CTMediator (= 0.0.1)
+    - MKLoRaWAN-ST/DatabaseManager (= 0.0.1)
+    - MKLoRaWAN-ST/Expand (= 0.0.1)
+    - MKLoRaWAN-ST/Functions (= 0.0.1)
+    - MKLoRaWAN-ST/SDK (= 0.0.1)
+    - MKLoRaWAN-ST/Target (= 0.0.1)
+  - MKLoRaWAN-ST/ConnectModule (0.0.1):
     - MKBaseModuleLibrary
     - MKLoRaWAN-ST/SDK
-  - MKLoRaWAN-ST/CTMediator (0.1.0):
+  - MKLoRaWAN-ST/CTMediator (0.0.1):
     - CTMediator
     - MKBaseModuleLibrary
-  - MKLoRaWAN-ST/DatabaseManager (0.1.0):
+  - MKLoRaWAN-ST/DatabaseManager (0.0.1):
     - FMDB
     - MKBaseModuleLibrary
-  - MKLoRaWAN-ST/Expand (0.1.0):
+  - MKLoRaWAN-ST/Expand (0.0.1):
     - MKBaseModuleLibrary
     - MKCustomUIModule
-  - MKLoRaWAN-ST/Functions (0.1.0):
+  - MKLoRaWAN-ST/Functions (0.0.1):
     - HHTransition
     - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
@@ -704,9 +704,9 @@ PODS:
     - MKLoRaWAN-ST/Expand
     - MKLoRaWAN-ST/SDK
     - MLInputDodger
-  - MKLoRaWAN-ST/SDK (0.1.0):
+  - MKLoRaWAN-ST/SDK (0.0.1):
     - MKBaseBleModule
-  - MKLoRaWAN-ST/Target (0.1.0):
+  - MKLoRaWAN-ST/Target (0.0.1):
     - MKLoRaWAN-ST/Functions
   - MLInputDodger (1.5.2)
   - SSZipArchive (2.4.3)
@@ -752,7 +752,7 @@ SPEC CHECKSUMS:
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
   MKFilterPagesModule: ae233db0335512b5bd95aeed8fae1a1469d55347
-  MKLoRaWAN-ST: b0507a006fbba236d8a42fca572d4abbe6be821a
+  MKLoRaWAN-ST: 9085b77e4e5514cbe3fb77d7293463050f12aaac
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e

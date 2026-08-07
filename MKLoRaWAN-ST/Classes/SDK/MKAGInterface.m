@@ -1086,6 +1086,110 @@
                  failedBlock:failedBlock];
 }
 
++ (void)ag_readTiltDetectionStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltDetectionStatusOperation
+                     cmdFlag:@"06a1"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readIdleDetectionSampleRateWithSucBlock:(void (^)(id returnData))sucBlock
+                                       failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadIdleDetectionSampleRateOperation
+                     cmdFlag:@"06a2"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltDelayTimeWithSucBlock:(void (^)(id returnData))sucBlock
+                             failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltDelayTimeOperation
+                     cmdFlag:@"06a3"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltDetectionJudgeTimeoutWithSucBlock:(void (^)(id returnData))sucBlock
+                                         failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltDetectionJudgeTimeoutOperation
+                     cmdFlag:@"06a4"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltDetectionReportIntervalWithSucBlock:(void (^)(id returnData))sucBlock
+                                           failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltDetectionReportIntervalOperation
+                     cmdFlag:@"06a5"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readInitialXAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadInitialXAxisOperation
+                     cmdFlag:@"06a6"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readInitialYAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadInitialYAxisOperation
+                     cmdFlag:@"06a7"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readInitialZAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadInitialZAxisOperation
+                     cmdFlag:@"06a8"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltAngleThresholdXWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltAngleThresholdXOperation
+                     cmdFlag:@"06a9"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltAngleThresholdYWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltAngleThresholdYOperation
+                     cmdFlag:@"06aa"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltAngleThresholdZWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltAngleThresholdZOperation
+                     cmdFlag:@"06ab"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltAngleJudgeRelationshipWithSucBlock:(void (^)(id returnData))sucBlock
+                                          failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltAngleJudgeRelationshipOperation
+                     cmdFlag:@"06ac"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ag_readTiltWakeupConditionsWithSucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ag_taskReadTiltWakeupConditionsOperation
+                     cmdFlag:@"06ad"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
 #pragma mark ****************************************蓝牙定位参数************************************************
 + (void)ag_readOfflineFixStatusWithSucBlock:(void (^)(id returnData))sucBlock
                                 failedBlock:(void (^)(NSError *error))failedBlock {

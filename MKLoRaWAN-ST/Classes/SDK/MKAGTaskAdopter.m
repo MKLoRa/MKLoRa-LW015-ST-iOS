@@ -1089,6 +1089,91 @@ NSString *const mk_ag_contentKey = @"mk_ag_contentKey";
             @"interval":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
         };
         operationID = mk_ag_taskReadIdleDetectionTimeoutOperation;
+    }else if ([cmd isEqualToString:@"06a1"]) {
+        //读取倾斜检测开关
+        BOOL isOn = ([content isEqualToString:@"01"]);
+        resultDic = @{
+            @"isOn":@(isOn)
+        };
+        operationID = mk_ag_taskReadTiltDetectionStatusOperation;
+    }else if ([cmd isEqualToString:@"06a2"]) {
+        //读取倾斜检测功能下三轴采样率
+        resultDic = @{
+            @"sampleRate":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadIdleDetectionSampleRateOperation;
+    }else if ([cmd isEqualToString:@"06a3"]) {
+        //读取倾斜检测Delay时间
+        resultDic = @{
+            @"delayTime":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltDelayTimeOperation;
+    }else if ([cmd isEqualToString:@"06a4"]) {
+        //读取倾斜检测超时时间
+        resultDic = @{
+            @"timeout":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltDetectionJudgeTimeoutOperation;
+    }else if ([cmd isEqualToString:@"06a5"]) {
+        //读取倾斜检测数据包上报间隔
+        resultDic = @{
+            @"interval":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltDetectionReportIntervalOperation;
+    }else if ([cmd isEqualToString:@"06a6"]) {
+        //读取X轴初始面角度
+        NSNumber *axis = [MKBLEBaseSDKAdopter signedHexTurnString:content];
+        resultDic = @{
+            @"axis":[NSString stringWithFormat:@"%@",axis],
+        };
+        operationID = mk_ag_taskReadInitialXAxisOperation;
+    }else if ([cmd isEqualToString:@"06a7"]) {
+        //读取Y轴初始面角度
+        NSNumber *axis = [MKBLEBaseSDKAdopter signedHexTurnString:content];
+        resultDic = @{
+            @"axis":[NSString stringWithFormat:@"%@",axis],
+        };
+        operationID = mk_ag_taskReadInitialYAxisOperation;
+    }else if ([cmd isEqualToString:@"06a8"]) {
+        //读取Z轴初始面角度
+        NSNumber *axis = [MKBLEBaseSDKAdopter signedHexTurnString:content];
+        resultDic = @{
+            @"axis":[NSString stringWithFormat:@"%@",axis],
+        };
+        operationID = mk_ag_taskReadInitialZAxisOperation;
+    }else if ([cmd isEqualToString:@"06a9"]) {
+        //读取X轴偏移角度阈值
+        resultDic = @{
+            @"threshold":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltAngleThresholdXOperation;
+    }else if ([cmd isEqualToString:@"06aa"]) {
+        //读取Y轴偏移角度阈值
+        resultDic = @{
+            @"threshold":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltAngleThresholdYOperation;
+    }else if ([cmd isEqualToString:@"06ab"]) {
+        //读取Z轴偏移角度阈值
+        resultDic = @{
+            @"threshold":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltAngleThresholdZOperation;
+    }else if ([cmd isEqualToString:@"06ac"]) {
+        //读取倾斜检测阈值判定条件
+        resultDic = @{
+            @"relationship":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
+        };
+        operationID = mk_ag_taskReadTiltAngleJudgeRelationshipOperation;
+    }else if ([cmd isEqualToString:@"06ad"]) {
+        //读取倾斜唤醒条件
+        NSString *threshold = [MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, 2)];
+        NSString *duration = [MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(2, 2)];
+        resultDic = @{
+            @"threshold":threshold,
+            @"duration":duration,
+        };
+        operationID = mk_ag_taskReadTiltWakeupConditionsOperation;
     }else if ([cmd isEqualToString:@"0800"]) {
         //读取离线定位功能开关状态
         BOOL isOn = [content isEqualToString:@"01"];
@@ -1523,6 +1608,45 @@ NSString *const mk_ag_contentKey = @"mk_ag_contentKey";
     }else if ([cmd isEqualToString:@"0622"]) {
         //闲置状态清除
         operationID = mk_ag_taskConfigIdleStutasResetOperation;
+    }else if ([cmd isEqualToString:@"06a1"]) {
+        //配置倾斜检测开关
+        operationID = mk_ag_taskConfigTiltDetectionStatusOperation;
+    }else if ([cmd isEqualToString:@"06a2"]) {
+        //配置倾斜检测功能下三轴采样率
+        operationID = mk_ag_taskConfigIdleDetectionSampleRateOperation;
+    }else if ([cmd isEqualToString:@"06a3"]) {
+        //配置倾斜检测Delay时间
+        operationID = mk_ag_taskConfigTiltDelayTimeOperation;
+    }else if ([cmd isEqualToString:@"06a4"]) {
+        //配置倾斜检测超时时间
+        operationID = mk_ag_taskConfigTiltDetectionJudgeTimeoutOperation;
+    }else if ([cmd isEqualToString:@"06a5"]) {
+        //配置倾斜检测数据包上报间隔
+        operationID = mk_ag_taskConfigTiltDetectionReportIntervalOperation;
+    }else if ([cmd isEqualToString:@"06a6"]) {
+        //配置X轴初始面角度
+        operationID = mk_ag_taskConfigInitialXAxisOperation;
+    }else if ([cmd isEqualToString:@"06a7"]) {
+        //配置Y轴初始面角度
+        operationID = mk_ag_taskConfigInitialYAxisOperation;
+    }else if ([cmd isEqualToString:@"06a8"]) {
+        //配置Z轴初始面角度
+        operationID = mk_ag_taskConfigInitialZAxisOperation;
+    }else if ([cmd isEqualToString:@"06a9"]) {
+        //配置X轴偏移角度阈值
+        operationID = mk_ag_taskConfigTiltAngleThresholdXOperation;
+    }else if ([cmd isEqualToString:@"06aa"]) {
+        //配置Y轴偏移角度阈值
+        operationID = mk_ag_taskConfigTiltAngleThresholdYOperation;
+    }else if ([cmd isEqualToString:@"06ab"]) {
+        //配置Z轴偏移角度阈值
+        operationID = mk_ag_taskConfigTiltAngleThresholdZOperation;
+    }else if ([cmd isEqualToString:@"06ac"]) {
+        //配置倾斜检测阈值判定条件
+        operationID = mk_ag_taskConfigTiltAngleJudgeRelationshipOperation;
+    }else if ([cmd isEqualToString:@"06ad"]) {
+        //配置倾斜唤醒条件
+        operationID = mk_ag_taskConfigTiltWakeupConditionsOperation;
     }else if ([cmd isEqualToString:@"0800"]) {
         //配置离线定位功能开关
         operationID = mk_ag_taskConfigOfflineFixOperation;

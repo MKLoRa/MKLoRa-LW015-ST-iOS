@@ -11,6 +11,7 @@
 #import "Masonry.h"
 
 #import "MKMacroDefines.h"
+#import "NSString+MKAdd.h"
 
 #import "MKCustomUIAdopter.h"
 #import "MKSlider.h"
@@ -52,25 +53,28 @@
 
 - (void)layoutSubviews {
     [super layoutSubviews];
-    [self.msgLabel mas_makeConstraints:^(MASConstraintMaker *make) {
+    [self.msgLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(15.f);
         make.right.mas_equalTo(-15.f);
         make.top.mas_equalTo(10.f);
         make.height.mas_equalTo(MKFont(15.f).lineHeight);
     }];
-    [self.noteLabel mas_makeConstraints:^(MASConstraintMaker *make) {
+    CGSize noteSize = [NSString sizeWithText:self.noteLabel.text
+                                     andFont:self.noteLabel.font
+                                  andMaxSize:CGSizeMake(kViewWidth - 2 * 15.f, MAXFLOAT)];
+    [self.noteLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(15.f);
         make.right.mas_equalTo(-15.f);
         make.top.mas_equalTo(self.msgLabel.mas_bottom).mas_offset(5.f);
-        make.height.mas_equalTo(MKFont(13.f).lineHeight);
+        make.height.mas_equalTo(noteSize.height);
     }];
-    [self.slider mas_makeConstraints:^(MASConstraintMaker *make) {
+    [self.slider mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(15.f);
         make.right.mas_equalTo(self.valueLabel.mas_left).mas_offset(-5.f);
         make.top.mas_equalTo(self.noteLabel.mas_bottom).mas_offset(10.f);
         make.height.mas_equalTo(10.f);
     }];
-    [self.valueLabel mas_makeConstraints:^(MASConstraintMaker *make) {
+    [self.valueLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.right.mas_equalTo(-15.f);
         make.width.mas_equalTo(60.f);
         make.centerY.mas_equalTo(self.slider.mas_centerY);
@@ -87,32 +91,19 @@
 }
 
 #pragma mark - private method
-- (NSString *)txPowerValueText:(float)sliderValue{
-    if (sliderValue >=0 && sliderValue < 1) {
-        return @"-40dBm";
+- (NSString *)txPowerValueText:(float)sliderValue {
+    NSInteger index = (NSInteger)sliderValue;
+    NSArray *txPowerValues = @[
+        @"-46dBm", @"-40dBm", @"-28dBm", @"-22dBm", @"-20dBm", @"-18dBm",
+        @"-16dBm", @"-14dBm", @"-12dBm", @"-10dBm", @"-9dBm", @"-8dBm",
+        @"-7dBm", @"-6dBm", @"-5dBm", @"-4dBm", @"-3dBm", @"-2dBm",
+        @"-1dBm", @"0dBm", @"1dBm", @"2dBm", @"3dBm", @"4dBm",
+        @"5dBm", @"6dBm", @"7dBm", @"8dBm"
+    ];
+    if (index >= 0 && index < txPowerValues.count) {
+        return txPowerValues[index];
     }
-    if (sliderValue >= 1 && sliderValue < 2){
-        return @"-20dBm";
-    }
-    if (sliderValue >= 2 && sliderValue < 3){
-        return @"-16dBm";
-    }
-    if (sliderValue >= 3 && sliderValue < 4){
-        return @"-12dBm";
-    }
-    if (sliderValue >= 4 && sliderValue < 5){
-        return @"-8dBm";
-    }
-    if (sliderValue >= 5 && sliderValue < 6){
-        return @"-4dBm";
-    }
-    if (sliderValue >= 6 && sliderValue < 7){
-        return @"0dBm";
-    }
-    if (sliderValue >= 7 && sliderValue < 8) {
-        return @"3dBm";
-    }
-    return @"4dBm";
+    return @"0dBm";
 }
 
 #pragma mark - setter
@@ -144,7 +135,8 @@
         _noteLabel.font = MKFont(13.f);
         _noteLabel.textColor = RGBCOLOR(223, 223, 223);
         _noteLabel.textAlignment = NSTextAlignmentLeft;
-        _noteLabel.text = @"(-40,-20,-16,-12,-8,-4,0,+3,+4)";
+        _noteLabel.text = @"(-46,-40,-28,-22,-20,-18,-16,-14,-12,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8)";
+        _noteLabel.numberOfLines = 0;
     }
     return _noteLabel;
 }
@@ -152,9 +144,9 @@
 - (MKSlider *)slider {
     if (!_slider) {
         _slider = [[MKSlider alloc] init];
-        _slider.maximumValue = 8.0;
+        _slider.maximumValue = 27.0;
         _slider.minimumValue = 0.f;
-        _slider.value = 6.f;
+        _slider.value = 19.f; // 默认0dBm
         [_slider addTarget:self
                     action:@selector(txPowerSliderValueChanged)
           forControlEvents:UIControlEventValueChanged];

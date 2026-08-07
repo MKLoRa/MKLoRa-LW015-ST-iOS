@@ -33,6 +33,10 @@
             [self operationFailedBlockWithMsg:@"Read Motion Conditions Error" block:failedBlock];
             return;
         }
+        if (![self readTiltConditions]) {
+            [self operationFailedBlockWithMsg:@"Read Tilt Conditions Error" block:failedBlock];
+            return;
+        }
         
         moko_dispatch_main_safe(^{
             if (sucBlock) {
@@ -54,6 +58,10 @@
         }
         if (![self configMotionConditions]) {
             [self operationFailedBlockWithMsg:@"Config Motion Conditions Error" block:failedBlock];
+            return;
+        }
+        if (![self configTiltConditions]) {
+            [self operationFailedBlockWithMsg:@"Config Tilt Conditions Error" block:failedBlock];
             return;
         }
     
@@ -91,6 +99,7 @@
     dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
     return success;
 }
+
 - (BOOL)readMotionConditions {
     __block BOOL success = NO;
     [MKAGInterface ag_readThreeAxisMotionParametersWithSucBlock:^(id  _Nonnull returnData) {
@@ -108,6 +117,32 @@
 - (BOOL)configMotionConditions {
     __block BOOL success = NO;
     [MKAGInterface ag_configThreeAxisMotionParameters:[self.motionThreshold integerValue] duration:[self.motionDuration integerValue] sucBlock:^{
+        success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readTiltConditions {
+    __block BOOL success = NO;
+    [MKAGInterface ag_readTiltWakeupConditionsWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.tiltThreshold = returnData[@"result"][@"threshold"];
+        self.tiltDuration = returnData[@"result"][@"duration"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)configTiltConditions {
+    __block BOOL success = NO;
+    [MKAGInterface ag_configTiltWakeupConditions:[self.tiltThreshold integerValue] duration:[self.tiltDuration integerValue] sucBlock:^{
         success = YES;
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {

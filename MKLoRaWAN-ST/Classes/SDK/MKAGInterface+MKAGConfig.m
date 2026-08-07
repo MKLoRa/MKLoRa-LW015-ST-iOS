@@ -1778,6 +1778,190 @@ static NSInteger const maxDataLen = 100;
                    failedBlock:failedBlock];
 }
 
++ (void)ag_configTiltDetectionStatus:(BOOL)isOn
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *commandString = (isOn ? @"ed0106a10101" : @"ed0106a10100");
+    [self configDataWithTaskID:mk_ag_taskConfigTiltDetectionStatusOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configIdleDetectionSampleRate:(mk_ag_idleDetectionSampleRate)sampleRate
+                                sucBlock:(void (^)(void))sucBlock
+                             failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *value= [MKBLEBaseSDKAdopter fetchHexValue:sampleRate byteLen:1];
+    NSString *commandString = [@"ed0106a201" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigIdleDetectionSampleRateOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltDelayTime:(NSInteger)time
+                      sucBlock:(void (^)(void))sucBlock
+                   failedBlock:(void (^)(NSError *error))failedBlock {
+    if (time < 0 || time > 86400) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:time byteLen:4];
+    NSString *commandString = [@"ed0106a304" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltDelayTimeOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltDetectionJudgeTimeout:(NSInteger)timeout
+                                  sucBlock:(void (^)(void))sucBlock
+                               failedBlock:(void (^)(NSError *error))failedBlock {
+    if (timeout < 1 || timeout > 255) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:timeout byteLen:1];
+    NSString *commandString = [@"ed0106a401" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltDetectionJudgeTimeoutOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltDetectionReportInterval:(NSInteger)interval
+                                    sucBlock:(void (^)(void))sucBlock
+                                 failedBlock:(void (^)(NSError *error))failedBlock {
+    if (interval < 3 || interval > 65535) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:interval byteLen:2];
+    NSString *commandString = [@"ed0106a502" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltDetectionReportIntervalOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configInitialXAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock {
+    if (axis < -90 || axis > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter hexStringFromSignedNumber:axis];
+    NSString *commandString = [@"ed0106a601" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigInitialXAxisOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configInitialYAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock {
+    if (axis < -90 || axis > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter hexStringFromSignedNumber:axis];
+    NSString *commandString = [@"ed0106a701" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigInitialYAxisOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configInitialZAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock {
+    if (axis < -90 || axis > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter hexStringFromSignedNumber:axis];
+    NSString *commandString = [@"ed0106a801" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigInitialZAxisOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltAngleThresholdX:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock {
+    if (threshold < 0 || threshold > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:threshold byteLen:1];
+    NSString *commandString = [@"ed0106a901" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltAngleThresholdXOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltAngleThresholdY:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock {
+    if (threshold < 0 || threshold > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:threshold byteLen:1];
+    NSString *commandString = [@"ed0106aa01" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltAngleThresholdYOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltAngleThresholdZ:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock {
+    if (threshold < 0 || threshold > 90) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:threshold byteLen:1];
+    NSString *commandString = [@"ed0106ab01" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltAngleThresholdZOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltAngleJudgeRelationship:(mk_ag_tiltAngleJudgeRelationship)relationship
+                                   sucBlock:(void (^)(void))sucBlock
+                                failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *value = [MKBLEBaseSDKAdopter fetchHexValue:relationship byteLen:1];
+    NSString *commandString = [@"ed0106ac01" stringByAppendingString:value];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltAngleJudgeRelationshipOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ag_configTiltWakeupConditions:(NSInteger)threshold
+                             duration:(NSInteger)duration
+                             sucBlock:(void (^)(void))sucBlock
+                          failedBlock:(void (^)(NSError *error))failedBlock {
+    if (threshold < 1 || threshold > 20 || duration < 1 || duration > 10) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *thresholdString = [MKBLEBaseSDKAdopter fetchHexValue:threshold byteLen:1];
+    NSString *durationString = [MKBLEBaseSDKAdopter fetchHexValue:duration byteLen:1];
+    NSString *commandString = [NSString stringWithFormat:@"%@%@%@",@"ed0106ad02",thresholdString,durationString];
+    [self configDataWithTaskID:mk_ag_taskConfigTiltWakeupConditionsOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
 #pragma mark ****************************************蓝牙定位参数************************************************
 + (void)ag_configOfflineFix:(BOOL)isOn
                    sucBlock:(void (^)(void))sucBlock

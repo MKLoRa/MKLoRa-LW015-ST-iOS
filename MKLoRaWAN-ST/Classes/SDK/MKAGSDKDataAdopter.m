@@ -42,54 +42,149 @@
 
 + (NSString *)fetchTxPower:(mk_ag_txPower)txPower {
     switch (txPower) {
+        case mk_ag_txPower8dBm:
+            return @"08";
+        case mk_ag_txPower7dBm:
+            return @"07";
+        case mk_ag_txPower6dBm:
+            return @"06";
+        case mk_ag_txPower5dBm:
+            return @"05";
         case mk_ag_txPower4dBm:
             return @"04";
         case mk_ag_txPower3dBm:
             return @"03";
+        case mk_ag_txPower2dBm:
+            return @"02";
+        case mk_ag_txPower1dBm:
+            return @"01";
         case mk_ag_txPower0dBm:
             return @"00";
+        case mk_ag_txPowerNeg1dBm:
+            return @"ff";
+        case mk_ag_txPowerNeg2dBm:
+            return @"fe";
+        case mk_ag_txPowerNeg3dBm:
+            return @"fd";
         case mk_ag_txPowerNeg4dBm:
             return @"fc";
+        case mk_ag_txPowerNeg5dBm:
+            return @"fb";
+        case mk_ag_txPowerNeg6dBm:
+            return @"fa";
+        case mk_ag_txPowerNeg7dBm:
+            return @"f9";
         case mk_ag_txPowerNeg8dBm:
             return @"f8";
+        case mk_ag_txPowerNeg9dBm:
+            return @"f7";
+        case mk_ag_txPowerNeg10dBm:
+            return @"f6";
         case mk_ag_txPowerNeg12dBm:
             return @"f4";
+        case mk_ag_txPowerNeg14dBm:
+            return @"f2";
         case mk_ag_txPowerNeg16dBm:
             return @"f0";
+        case mk_ag_txPowerNeg18dBm:
+            return @"ee";
         case mk_ag_txPowerNeg20dBm:
             return @"ec";
+        case mk_ag_txPowerNeg22dBm:
+            return @"ea";
+        case mk_ag_txPowerNeg28dBm:
+            return @"e4";
         case mk_ag_txPowerNeg40dBm:
             return @"d8";
+        case mk_ag_txPowerNeg46dBm:
+            return @"d2";
     }
 }
 
 + (NSString *)fetchTxPowerValueString:(NSString *)content {
+    if ([content isEqualToString:@"08"]) {
+        return @"8dBm";
+    }
+    if ([content isEqualToString:@"07"]) {
+        return @"7dBm";
+    }
+    if ([content isEqualToString:@"06"]) {
+        return @"6dBm";
+    }
+    if ([content isEqualToString:@"05"]) {
+        return @"5dBm";
+    }
     if ([content isEqualToString:@"04"]) {
         return @"4dBm";
     }
     if ([content isEqualToString:@"03"]) {
         return @"3dBm";
     }
+    if ([content isEqualToString:@"02"]) {
+        return @"2dBm";
+    }
+    if ([content isEqualToString:@"01"]) {
+        return @"1dBm";
+    }
     if ([content isEqualToString:@"00"]) {
         return @"0dBm";
+    }
+    if ([content isEqualToString:@"ff"]) {
+        return @"-1dBm";
+    }
+    if ([content isEqualToString:@"fe"]) {
+        return @"-2dBm";
+    }
+    if ([content isEqualToString:@"fd"]) {
+        return @"-3dBm";
     }
     if ([content isEqualToString:@"fc"]) {
         return @"-4dBm";
     }
+    if ([content isEqualToString:@"fb"]) {
+        return @"-5dBm";
+    }
+    if ([content isEqualToString:@"fa"]) {
+        return @"-6dBm";
+    }
+    if ([content isEqualToString:@"f9"]) {
+        return @"-7dBm";
+    }
     if ([content isEqualToString:@"f8"]) {
         return @"-8dBm";
+    }
+    if ([content isEqualToString:@"f7"]) {
+        return @"-9dBm";
+    }
+    if ([content isEqualToString:@"f6"]) {
+        return @"-10dBm";
     }
     if ([content isEqualToString:@"f4"]) {
         return @"-12dBm";
     }
+    if ([content isEqualToString:@"f2"]) {
+        return @"-14dBm";
+    }
     if ([content isEqualToString:@"f0"]) {
         return @"-16dBm";
+    }
+    if ([content isEqualToString:@"ee"]) {
+        return @"-18dBm";
     }
     if ([content isEqualToString:@"ec"]) {
         return @"-20dBm";
     }
+    if ([content isEqualToString:@"ea"]) {
+        return @"-22dBm";
+    }
+    if ([content isEqualToString:@"e4"]) {
+        return @"-28dBm";
+    }
     if ([content isEqualToString:@"d8"]) {
         return @"-40dBm";
+    }
+    if ([content isEqualToString:@"d2"]) {
+        return @"-46dBm";
     }
     return @"0dBm";
 }

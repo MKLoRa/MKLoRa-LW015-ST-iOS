@@ -268,6 +268,19 @@ typedef NS_ENUM(NSInteger, mk_ag_taskOperationID) {
     mk_ag_taskReadShockTimeoutOperation,                    //读取震动次数判断间隔
     mk_ag_taskReadManDownDetectionOperation,                //读取闲置功能使能
     mk_ag_taskReadIdleDetectionTimeoutOperation,            //读取闲置超时时间
+    mk_ag_taskReadTiltDetectionStatusOperation,         //读取倾斜检测开关
+    mk_ag_taskReadIdleDetectionSampleRateOperation,         //读取倾斜检测功能下三轴采样率
+    mk_ag_taskReadTiltDelayTimeOperation,               //读取倾斜检测Delay时间
+    mk_ag_taskReadTiltDetectionJudgeTimeoutOperation,   //读取倾斜检测超时时间
+    mk_ag_taskReadTiltDetectionReportIntervalOperation, //读取倾斜检测数据包上报间隔
+    mk_ag_taskReadInitialXAxisOperation,                //读取X轴初始面角度
+    mk_ag_taskReadInitialYAxisOperation,                //读取Y轴初始面角度
+    mk_ag_taskReadInitialZAxisOperation,                //读取Z轴初始面角度
+    mk_ag_taskReadTiltAngleThresholdXOperation,         //读取X轴偏移角度阈值
+    mk_ag_taskReadTiltAngleThresholdYOperation,         //读取Y轴偏移角度阈值
+    mk_ag_taskReadTiltAngleThresholdZOperation,         //读取Z轴偏移角度阈值
+    mk_ag_taskReadTiltAngleJudgeRelationshipOperation,  //读取倾斜检测阈值判定条件
+    mk_ag_taskReadTiltWakeupConditionsOperation,        //读取倾斜唤醒条件
     
 #pragma mark - 设备LoRa参数配置
     mk_ag_taskConfigRegionOperation,                    //配置LoRaWAN的region
@@ -304,6 +317,19 @@ typedef NS_ENUM(NSInteger, mk_ag_taskOperationID) {
     mk_ag_taskConfigManDownDetectionStatusOperation,            //配置闲置功能使能
     mk_ag_taskConfigIdleDetectionTimeoutOperation,              //配置闲置超时时间
     mk_ag_taskConfigIdleStutasResetOperation,                   //闲置状态清除
+    mk_ag_taskConfigTiltDetectionStatusOperation,           //配置倾斜检测开关
+    mk_ag_taskConfigIdleDetectionSampleRateOperation,       //配置倾斜检测功能下三轴采样率
+    mk_ag_taskConfigTiltDelayTimeOperation,                 //配置倾斜检测Delay时间
+    mk_ag_taskConfigTiltDetectionJudgeTimeoutOperation,     //配置倾斜检测超时时间
+    mk_ag_taskConfigTiltDetectionReportIntervalOperation,   //配置倾斜检测数据包上报间隔
+    mk_ag_taskConfigInitialXAxisOperation,                  //配置X轴初始面角度
+    mk_ag_taskConfigInitialYAxisOperation,                  //配置Y轴初始面角度
+    mk_ag_taskConfigInitialZAxisOperation,                  //配置Z轴初始面角度
+    mk_ag_taskConfigTiltAngleThresholdXOperation,           //配置X轴偏移角度阈值
+    mk_ag_taskConfigTiltAngleThresholdYOperation,           //配置Y轴偏移角度阈值
+    mk_ag_taskConfigTiltAngleThresholdZOperation,           //配置Z轴偏移角度阈值
+    mk_ag_taskConfigTiltAngleJudgeRelationshipOperation,    //配置倾斜检测阈值判定条件
+    mk_ag_taskConfigTiltWakeupConditionsOperation,          //配置倾斜唤醒条件
     
 #pragma mark - 定位参数配置
     mk_ag_taskConfigOfflineFixOperation,                //配置离线定位功能开关状态

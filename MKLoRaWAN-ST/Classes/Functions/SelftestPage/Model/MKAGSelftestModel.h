@@ -12,6 +12,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKAGSelftestModel : NSObject
 
+@property (nonatomic, copy)NSString *th;
+
 @property (nonatomic, copy)NSString *gps;
 
 @property (nonatomic, copy)NSString *acceData;

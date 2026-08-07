@@ -1540,6 +1540,168 @@ NS_ASSUME_NONNULL_BEGIN
 + (void)ag_readIdleDetectionTimeoutWithSucBlock:(void (^)(id returnData))sucBlock
                                     failedBlock:(void (^)(NSError *error))failedBlock;
 
+/// Tilt Detection Status.
+/*
+ @{
+    @"isOn":@(YES)
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltDetectionStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Idle Detection Sample Rate.
+/*
+ @{
+    @"sampleRate":@"0"
+ }
+ @"0":1hz
+ @"1":10hz
+ @"2":25hz
+ @"3":50hz
+ @"4":100hz
+ @"5":200hz
+ @"6":400hz
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readIdleDetectionSampleRateWithSucBlock:(void (^)(id returnData))sucBlock
+                                       failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Delay time.
+/*
+ @{
+    @"delayTime":@"1"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltDelayTimeWithSucBlock:(void (^)(id returnData))sucBlock
+                             failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Detection Judge Timeout.
+/*
+ @{
+    @"timeout":@"1"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltDetectionJudgeTimeoutWithSucBlock:(void (^)(id returnData))sucBlock
+                                         failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Detection Report Interval.
+/*
+ @{
+    @"interval":@"3"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltDetectionReportIntervalWithSucBlock:(void (^)(id returnData))sucBlock
+                                           failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// X-axis for Initial Surface Configuration.
+/*
+ @{
+    @"axis":@"-5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readInitialXAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Y-axis for Initial Surface Configuration.
+/*
+ @{
+    @"axis":@"-5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readInitialYAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Z-axis for Initial Surface Configuration.
+/*
+ @{
+    @"axis":@"-5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readInitialZAxisWithSucBlock:(void (^)(id returnData))sucBlock
+                            failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// X-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/*
+ @{
+    @"threshold":@"5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltAngleThresholdXWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Y-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/*
+ @{
+    @"threshold":@"5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltAngleThresholdYWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Z-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/*
+ @{
+    @"threshold":@"5"
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltAngleThresholdZWithSucBlock:(void (^)(id returnData))sucBlock
+                                   failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Angle Judge Relationship.
+/*
+ @{
+    @"relationship":@"0"
+ }
+ @"0":X
+ @"1":Y
+ @"2":Z
+ @"3":X&Y
+ @"4":X&Z
+ @"5":Y&Z
+ @"6":X&Y&Z
+ @"7":X|Y
+ @"8":X|Z
+ @"9":Y|Z
+ @"10":X|Y|Z
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltAngleJudgeRelationshipWithSucBlock:(void (^)(id returnData))sucBlock
+                                          failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// tilt wake-up conditions.
+/*
+ @{
+     @"threshold":threshold,        //x 16mg
+     @"duration":duration,          //x 10ms
+ };
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_readTiltWakeupConditionsWithSucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError *error))failedBlock;
+
 #pragma mark ****************************************定位参数************************************************
 /// Whether to enable positioning when the device fails to connect to the Lorawan network.
 /*

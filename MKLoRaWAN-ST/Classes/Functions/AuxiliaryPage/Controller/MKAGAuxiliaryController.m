@@ -22,6 +22,7 @@
 #import "MKAGDownlinkController.h"
 #import "MKAGVibrationController.h"
 #import "MKAGManDownController.h"
+#import "MKAGTiltDetectionController.h"
 
 @interface MKAGAuxiliaryController ()<UITableViewDelegate,
 UITableViewDataSource>
@@ -68,6 +69,12 @@ UITableViewDataSource>
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
+    if (indexPath.section == 0 && indexPath.row == 3) {
+        //Tilt Detection
+        MKAGTiltDetectionController *vc = [[MKAGTiltDetectionController alloc] init];
+        [self.navigationController pushViewController:vc animated:YES];
+        return;
+    }
 }
 
 #pragma mark - UITableViewDataSource
@@ -101,6 +108,11 @@ UITableViewDataSource>
     cellModel3.showRightIcon = YES;
     cellModel3.leftMsg = @"ManDown Detection";
     [self.dataList addObject:cellModel3];
+    
+    MKNormalTextCellModel *cellModel4 = [[MKNormalTextCellModel alloc] init];
+    cellModel4.showRightIcon = YES;
+    cellModel4.leftMsg = @"Tilt Detection";
+    [self.dataList addObject:cellModel4];
     
     [self.tableView reloadData];
 }

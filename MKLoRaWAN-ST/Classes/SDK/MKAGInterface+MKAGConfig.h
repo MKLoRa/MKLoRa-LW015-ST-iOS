@@ -1029,6 +1029,112 @@ NS_ASSUME_NONNULL_BEGIN
 + (void)ag_configIdleStutasResetWithSucBlock:(void (^)(void))sucBlock
                                  failedBlock:(void (^)(NSError *error))failedBlock;
 
+/// Tilt Detection Status.
+/// @param isOn isOn
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltDetectionStatus:(BOOL)isOn
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Idle Detection Sample Rate.
+/// @param sampleRate sampleRate
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configIdleDetectionSampleRate:(mk_ag_idleDetectionSampleRate)sampleRate
+                                sucBlock:(void (^)(void))sucBlock
+                             failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Delay time.
+/// @param time 0~86400s
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltDelayTime:(NSInteger)time
+                      sucBlock:(void (^)(void))sucBlock
+                   failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Detection Judge Timeout.
+/// @param timeout 1~255s
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltDetectionJudgeTimeout:(NSInteger)timeout
+                                  sucBlock:(void (^)(void))sucBlock
+                               failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Detection Report Interval.
+/// @param interval 3~65535
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltDetectionReportInterval:(NSInteger)interval
+                                    sucBlock:(void (^)(void))sucBlock
+                                 failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// X-axis for Initial Surface Configuration.
+/// @param axis -90℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configInitialXAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Y-axis for Initial Surface Configuration.
+/// @param axis -90℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configInitialYAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Z-axis for Initial Surface Configuration.
+/// @param axis -90℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configInitialZAxis:(NSInteger)axis
+                     sucBlock:(void (^)(void))sucBlock
+                  failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// X-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/// @param threshold 0℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltAngleThresholdX:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Y-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/// @param threshold 0℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltAngleThresholdY:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Z-axis Tilt Angle Thresholds for Tilt Angle Configuration.
+/// @param threshold 0℃~90℃
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltAngleThresholdZ:(NSInteger)threshold
+                            sucBlock:(void (^)(void))sucBlock
+                         failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Tilt Angle Judge Relationship.
+/// @param relationship relationship
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltAngleJudgeRelationship:(mk_ag_tiltAngleJudgeRelationship)relationship
+                                   sucBlock:(void (^)(void))sucBlock
+                                failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Configure tilt wake-up conditions.
+/// @param threshold 1 x 16ms ~20 x 16ms
+/// @param duration 1 x 10ms ~ 10 x 10ms
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ag_configTiltWakeupConditions:(NSInteger)threshold
+                             duration:(NSInteger)duration
+                             sucBlock:(void (^)(void))sucBlock
+                          failedBlock:(void (^)(NSError *error))failedBlock;
+
 #pragma mark ****************************************定位参数************************************************
 ///  Whether to enable positioning when the device fails to connect to the Lorawan network.
 /// @param isOn isOn

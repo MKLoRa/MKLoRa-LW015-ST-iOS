@@ -270,35 +270,92 @@
 }
 
 - (NSInteger)fetchTxPowerValueString:(NSString *)txPower {
-    if ([txPower isEqualToString:@"-40dBm"]) {
+    if ([txPower isEqualToString:@"-46dBm"]) {
         return 0;
     }
-    if ([txPower isEqualToString:@"-20dBm"]) {
+    if ([txPower isEqualToString:@"-40dBm"]) {
         return 1;
     }
-    if ([txPower isEqualToString:@"-16dBm"]) {
+    if ([txPower isEqualToString:@"-28dBm"]) {
         return 2;
     }
-    if ([txPower isEqualToString:@"-12dBm"]) {
+    if ([txPower isEqualToString:@"-22dBm"]) {
         return 3;
     }
-    if ([txPower isEqualToString:@"-8dBm"]) {
+    if ([txPower isEqualToString:@"-20dBm"]) {
         return 4;
     }
-    if ([txPower isEqualToString:@"-4dBm"]) {
+    if ([txPower isEqualToString:@"-18dBm"]) {
         return 5;
     }
-    if ([txPower isEqualToString:@"0dBm"]) {
+    if ([txPower isEqualToString:@"-16dBm"]) {
         return 6;
     }
-    if ([txPower isEqualToString:@"3dBm"]) {
+    if ([txPower isEqualToString:@"-14dBm"]) {
         return 7;
     }
-    if ([txPower isEqualToString:@"4dBm"]) {
+    if ([txPower isEqualToString:@"-12dBm"]) {
         return 8;
     }
+    if ([txPower isEqualToString:@"-10dBm"]) {
+        return 9;
+    }
+    if ([txPower isEqualToString:@"-9dBm"]) {
+        return 10;
+    }
+    if ([txPower isEqualToString:@"-8dBm"]) {
+        return 11;
+    }
+    if ([txPower isEqualToString:@"-7dBm"]) {
+        return 12;
+    }
+    if ([txPower isEqualToString:@"-6dBm"]) {
+        return 13;
+    }
+    if ([txPower isEqualToString:@"-5dBm"]) {
+        return 14;
+    }
+    if ([txPower isEqualToString:@"-4dBm"]) {
+        return 15;
+    }
+    if ([txPower isEqualToString:@"-3dBm"]) {
+        return 16;
+    }
+    if ([txPower isEqualToString:@"-2dBm"]) {
+        return 17;
+    }
+    if ([txPower isEqualToString:@"-1dBm"]) {
+        return 18;
+    }
+    if ([txPower isEqualToString:@"0dBm"]) {
+        return 19;
+    }
+    if ([txPower isEqualToString:@"1dBm"]) {
+        return 20;
+    }
+    if ([txPower isEqualToString:@"2dBm"]) {
+        return 21;
+    }
+    if ([txPower isEqualToString:@"3dBm"]) {
+        return 22;
+    }
+    if ([txPower isEqualToString:@"4dBm"]) {
+        return 23;
+    }
+    if ([txPower isEqualToString:@"5dBm"]) {
+        return 24;
+    }
+    if ([txPower isEqualToString:@"6dBm"]) {
+        return 25;
+    }
+    if ([txPower isEqualToString:@"7dBm"]) {
+        return 26;
+    }
+    if ([txPower isEqualToString:@"8dBm"]) {
+        return 27;
+    }
     
-    return 5;
+    return 19; // 默认返回0dBm（索引19）
 }
 
 #pragma mark - getter

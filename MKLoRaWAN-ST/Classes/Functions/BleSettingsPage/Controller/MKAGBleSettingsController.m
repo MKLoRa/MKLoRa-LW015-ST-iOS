@@ -95,7 +95,7 @@ MKAGBroadcastTxPowerCellDelegate>
 #pragma mark - UITableViewDelegate
 - (CGFloat)tableView:(UITableView *)tableView heightForRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 1) {
-        return 85.f;
+        return 95.f;
     }
     return 44.f;
 }
@@ -239,15 +239,34 @@ MKAGBroadcastTxPowerCellDelegate>
 
 #pragma mark - MKAGBroadcastTxPowerCellDelegate
 /*
- 0,   //RadioTxPower:-40dBm
- 1,   //-20dBm
- 2,   //-16dBm
- 3,   //-12dBm
- 4,    //-8dBm
- 5,    //-4dBm
- 6,       //0dBm
- 7,       //3dBm
- 8,       //4dBm
+ 0,   //RadioTxPower:-46dBm
+ 1,   //-40dBm
+ 2,   //-28dBm
+ 3,   //-22dBm
+ 4,   //-20dBm
+ 5,   //-18dBm
+ 6,   //-16dBm
+ 7,   //-14dBm
+ 8,   //-12dBm
+ 9,   //-10dBm
+ 10,  //-9dBm
+ 11,  //-8dBm
+ 12,  //-7dBm
+ 13,  //-6dBm
+ 14,  //-5dBm
+ 15,  //-4dBm
+ 16,  //-3dBm
+ 17,  //-2dBm
+ 18,  //-1dBm
+ 19,  //0dBm
+ 20,  //1dBm
+ 21,  //2dBm
+ 22,  //3dBm
+ 23,  //4dBm
+ 24,  //5dBm
+ 25,  //6dBm
+ 26,  //7dBm
+ 27,  //8dBm
  */
 - (void)ag_txPowerValueChanged:(NSInteger)txPower {
     //Tx Power
@@ -433,7 +452,7 @@ MKAGBroadcastTxPowerCellDelegate>
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
         make.top.equalTo(self.view).offset(kTopBarHeight);
-        make.bottom.equalTo(self.view).offset(-(kSafeAreaHeight + 49));
+        make.bottom.equalTo(self.view).offset(-kSafeAreaHeight);
     }];
 }
 

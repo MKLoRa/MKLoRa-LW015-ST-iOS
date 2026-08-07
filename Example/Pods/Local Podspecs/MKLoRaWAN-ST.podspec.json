@@ -1,6 +1,6 @@
 {
   "name": "MKLoRaWAN-ST",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "summary": "A short description of MKLoRaWAN-ST.",
   "description": "TODO: Add long description of the pod here.",
   "homepage": "https://github.com/lovexiaoxia/MKLoRaWAN-ST",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/lovexiaoxia/MKLoRaWAN-ST.git",
-    "tag": "0.1.0"
+    "tag": "0.0.1"
   },
   "platforms": {
     "ios": "14.0"

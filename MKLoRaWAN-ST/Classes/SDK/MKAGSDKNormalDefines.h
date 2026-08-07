@@ -92,15 +92,34 @@ typedef NS_ENUM(NSInteger, mk_ag_loraWanMessageType) {
 };
 
 typedef NS_ENUM(NSInteger, mk_ag_txPower) {
-    mk_ag_txPowerNeg40dBm,   //RadioTxPower:-40dBm
-    mk_ag_txPowerNeg20dBm,   //-20dBm
-    mk_ag_txPowerNeg16dBm,   //-16dBm
-    mk_ag_txPowerNeg12dBm,   //-12dBm
-    mk_ag_txPowerNeg8dBm,    //-8dBm
-    mk_ag_txPowerNeg4dBm,    //-4dBm
-    mk_ag_txPower0dBm,       //0dBm
-    mk_ag_txPower3dBm,       //3dBm
-    mk_ag_txPower4dBm,       //4dBm
+    mk_ag_txPowerNeg46dBm,   // RadioTxPower: -46dBm  索引0
+    mk_ag_txPowerNeg40dBm,   // -40dBm  索引1
+    mk_ag_txPowerNeg28dBm,   // -28dBm  索引2
+    mk_ag_txPowerNeg22dBm,   // -22dBm  索引3
+    mk_ag_txPowerNeg20dBm,   // -20dBm  索引4
+    mk_ag_txPowerNeg18dBm,   // -18dBm  索引5
+    mk_ag_txPowerNeg16dBm,   // -16dBm  索引6
+    mk_ag_txPowerNeg14dBm,   // -14dBm  索引7
+    mk_ag_txPowerNeg12dBm,   // -12dBm  索引8
+    mk_ag_txPowerNeg10dBm,   // -10dBm  索引9
+    mk_ag_txPowerNeg9dBm,    // -9dBm   索引10
+    mk_ag_txPowerNeg8dBm,    // -8dBm   索引11
+    mk_ag_txPowerNeg7dBm,    // -7dBm   索引12
+    mk_ag_txPowerNeg6dBm,    // -6dBm   索引13
+    mk_ag_txPowerNeg5dBm,    // -5dBm   索引14
+    mk_ag_txPowerNeg4dBm,    // -4dBm   索引15
+    mk_ag_txPowerNeg3dBm,    // -3dBm   索引16
+    mk_ag_txPowerNeg2dBm,    // -2dBm   索引17
+    mk_ag_txPowerNeg1dBm,    // -1dBm   索引18
+    mk_ag_txPower0dBm,       // 0dBm    索引19
+    mk_ag_txPower1dBm,       // 1dBm    索引20
+    mk_ag_txPower2dBm,       // 2dBm    索引21
+    mk_ag_txPower3dBm,       // 3dBm    索引22
+    mk_ag_txPower4dBm,       // 4dBm    索引23
+    mk_ag_txPower5dBm,       // 5dBm    索引24
+    mk_ag_txPower6dBm,       // 6dBm    索引25
+    mk_ag_txPower7dBm,       // 7dBm    索引26
+    mk_ag_txPower8dBm,       // 8dBm    索引27
 };
 
 typedef NS_ENUM(NSInteger, mk_ag_bluetoothFixMechanism) {
@@ -132,6 +151,29 @@ typedef NS_ENUM(NSInteger, mk_ag_delayResponseStatus) {
     mk_ag_delayResponseStatus_medium,
     mk_ag_delayResponseStatus_high,
     mk_ag_delayResponseStatus_all
+};
+
+typedef NS_ENUM(NSInteger, mk_ag_idleDetectionSampleRate) {
+    mk_ag_idleDetectionSampleRate_1Hz,
+    mk_ag_idleDetectionSampleRate_10Hz,
+    mk_ag_idleDetectionSampleRate_25Hz,
+    mk_ag_idleDetectionSampleRate_50Hz,
+    mk_ag_idleDetectionSampleRate_100Hz,
+    mk_ag_idleDetectionSampleRate_200Hz,
+    mk_ag_idleDetectionSampleRate_400Hz,
+};
+
+typedef NS_ENUM(NSInteger, mk_ag_tiltAngleJudgeRelationship) {
+    mk_ag_tiltAngleJudgeRelationship_X,
+    mk_ag_tiltAngleJudgeRelationship_Y,
+    mk_ag_tiltAngleJudgeRelationship_Z,
+    mk_ag_tiltAngleJudgeRelationship_XY,
+    mk_ag_tiltAngleJudgeRelationship_XZ,
+    mk_ag_tiltAngleJudgeRelationship_YZ,
+    mk_ag_tiltAngleJudgeRelationship_XYZ,
+    mk_ag_tiltAngleJudgeRelationship_XorY,
+    mk_ag_tiltAngleJudgeRelationship_XorZ,
+    mk_ag_tiltAngleJudgeRelationship_YorZ,
 };
 
 @protocol mk_ag_indicatorSettingsProtocol <NSObject>

@@ -82,18 +82,28 @@ MKTextFieldCellDelegate>
         return;
     }
     if (index == 1) {
-        //Wakeup Duration
+        //Motion Wakeup Duration
         self.dataModel.wakeupDuration = value;
         return;
     }
     if (index == 2) {
-        //Motion  Threshold
+        //Motion Motion  Threshold
         self.dataModel.motionThreshold = value;
         return;
     }
     if (index == 3) {
         //Motion  Duration
         self.dataModel.motionDuration = value;
+        return;
+    }
+    if (index == 4) {
+        //Tilt Wakeup Threshold
+        self.dataModel.tiltThreshold = value;
+        return;
+    }
+    if (index == 5) {
+        //Tilt Wakeup Duration
+        self.dataModel.tiltDuration = value;
         return;
     }
 }
@@ -137,7 +147,7 @@ MKTextFieldCellDelegate>
 - (void)loadSection0Datas {
     MKTextFieldCellModel *cellModel1 = [[MKTextFieldCellModel alloc] init];
     cellModel1.index = 0;
-    cellModel1.msg = @"Wakeup Threshold";
+    cellModel1.msg = @"Motion Wakeup Threshold";
     cellModel1.textPlaceholder = @"1~20";
     cellModel1.textFieldType = mk_realNumberOnly;
     cellModel1.maxLength = 2;
@@ -147,7 +157,7 @@ MKTextFieldCellDelegate>
     
     MKTextFieldCellModel *cellModel2 = [[MKTextFieldCellModel alloc] init];
     cellModel2.index = 1;
-    cellModel2.msg = @"Wakeup Duration";
+    cellModel2.msg = @"Motion Wakeup Duration";
     cellModel2.textPlaceholder = @"1~10";
     cellModel2.textFieldType = mk_realNumberOnly;
     cellModel2.maxLength = 2;
@@ -174,6 +184,26 @@ MKTextFieldCellDelegate>
     cellModel4.unit = @"x5ms";
     cellModel4.textFieldValue = self.dataModel.motionDuration;
     [self.dataList addObject:cellModel4];
+    
+    MKTextFieldCellModel *cellModel5 = [[MKTextFieldCellModel alloc] init];
+    cellModel5.index = 4;
+    cellModel5.msg = @"Tilt Wakeup Threshold";
+    cellModel5.textPlaceholder = @"1~20";
+    cellModel5.textFieldType = mk_realNumberOnly;
+    cellModel5.maxLength = 2;
+    cellModel5.unit = @"x16mg";
+    cellModel5.textFieldValue = self.dataModel.tiltThreshold;
+    [self.dataList addObject:cellModel5];
+    
+    MKTextFieldCellModel *cellModel6 = [[MKTextFieldCellModel alloc] init];
+    cellModel6.index = 5;
+    cellModel6.msg = @"Tilt Wakeup Duration";
+    cellModel6.textPlaceholder = @"1~10";
+    cellModel6.textFieldType = mk_realNumberOnly;
+    cellModel6.maxLength = 2;
+    cellModel6.unit = @"x10ms";
+    cellModel6.textFieldValue = self.dataModel.tiltDuration;
+    [self.dataList addObject:cellModel6];
     
     [self.tableView reloadData];
 }
