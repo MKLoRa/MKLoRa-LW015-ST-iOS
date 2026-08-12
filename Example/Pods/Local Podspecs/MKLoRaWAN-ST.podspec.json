@@ -115,6 +115,9 @@
         "MKCustomUIModule": [
 
         ],
+        "MKDFUWapper": [
+
+        ],
         "MKFilterPagesModule": [
 
         ],
@@ -123,9 +126,6 @@
         ],
         "MLInputDodger": [
 
-        ],
-        "iOSDFULibrary": [
-          "4.13.0"
         ]
       }
     }

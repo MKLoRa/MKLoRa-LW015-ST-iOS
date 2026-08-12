@@ -9,111 +9,192 @@
 #import "MKAGDFUModule.h"
 
 #import "MKMacroDefines.h"
-
 #import "MKAGCentralManager.h"
+#import "CBPeripheral+MKAGAdd.h"
 
-@import iOSDFULibrary;
+// ✅ 正确：使用 @import + module_name
+@import MKLoRaWAN_ST;
+@import MKDFUWapper;
 
 static NSString *const dfuUpdateDomain = @"com.moko.dfuUpdateDomain";
 
-@interface MKAGDFUModule()<LoggerDelegate, DFUServiceDelegate, DFUProgressDelegate>
+@interface MKAGDFUModule () <MKDFUWrapperDelegate>
 
-@property (nonatomic, copy)void (^progressBlock)(CGFloat progress);
+@property (nonatomic, copy) void (^progressBlock)(CGFloat progress);
+@property (nonatomic, copy) void (^updateSucBlock)(void);
+@property (nonatomic, copy) void (^updateFailedBlock)(NSError *error);
 
-@property (nonatomic, copy)void (^updateSucBlock)(void);
-
-@property (nonatomic, copy)void (^updateFailedBlock)(NSError *error);
-
-@property (nonatomic, strong)DFUServiceController *dfuController;
+@property (nonatomic, strong) MKDFUWrapper *dfuWrapper;
+@property (nonatomic, assign) BOOL isUpdating;
 
 @end
 
 @implementation MKAGDFUModule
 
-- (void)dealloc{
+- (instancetype)init {
+    if (self = [super init]) {
+        _isUpdating = NO;
+        _dfuWrapper = [[MKDFUWrapper alloc] init];
+        _dfuWrapper.delegate = self;
+    }
+    return self;
+}
+
+- (void)dealloc {
+    [self cancelUpdate];
     NSLog(@"MKAGDFUModule销毁");
 }
 
-#pragma mark - DFUServiceDelegate
+#pragma mark - Public Methods
 
 - (void)updateWithFileUrl:(NSString *)url
             progressBlock:(void (^)(CGFloat progress))progressBlock
                  sucBlock:(void (^)(void))sucBlock
-              failedBlock:(void (^)(NSError *error))failedBlock{
+              failedBlock:(void (^)(NSError *error))failedBlock {
+    
+    if (self.isUpdating) {
+        [self operationFailedBlock:failedBlock msg:@"DFU is already in progress"];
+        return;
+    }
+    
     if (!ValidStr(url)) {
         [self operationFailedBlock:failedBlock msg:@"The url is invalid!"];
         return;
     }
-    NSData *zipData = [NSData dataWithContentsOfFile:url];
-    if (!ValidData(zipData)) {
-        [self operationFailedBlock:failedBlock msg:@"Dfu upgrade failure!"];
-        return;
-    }
-    NSError *firmwareError = nil;
-    DFUFirmware *selectedFirmware = [[DFUFirmware alloc] initWithZipFile:zipData error:&firmwareError];// or
-    //Use the DFUServiceInitializer to initialize the DFU process.
-    if (!selectedFirmware) {
-        [self operationFailedBlock:failedBlock msg:@"Dfu upgrade failure!"];
-        return;
-    }
-    DFUServiceInitiator *initiator = [[DFUServiceInitiator alloc] initWithQueue:dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0) delegateQueue:dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0) progressQueue:dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0) loggerQueue:dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0)
-                                                          centralManagerOptions:@{}];
-    initiator = [initiator withFirmware:selectedFirmware];
-    initiator.logger = self; // - to get log info
-    initiator.delegate = self; // - to be informed about current state and errors
-    initiator.progressDelegate = self; // - to show progress bar
     
-    self.progressBlock = nil;
+    NSFileManager *fileManager = [NSFileManager defaultManager];
+    if (![fileManager fileExistsAtPath:url]) {
+        [self operationFailedBlock:failedBlock msg:@"Firmware file not found!"];
+        return;
+    }
+    
+    NSData *firmwareData = [NSData dataWithContentsOfFile:url];
+    if (!ValidData(firmwareData)) {
+        [self operationFailedBlock:failedBlock msg:@"Failed to read firmware file!"];
+        return;
+    }
+    
     self.progressBlock = progressBlock;
-    self.updateSucBlock = nil;
     self.updateSucBlock = sucBlock;
-    self.updateFailedBlock = nil;
     self.updateFailedBlock = failedBlock;
+    self.isUpdating = YES;
+    // 通知TabBarController：DFU开始，忽略设备断开连接
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ag_dfuStateChangedNotification"
+                                                        object:nil
+                                                      userInfo:@{@"isUpdating": @YES}];
     
-    self.dfuController = [initiator startWithTarget:[MKAGCentralManager shared].peripheral];
-}
-
-- (void)dfuStateDidChangeTo:(enum DFUState)state{
-    //升级完成
-    if (state==DFUStateCompleted) {
-        moko_dispatch_main_safe(^{
-            if (self.updateSucBlock) {
-                self.updateSucBlock();
-            }
-        });
+    CBPeripheral *peripheral = [MKAGCentralManager shared].peripheral;
+    if (!peripheral) {
+        [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ag_dfuStateChangedNotification"
+                                                            object:nil
+                                                          userInfo:@{@"isUpdating": @NO}];
+        [self operationFailedBlock:failedBlock msg:@"Device not connected!"];
+        self.isUpdating = NO;
+        return;
     }
-    if (state == DFUStateUploading) {
-        [MKAGCentralManager sharedDealloc];
-    }
+    
+    NSLog(@"========================================");
+    NSLog(@"DFU: Starting firmware upgrade");
+    NSLog(@"DFU: Device: %@", peripheral.name ?: @"Unknown");
+    NSLog(@"DFU: Firmware size: %.2f KB", firmwareData.length / 1024.0);
+    NSLog(@"========================================");
+    
+    // 先断开App的BLE连接，让DFU Transport通过自己的CBCentralManager管理连接。
+    // 这样设备在DFU过程中断开后，Transport能收到断开回调并自动重连。
+    NSLog(@"DFU: Disconnecting app BLE connection...");
+    [[MKAGCentralManager shared] disconnect];
+    
+    // 等待2秒确保App的BLE连接完全断开，再启动DFU
+    __weak typeof(self) weakSelf = self;
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(2.0 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+        __strong typeof(weakSelf) sself = weakSelf;
+        if (!sself || !sself.isUpdating) {
+            return;
+        }
+        NSLog(@"DFU: App BLE disconnected. Starting DFU with transport-owned connection...");
+        [sself.dfuWrapper startDFUWith:peripheral firmwareData:firmwareData];
+    });
 }
 
-- (void)dfuError:(enum DFUError)error didOccurWithMessage:(NSString *)message{
-    [self operationFailedBlock:self.updateFailedBlock msg:message];
+- (void)cancelUpdate {
+    [self.dfuWrapper cancelDFU];
+    self.isUpdating = NO;
 }
 
-#pragma mark - DFUProgressDelegate
-- (void)dfuProgressDidChangeFor:(NSInteger)part outOf:(NSInteger)totalParts to:(NSInteger)progress currentSpeedBytesPerSecond:(double)currentSpeedBytesPerSecond avgSpeedBytesPerSecond:(double)avgSpeedBytesPerSecond{
-    float currentProgress = (float) progress /totalParts;
-    moko_dispatch_main_safe(^{
+#pragma mark - MKDFUWrapperDelegate
+
+- (void)dfuProgressDidChange:(float)progress {
+    NSLog(@"DFU Progress: %.1f%%", progress * 100);
+    dispatch_async(dispatch_get_main_queue(), ^{
         if (self.progressBlock) {
-            self.progressBlock(currentProgress);
+            self.progressBlock(progress);
         }
     });
 }
 
-#pragma mark - LoggerDelegate
-- (void)logWith:(enum LogLevel)level message:(NSString *)message{
-    NSLog(@"%logWith ld: %@", (long) level, message);
+- (void)dfuStateDidChange:(NSString *)state {
+    NSLog(@"DFU State: %@", state);
 }
 
-#pragma mark -
+- (void)dfuDidComplete {
+    NSLog(@"========================================");
+    NSLog(@"DFU: ✅ Upgrade completed successfully!");
+    NSLog(@"========================================");
+    
+    self.isUpdating = NO;
+    // 通知TabBarController：DFU结束，恢复断开连接监听
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ag_dfuStateChangedNotification"
+                                                        object:nil
+                                                      userInfo:@{@"isUpdating": @NO}];
+    dispatch_async(dispatch_get_main_queue(), ^{
+        if (self.updateSucBlock) {
+            self.updateSucBlock();
+        }
+    });
+}
+
+- (void)dfuDidFailWithError:(NSString *)error {
+    NSLog(@"========================================");
+    NSLog(@"DFU: ❌ Upgrade failed");
+    NSLog(@"DFU: Error: %@", error);
+    NSLog(@"========================================");
+    
+    self.isUpdating = NO;
+    // 通知TabBarController：DFU结束，恢复断开连接监听
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ag_dfuStateChangedNotification"
+                                                        object:nil
+                                                      userInfo:@{@"isUpdating": @NO}];
+    dispatch_async(dispatch_get_main_queue(), ^{
+        [self operationFailedBlock:self.updateFailedBlock msg:error];
+    });
+}
+
+- (void)dfuDidCancel {
+    NSLog(@"DFU: Upgrade cancelled");
+    self.isUpdating = NO;
+    // 通知TabBarController：DFU结束，恢复断开连接监听
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"mk_ag_dfuStateChangedNotification"
+                                                        object:nil
+                                                      userInfo:@{@"isUpdating": @NO}];
+    dispatch_async(dispatch_get_main_queue(), ^{
+        if (self.updateFailedBlock) {
+            NSError *error = [[NSError alloc] initWithDomain:dfuUpdateDomain
+                                                        code:-999
+                                                    userInfo:@{@"errorInfo": @"DFU cancelled"}];
+            self.updateFailedBlock(error);
+        }
+    });
+}
+
+#pragma mark - Private Methods
 
 - (void)operationFailedBlock:(void (^)(NSError *error))failedBlock msg:(NSString *)msg {
-    moko_dispatch_main_safe(^{
+    self.isUpdating = NO;
+    dispatch_async(dispatch_get_main_queue(), ^{
         if (failedBlock) {
             NSError *error = [[NSError alloc] initWithDomain:dfuUpdateDomain
                                                         code:-999
-                                                    userInfo:@{@"errorInfo":SafeStr(msg)}];
+                                                    userInfo:@{@"errorInfo": SafeStr(msg)}];
             failedBlock(error);
         }
     });

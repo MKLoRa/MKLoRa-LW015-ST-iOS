@@ -33,6 +33,9 @@
 /// 产品要求，进入debugger模式之后，设备断开连接也要停留在当前页面，只有退出debugger模式才进行正常模式通信
 @property (nonatomic, assign)BOOL isDebugger;
 
+/// DFU升级进行中标记，升级期间设备断开连接不弹窗
+@property (nonatomic, assign)BOOL isDFUUpdating;
+
 @end
 
 @implementation MKAGTabBarController
@@ -83,6 +86,10 @@
     [[NSNotificationCenter defaultCenter] addObserver:self
                                              selector:@selector(deviceStopDebuggerMode)
                                                  name:@"mk_ag_stopDebuggerMode"
+                                               object:nil];
+    [[NSNotificationCenter defaultCenter] addObserver:self
+                                             selector:@selector(dfuStateChangedNotification:)
+                                                 name:@"mk_ag_dfuStateChangedNotification"
                                                object:nil];
 }
 
@@ -139,6 +146,9 @@
     if (self.disconnectType) {
         return;
     }
+    if (self.isDFUUpdating) {
+        return;
+    }
     if ([MKAGCentralManager shared].centralStatus != mk_ag_centralManagerStatusEnable) {
         [self showAlertWithMsg:@"The current system of bluetooth is not available!" title:@"Dismiss"];
     }
@@ -148,8 +158,16 @@
      if (self.disconnectType) {
         return;
     }
+    if (self.isDFUUpdating) {
+        return;
+    }
     [self showAlertWithMsg:@"The device is disconnected." title:@"Dismiss"];
     return;
+}
+
+- (void)dfuStateChangedNotification:(NSNotification *)note {
+    NSNumber *isUpdating = note.userInfo[@"isUpdating"];
+    self.isDFUUpdating = isUpdating.boolValue;
 }
 
 - (void)deviceEnterDebuggerMode {

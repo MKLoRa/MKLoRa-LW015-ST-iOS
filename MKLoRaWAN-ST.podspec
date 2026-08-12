@@ -70,10 +70,10 @@ TODO: Add long description of the pod here.
     # 公共依赖
     ss.dependency 'MKBaseModuleLibrary'
     ss.dependency 'MKCustomUIModule'
+    ss.dependency 'MKDFUWapper'
     ss.dependency 'MKFilterPagesModule'
     ss.dependency 'HHTransition'
     ss.dependency 'MLInputDodger'
-    ss.dependency 'iOSDFULibrary', '4.13.0'
   end
   
 end
