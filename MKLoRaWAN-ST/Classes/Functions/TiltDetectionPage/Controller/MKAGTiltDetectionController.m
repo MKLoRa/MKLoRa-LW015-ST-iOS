@@ -380,14 +380,14 @@ MKTextButtonCellDelegate>
     [self.section2List addObject:cellModel2];
     
     MKTextFieldCellModel *cellModel3 = [[MKTextFieldCellModel alloc] init];
-    cellModel2.index = 2;
-    cellModel2.msg = @"Tilt Detection Report Interval";
-    cellModel2.maxLength = 5;
-    cellModel2.textPlaceholder = @"3 ~ 65535";
-    cellModel2.textFieldType = mk_realNumberOnly;
-    cellModel2.textFieldValue = self.dataModel.reportInterval;
-    cellModel2.unit = @"S";
-    [self.section2List addObject:cellModel2];
+    cellModel3.index = 2;
+    cellModel3.msg = @"Tilt Detection Report Interval";
+    cellModel3.maxLength = 5;
+    cellModel3.textPlaceholder = @"3 ~ 65535";
+    cellModel3.textFieldType = mk_realNumberOnly;
+    cellModel3.textFieldValue = self.dataModel.reportInterval;
+    cellModel3.unit = @"S";
+    [self.section2List addObject:cellModel3];
 }
 
 - (void)loadSection3Datas {
@@ -432,14 +432,14 @@ MKTextButtonCellDelegate>
     [self.section4List addObject:cellModel2];
     
     MKTextFieldCellModel *cellModel3 = [[MKTextFieldCellModel alloc] init];
-    cellModel2.index = 5;
-    cellModel2.msg = @"Z-axis Tilt Angle Thresholds";
-    cellModel2.maxLength = 2;
-    cellModel2.textPlaceholder = @"0 ~ 90";
-    cellModel2.textFieldType = mk_realNumberOnly;
-    cellModel2.textFieldValue = self.dataModel.zAngleThreshold;
-    cellModel2.unit = @"℃";
-    [self.section4List addObject:cellModel2];
+    cellModel3.index = 5;
+    cellModel3.msg = @"Z-axis Tilt Angle Thresholds";
+    cellModel3.maxLength = 2;
+    cellModel3.textPlaceholder = @"0 ~ 90";
+    cellModel3.textFieldType = mk_realNumberOnly;
+    cellModel3.textFieldValue = self.dataModel.zAngleThreshold;
+    cellModel3.unit = @"℃";
+    [self.section4List addObject:cellModel3];
 }
 
 - (void)loadSection5Datas {

@@ -449,7 +449,7 @@ PODS:
     - MJRefresh (~> 3.7.5)
     - MKBaseModuleLibrary
     - MKCustomUIModule/View/MKTextField
-  - MKDFUWapper (1.0.1):
+  - MKDFUWapper (1.0.2):
     - iOSMcuManagerLibrary (~> 1.7)
   - MKFilterPagesModule (0.0.10):
     - MKBaseModuleLibrary
@@ -758,15 +758,15 @@ SPEC CHECKSUMS:
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKDFUWapper: 12507d7ad97e6f9ac582c5ea3603600ca48defea
+  MKDFUWapper: 663bee77510d89f38a86b0b8d7fd5a2650e182c7
   MKFilterPagesModule: ae233db0335512b5bd95aeed8fae1a1469d55347
-  MKLoRaWAN-ST: fe615ae14f2f20da7835a07b6ab68f1958107ca4
+  MKLoRaWAN-ST: f2df75db37387219d1d3be7a243732c795caec59
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   SwiftCBOR: aa87349b4ccddd19f861aa544f7c27d43dee5772
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
   ZIPFoundation: b8c29ea7ae353b309bc810586181fd073cb3312c
 
-PODFILE CHECKSUM: c55d8c09395dc88513d1c037609e0553cce38786
+PODFILE CHECKSUM: 9f9236ebd182ab1c4c454b25c32c3fd7e58c948f
 
 COCOAPODS: 1.16.2

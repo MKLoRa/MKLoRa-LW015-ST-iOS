@@ -112,7 +112,9 @@ static NSString *const dfuUpdateDomain = @"com.moko.dfuUpdateDomain";
             return;
         }
         NSLog(@"DFU: App BLE disconnected. Starting DFU with transport-owned connection...");
-        [sself.dfuWrapper startDFUWith:peripheral firmwareData:firmwareData];
+        [sself.dfuWrapper startDFUWith:peripheral
+                          firmwareData:firmwareData
+                           upgradeMode:MKDFUUpgradeModeTestAndConfirm];
     });
 }
 

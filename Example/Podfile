@@ -13,7 +13,7 @@ inhibit_all_warnings!
 source 'https://cdn.cocoapods.org/'
 source 'https://github.com/lovexiaoxia/MOKO-Specs.git'
 
-platform :ios, '14.0'
+platform :ios, '18.0'
 
 target 'MKLoRaWAN-ST_Example' do
   pod 'MKLoRaWAN-ST', :path => '../'
