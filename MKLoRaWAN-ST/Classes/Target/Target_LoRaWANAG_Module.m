@@ -16,9 +16,7 @@
 
 /// 扫描页面
 - (UIViewController *)Action_LoRaWANAG_Module_ScanController:(NSDictionary *)params {
-    MKAGScanController *vc = [[MKAGScanController alloc] init];
-    vc.deviceType = [params[@"deviceType"] integerValue];
-    return vc;
+    return [[MKAGScanController alloc] init];
 }
 
 /// 关于页面

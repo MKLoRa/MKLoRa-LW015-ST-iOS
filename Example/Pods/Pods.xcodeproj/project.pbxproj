@@ -55,7 +55,7 @@
 		0BC3896A2D9429DEAEEB5B19986E87F4 /* UIViewController+HHTransitionProperty.h in Headers */ = {isa = PBXBuildFile; fileRef = EB8C96E688AF203E22CD3116C04EE9F9 /* UIViewController+HHTransitionProperty.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		0BE91AE460CC2A093872B5ED01643753 /* MJRefreshAutoFooter.h in Headers */ = {isa = PBXBuildFile; fileRef = 246422060C117A73EB38F320FF08F475 /* MJRefreshAutoFooter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		0BF1C1BA1B2AE77033731E67FC9F2515 /* HHBaseAnimatedTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = 563B76DEC685026474C79F9E2B6CB610 /* HHBaseAnimatedTransition.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		0CC2E0400E114C0D58CB41CA69C4F98F /* MKFilterPagesModule-MKFilterPagesModule in Resources */ = {isa = PBXBuildFile; fileRef = F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule-MKFilterPagesModule */; };
+		0CC2E0400E114C0D58CB41CA69C4F98F /* MKFilterPagesModule.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule.bundle */; };
 		0D3855CDB692103E6F1D9558BD73987B /* MKAGFilterByTofModel.h in Headers */ = {isa = PBXBuildFile; fileRef = FE908ED3F26FDD6FC714B68DD3D44229 /* MKAGFilterByTofModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		0D69B23DD78816C477BD159832976ED0 /* MKFilterBeaconCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 5859F49EAB6132965B1118DE7EEF940B /* MKFilterBeaconCell.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		0DD01F4B17142CB8D0F743830DB4DE89 /* MKAGFilterByTLMModel.h in Headers */ = {isa = PBXBuildFile; fileRef = E56F941D953B90C345A6ADBF8796A2AF /* MKAGFilterByTLMModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -638,7 +638,7 @@
 		AD21FFE987DA914AD67B631260448C28 /* SSZipCommon.h in Headers */ = {isa = PBXBuildFile; fileRef = 25EDAE9A99C7023496B4D9CFF3E1455C /* SSZipCommon.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		AD3D34B9FF28E34AD0B2AC982A575949 /* MKAGDebuggerCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 21FC607A2DA03DC2F90944627F8D20A8 /* MKAGDebuggerCell.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		AD5F984C8B44AED0754213312AEBBABA /* MKExcelCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 29774EBCB2804115D88E3194F1C94B7C /* MKExcelCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		AD6233DF5191F961EC34F8B6F4ED9566 /* MKBaseModuleLibrary-MKBaseModuleLibrary in Resources */ = {isa = PBXBuildFile; fileRef = 05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary-MKBaseModuleLibrary */; };
+		AD6233DF5191F961EC34F8B6F4ED9566 /* MKBaseModuleLibrary.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary.bundle */; };
 		AD975D0574EC7135C56A33B6690E7EE0 /* mz_strm_os.h in Headers */ = {isa = PBXBuildFile; fileRef = E427C5700F79DD22E67EBF37D261D4EF /* mz_strm_os.h */; settings = {ATTRIBUTES = (Project, ); }; };
 		ADF0A80A76D4908459281FACA8AB3312 /* UIScrollView+MLInputDodger.m in Sources */ = {isa = PBXBuildFile; fileRef = 68DA04B1897153015BFD7BFC9A5C3BB7 /* UIScrollView+MLInputDodger.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		AE0831E1B8523B64B331D93B516E5948 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4544D9981619202E18D7BD4AECC05DC1 /* Foundation.framework */; };
@@ -733,7 +733,7 @@
 		C2063EA07288C7EFA9858C9B89CBB8AF /* mz_zip.c in Sources */ = {isa = PBXBuildFile; fileRef = 737F6B7BDB500A05F20FC54DB5109B60 /* mz_zip.c */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		C242783FF9E4D2543954D88DDD99CAFE /* MKFilterByBXPSensorInfoController.h in Headers */ = {isa = PBXBuildFile; fileRef = 8594049EB7224BD2936C9EAD67965864 /* MKFilterByBXPSensorInfoController.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		C248108D6F0B83D703070534EEDEF226 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4544D9981619202E18D7BD4AECC05DC1 /* Foundation.framework */; };
-		C2E314C1E8EFF4C45C5848C5675B701F /* Toast-Toast in Resources */ = {isa = PBXBuildFile; fileRef = F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast-Toast */; };
+		C2E314C1E8EFF4C45C5848C5675B701F /* Toast.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast.bundle */; };
 		C3A60C016A800A8D1F70D18406370281 /* mk_customUI_switchUnselectedIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 86B1EF66ABED019AF7B90D930048F0C5 /* mk_customUI_switchUnselectedIcon@2x.png */; };
 		C3B39744D7DE142D5BDCCDA3CC0E873C /* MKAGTiltDetectionController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D637BD14C8018A1B5DFCDE2CF076BFD /* MKAGTiltDetectionController.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		C3CEE37BFC75574BE14BAFC239F1A971 /* MKAGBatteryInfoCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DF55BDAAD0B692FBE62C461E26AA4C2B /* MKAGBatteryInfoCell.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
@@ -755,7 +755,7 @@
 		C8843F5F32B6FC54D72A01A4319CDCB2 /* MKAGSDKDataAdopter.m in Sources */ = {isa = PBXBuildFile; fileRef = E601132AD400BE43699DBAF75FF4CA83 /* MKAGSDKDataAdopter.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		C8971DA59E22EE83E1CE79C51869B3F0 /* UIScrollView+MJExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C9032E4B8E891FAF148356CA8504605 /* UIScrollView+MJExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		C8E5166416C9DD109348976DD44ECCCB /* Target_LoRaWANAG_Module.h in Headers */ = {isa = PBXBuildFile; fileRef = 4714C5017309A5BCB5757176746BBDAA /* Target_LoRaWANAG_Module.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		C96791C9743F04742E5DBC5AB0CC5410 /* MKLoRaWAN-ST-MKLoRaWAN-ST in Resources */ = {isa = PBXBuildFile; fileRef = 31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST-MKLoRaWAN-ST */; };
+		C96791C9743F04742E5DBC5AB0CC5410 /* MKLoRaWAN-ST.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST.bundle */; };
 		CAACD6808B34D3C24DD2E377DF35F18B /* HHInteractionMotionTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = A135C6CD4A62BA57EA3FF17B02CD32A5 /* HHInteractionMotionTransition.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		CABE6F643856F983D1B36CBA647E6F17 /* MKLoRaAdvancedSettingCell.h in Headers */ = {isa = PBXBuildFile; fileRef = C493F604996A94590669D03456DD60AC /* MKLoRaAdvancedSettingCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		CB0570259882A8427DAAC3A4CA44C0E0 /* MKAGPositionPageModel.m in Sources */ = {isa = PBXBuildFile; fileRef = C71E138735930EADDB400EC78B0F6DAD /* MKAGPositionPageModel.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
@@ -860,7 +860,7 @@
 		E5BCB307295002792A31E89463A24782 /* MKAlertView.h in Headers */ = {isa = PBXBuildFile; fileRef = B860E9242E0D3D468BFC799BB8084D50 /* MKAlertView.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E61B90B5DA580EF4FE65A26BD30757DD /* McuMgrLogDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A2FB83FC3E4EFE76D906A891DDF8D6 /* McuMgrLogDelegate.swift */; };
 		E6456B88764CD07C01F3DB54256D58E7 /* packager.h in Headers */ = {isa = PBXBuildFile; fileRef = 8AF8AC6754988C47C7EF4CE2E0989B63 /* packager.h */; };
-		E695D568BF28D89609FFF69583975B7D /* MJRefresh-MJRefresh.Privacy in Resources */ = {isa = PBXBuildFile; fileRef = 7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh-MJRefresh.Privacy */; };
+		E695D568BF28D89609FFF69583975B7D /* MJRefresh.Privacy.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh.Privacy.bundle */; };
 		E6E3CEF1FDCD37C2126EA68175F45FDF /* MKHexKeyboard.h in Headers */ = {isa = PBXBuildFile; fileRef = 5D43F9E93317DE89061A786520A381D9 /* MKHexKeyboard.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E701180D1AA0469C4BDA1B5CFCB3CF0B /* mz_strm_wzaes.h in Headers */ = {isa = PBXBuildFile; fileRef = F64EDC3308A329907F5586EA241D38D8 /* mz_strm_wzaes.h */; settings = {ATTRIBUTES = (Project, ); }; };
 		E724814CDDCC3924F16498B58600A9D4 /* MKMixedChoiceCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 868D07999AC53AC14F78E4B15E41DCA5 /* MKMixedChoiceCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -893,12 +893,12 @@
 		ED1DF4E53CE70EA9956A7C24D43225F0 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94CEB105EC1C1E615FBAAF767229FB97 /* Entry.swift */; };
 		ED2199F4353656F2E1BB79A177702926 /* MKAGTabBarController.m in Sources */ = {isa = PBXBuildFile; fileRef = E71C3DF0C2A624712B37C79172B33400 /* MKAGTabBarController.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		ED5C95A197FCBCE1D5067FBA4886A414 /* ag_sync_enableIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C66C8DDC16FFBAD5919105F17AD1D6E7 /* ag_sync_enableIcon@2x.png */; };
-		ED9A33A7E6643D746EB5E1C62099A60A /* FMDB-FMDB_Privacy in Resources */ = {isa = PBXBuildFile; fileRef = 148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB-FMDB_Privacy */; };
+		ED9A33A7E6643D746EB5E1C62099A60A /* FMDB_Privacy.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB_Privacy.bundle */; };
 		EE8A26DA66738A3775C7DBA2FB1C6916 /* xlsxwriter.h in Headers */ = {isa = PBXBuildFile; fileRef = 3FABD79D0BFD76E4D419E6C4ECB57902 /* xlsxwriter.h */; };
 		EEA3822FBC89275AF08F050192D282F5 /* queue.h in Copy xlsxwriter/third_party Public Headers */ = {isa = PBXBuildFile; fileRef = 4441079C68F2A30F9ABEEFBC7CD3CB1A /* queue.h */; };
 		EF37E331D8A1437B952154AF97FB20D2 /* HHTransition-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 47D8138945809D620113CFDFB6738C81 /* HHTransition-dummy.m */; };
 		EF7E5D5604E8AABCDBFED16F0E9024E1 /* View+MASShorthandAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 5CC6151517DDBF9F3F892BDDB8ED9D6B /* View+MASShorthandAdditions.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		EFB8EAFA51BF52ABC12B116408DC0249 /* MKCustomUIModule-MKCustomUIModule in Resources */ = {isa = PBXBuildFile; fileRef = D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule-MKCustomUIModule */; };
+		EFB8EAFA51BF52ABC12B116408DC0249 /* MKCustomUIModule.bundle in Resources */ = {isa = PBXBuildFile; fileRef = D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule.bundle */; };
 		EFD35539450E8229571FD43EFB87BDE6 /* MKSearchButton.h in Headers */ = {isa = PBXBuildFile; fileRef = FEA5DF56BF990BA092A047C2A5A2B80F /* MKSearchButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		EFE8C8E7CC91F68FF2C679EEEA9E9B2C /* ioapi.c in Sources */ = {isa = PBXBuildFile; fileRef = C5DD5862E633CE9E3142DDE74E464C8F /* ioapi.c */; settings = {COMPILER_FLAGS = "-DNOCRYPT=1 -DNOUNCRYPT=1 -w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		F05DA525FFEFB3D967379DA768C35C1B /* libxlsxwriter-umbrella.h in Copy xlsxwriter Public Headers */ = {isa = PBXBuildFile; fileRef = 533086ACA67F46A1FEBB4F8038DDFF1F /* libxlsxwriter-umbrella.h */; };
@@ -951,7 +951,7 @@
 		FBD3E52BDB9266501A98D48FF3647345 /* MKAGGeneralPageModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 44CD7C10B8BE6F9B3F3B1B00205A767E /* MKAGGeneralPageModel.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		FBFF1BD984704B66D146F54063638DB9 /* StatsManager+Async.swift in Sources */ = {isa = PBXBuildFile; fileRef = 169CB3E739CBD9620FCE6E5A3FFD4C70 /* StatsManager+Async.swift */; };
 		FC15F0219C4F44BD5C87865150CFA45E /* MJRefreshAutoGifFooter.m in Sources */ = {isa = PBXBuildFile; fileRef = 42021383E256E439766C1FA627E68E53 /* MJRefreshAutoGifFooter.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
-		FC85782217BD5628377023416ADDB81F /* ZIPFoundation-ZIPFoundation_Privacy in Resources */ = {isa = PBXBuildFile; fileRef = CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation-ZIPFoundation_Privacy */; };
+		FC85782217BD5628377023416ADDB81F /* ZIPFoundation_Privacy.bundle in Resources */ = {isa = PBXBuildFile; fileRef = CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation_Privacy.bundle */; };
 		FC977B5C3A937359C21C90906ADB8F15 /* MKBaseBleModule-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A71065A1A48A2DDC38EC9636CDA5DF20 /* MKBaseBleModule-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		FCBAB0172AF45E7762D6B17D174D283C /* MKFilterEditSectionHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = CFFA3DC2FC82773430B38A2D04DFB347 /* MKFilterEditSectionHeaderView.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
 		FCC409A0E3059A83E1315A7184AB0CED /* HHTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = F433BA08190F6CAD19C9467F4773779C /* HHTransition.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -1402,15 +1402,15 @@
 		0150D5F6E630719515669729748F5C81 /* HHPresentSystemTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHPresentSystemTransition.m; path = HHTransition/HHPresentSystemTransition.m; sourceTree = "<group>"; };
 		015993411A54269241333965A323F528 /* SwiftCBOR-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SwiftCBOR-dummy.m"; sourceTree = "<group>"; };
 		018D205B6ED28D9C46494986F9E472A7 /* hash_table.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = hash_table.h; path = include/xlsxwriter/hash_table.h; sourceTree = "<group>"; };
-		01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods-MKLoRaWAN-ST_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-MKLoRaWAN-ST_Example"; path = Pods_MKLoRaWAN_ST_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods_MKLoRaWAN_ST_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MKLoRaWAN_ST_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		01D2DB65788AF2A87F6055C5297796DE /* CTMediator+HandyTools.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CTMediator+HandyTools.m"; path = "CTMediator/CTMediator/CTMediator+HandyTools.m"; sourceTree = "<group>"; };
-		01DCA498401004450AF6C59C4A7F788C /* rich_value_types.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rich_value_types.c; path = src/rich_value_types.c; sourceTree = "<group>"; };
+		01DCA498401004450AF6C59C4A7F788C /* rich_value_types.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = rich_value_types.c; path = src/rich_value_types.c; sourceTree = "<group>"; };
 		01E45446CE5A09AC5747AC5296BC0D20 /* MKNormalTextCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKNormalTextCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKNormalTextCell/MKNormalTextCell.h; sourceTree = "<group>"; };
 		0228EFF959EA93481565555CD460E3D9 /* KeyedEncodingContainer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeyedEncodingContainer.swift; path = Sources/Encoder/KeyedEncodingContainer.swift; sourceTree = "<group>"; };
 		022F8C8AF1EE6384ABCC3AD474C92497 /* ag_position_tabBarSelected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_position_tabBarSelected@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_position_tabBarSelected@2x.png"; sourceTree = "<group>"; };
 		026B4004348B12C82A331F98892DA979 /* FMResultSet.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FMResultSet.m; path = src/fmdb/FMResultSet.m; sourceTree = "<group>"; };
 		026F31F265D47F9F0C1E9D781D433CF0 /* MKTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKTextField.m; path = MKCustomUIModule/Classes/View/MKTextField/MKTextField.m; sourceTree = "<group>"; };
-		02AEA702D678AB97AB629BAD97257324 /* core.c */ = {isa = PBXFileReference; includeInIndex = 1; name = core.c; path = src/core.c; sourceTree = "<group>"; };
+		02AEA702D678AB97AB629BAD97257324 /* core.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = core.c; path = src/core.c; sourceTree = "<group>"; };
 		02AF2F2D7546261630F015B783DE0DE9 /* Pods-MKLoRaWAN-ST_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MKLoRaWAN-ST_Example.modulemap"; sourceTree = "<group>"; };
 		030210C8CA46122F76A48D496AD8F8A3 /* MKTrackerAboutController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKTrackerAboutController.m; path = MKCustomUIModule/Classes/Controller/MKTrackerAboutPage/Controller/MKTrackerAboutController.m; sourceTree = "<group>"; };
 		039E7A3CC8D71290EBE554911CF283A2 /* Toast-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Toast-prefix.pch"; sourceTree = "<group>"; };
@@ -1420,7 +1420,7 @@
 		05147BB7D4F554D4A835890E64D1E9E7 /* ViewController+MASAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "ViewController+MASAdditions.h"; path = "Masonry/ViewController+MASAdditions.h"; sourceTree = "<group>"; };
 		053162E18BA47E7C824C1707BE86CEB3 /* MKBaseTableView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKBaseTableView.m; path = MKBaseModuleLibrary/Classes/Base/View/tableView/MKBaseTableView.m; sourceTree = "<group>"; };
 		0598B616C825047F9766FF35F59F162D /* HHPresentTiltedTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHPresentTiltedTransition.h; path = HHTransition/HHPresentTiltedTransition.h; sourceTree = "<group>"; };
-		05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary-MKBaseModuleLibrary */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MKBaseModuleLibrary-MKBaseModuleLibrary"; path = MKBaseModuleLibrary.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MKBaseModuleLibrary.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		0637FE6486096286690503E61F087CF9 /* HHTransition-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "HHTransition-Info.plist"; sourceTree = "<group>"; };
 		06760799AE08BEB1176AEE9EE0C32C46 /* CTMediator-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CTMediator-prefix.pch"; sourceTree = "<group>"; };
 		06A97C942338A2DBC161B947418D7842 /* MKAGOperation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKAGOperation.m; path = "MKLoRaWAN-ST/Classes/SDK/MKAGOperation.m"; sourceTree = "<group>"; };
@@ -1469,7 +1469,7 @@
 		12477C3ACC0822550C6B05E0CEFA00EF /* HHTransitionUtility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHTransitionUtility.h; path = HHTransition/HHTransitionUtility.h; sourceTree = "<group>"; };
 		136BA51DFBA8241103F0CC6B2B5746B5 /* HHBaseAnimatedTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHBaseAnimatedTransition.m; path = HHTransition/HHBaseAnimatedTransition.m; sourceTree = "<group>"; };
 		1383CE24649A866A7AD4AD58E3CD09B5 /* mk_customUI_listButtonUnselectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_listButtonUnselectedIcon@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_listButtonUnselectedIcon@2x.png"; sourceTree = "<group>"; };
-		138AAEE306F0130B28A98F7B8E124A9C /* comment.c */ = {isa = PBXFileReference; includeInIndex = 1; name = comment.c; path = src/comment.c; sourceTree = "<group>"; };
+		138AAEE306F0130B28A98F7B8E124A9C /* comment.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = comment.c; path = src/comment.c; sourceTree = "<group>"; };
 		13A2B5ADBFB36F1092115F2006DFE48A /* MKAGTextButtonCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKAGTextButtonCell.m; path = "MKLoRaWAN-ST/Classes/Expand/TextButtonCell/MKAGTextButtonCell.m"; sourceTree = "<group>"; };
 		13BCDCE11EBB95CA043499E80E851A10 /* FileManager+ZIPDeprecated.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "FileManager+ZIPDeprecated.swift"; path = "Sources/ZIPFoundation/FileManager+ZIPDeprecated.swift"; sourceTree = "<group>"; };
 		13D150A577033315FD75DD265DA6B78F /* MKRawAdvDataOperationCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKRawAdvDataOperationCell.m; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKRawAdvDataOperationCell/MKRawAdvDataOperationCell.m; sourceTree = "<group>"; };
@@ -1477,17 +1477,17 @@
 		13FF339B6E0269F78BDC2A1E8EEB5F96 /* ag_scan_voltageIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_scan_voltageIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_scan_voltageIcon@2x.png"; sourceTree = "<group>"; };
 		142DC766A4F98BDDC5AB8AC3C9E23F45 /* MKAGBleFixController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGBleFixController.h; sourceTree = "<group>"; };
 		14494193CC2AAF84EB49BDC22D31E109 /* MKAGSDK.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKAGSDK.h; path = "MKLoRaWAN-ST/Classes/SDK/MKAGSDK.h"; sourceTree = "<group>"; };
-		148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB-FMDB_Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "FMDB-FMDB_Privacy"; path = FMDB_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB_Privacy.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FMDB_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		1562726AAC304004B632E34BE37C3FE2 /* MKAGTiltDetectionPageModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGTiltDetectionPageModel.h; sourceTree = "<group>"; };
 		1576EB5D5527500E5D98FB17B796BD53 /* NSBundle+MJRefresh.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSBundle+MJRefresh.m"; path = "MJRefresh/NSBundle+MJRefresh.m"; sourceTree = "<group>"; };
 		15D265B7CCD1B859AF78512FCB94571C /* HHPresentErectedTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHPresentErectedTransition.m; path = HHTransition/HHPresentErectedTransition.m; sourceTree = "<group>"; };
 		1686A6D7F5835226DDBF29E74A376CFD /* MKClassInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKClassInfo.m; path = MKBaseModuleLibrary/Classes/Tools/MKClassInfo/MKClassInfo.m; sourceTree = "<group>"; };
 		1699F994EA523CC62143D9B878E47299 /* MKAGLoRaSettingModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGLoRaSettingModel.h; sourceTree = "<group>"; };
 		169CB3E739CBD9620FCE6E5A3FFD4C70 /* StatsManager+Async.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "StatsManager+Async.swift"; path = "iOSMcuManagerLibrary/Source/Managers/StatsManager+Async.swift"; sourceTree = "<group>"; };
-		16C2F4241A250F57CF999E17785EDD0C /* mz_strm_mem.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_mem.c; path = SSZipArchive/minizip/mz_strm_mem.c; sourceTree = "<group>"; };
+		16C2F4241A250F57CF999E17785EDD0C /* mz_strm_mem.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_mem.c; path = SSZipArchive/minizip/mz_strm_mem.c; sourceTree = "<group>"; };
 		171461B31CE526EBD7091518DE5475AB /* MKAGBleFixDataModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGBleFixDataModel.h; sourceTree = "<group>"; };
 		1720C6290BE11607E372C7FC7208B359 /* MKAGAxisSettingController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGAxisSettingController.h; sourceTree = "<group>"; };
-		1777104B88E3EBD69E47923FD46A9EA7 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		1777104B88E3EBD69E47923FD46A9EA7 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		1863E020B53338D0A2A9633F8A8BDC7B /* utility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = utility.h; path = include/xlsxwriter/utility.h; sourceTree = "<group>"; };
 		1898B200F44E384C1941E73F2F9EB38D /* MKAGDebuggerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDebuggerController.m; sourceTree = "<group>"; };
 		18B3CAB783905FE5E5911E139D3AD049 /* MKAGLoRaController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGLoRaController.m; sourceTree = "<group>"; };
@@ -1519,7 +1519,7 @@
 		1F1616F73162D5884E79FE30657A8054 /* MKAGTimeSegmentedController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGTimeSegmentedController.m; sourceTree = "<group>"; };
 		1F385F69197BD67332863FA99F0E1A2B /* Archive+Helpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+Helpers.swift"; path = "Sources/ZIPFoundation/Archive+Helpers.swift"; sourceTree = "<group>"; };
 		1FE9890C6AA32A072509E0B84BAA432A /* MKAGLogDatabaseManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGLogDatabaseManager.m; sourceTree = "<group>"; };
-		1FFED36A657123030ABB700256D73F15 /* Masonry */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Masonry; path = Masonry.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FFED36A657123030ABB700256D73F15 /* Masonry.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Masonry.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		20B87312DDF156612225443826868324 /* NSDateFormatter+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDateFormatter+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/NSDateFormatter+MKAdd.m"; sourceTree = "<group>"; };
 		213324A1CA07919739510C7D79F78ED4 /* MKAGScanPageCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGScanPageCell.m; sourceTree = "<group>"; };
 		215D9A32C9F4A2E5C49266268FEE0FA5 /* MKCustomUIModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MKCustomUIModule.debug.xcconfig; sourceTree = "<group>"; };
@@ -1540,21 +1540,21 @@
 		25B01BF05A7414C6232A0E0E2F18B844 /* MKAGFilterByMacModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterByMacModel.m; sourceTree = "<group>"; };
 		25EDAE9A99C7023496B4D9CFF3E1455C /* SSZipCommon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SSZipCommon.h; path = SSZipArchive/SSZipCommon.h; sourceTree = "<group>"; };
 		25F52F88733DCF4BF9AC4F74B4A0E00D /* mz_zip_rw.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_zip_rw.h; path = SSZipArchive/minizip/mz_zip_rw.h; sourceTree = "<group>"; };
-		2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MKBaseModuleLibrary; path = MKBaseModuleLibrary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKBaseModuleLibrary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		266912CCE9C407978D9192E0AE3AEA57 /* mk_customUI_goNextButton@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_goNextButton@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_goNextButton@3x.png"; sourceTree = "<group>"; };
 		267EDBCD9580964DDCFB43B6B7DA9DA2 /* MASViewAttribute.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASViewAttribute.m; path = Masonry/MASViewAttribute.m; sourceTree = "<group>"; };
 		268B6B611919A2574F0668F36E7F939A /* core.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = core.h; path = include/xlsxwriter/core.h; sourceTree = "<group>"; };
 		268EE3789D7490A16FD4FF94F1059F44 /* mk_filterPages_slotSaveIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_filterPages_slotSaveIcon@2x.png"; path = "MKFilterPagesModule/Assets/mk_filterPages_slotSaveIcon@2x.png"; sourceTree = "<group>"; };
 		26C4442A5E9647DF446C94BE61DFC8E2 /* mk_customUI_keyboardDelIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_keyboardDelIcon@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_keyboardDelIcon@2x.png"; sourceTree = "<group>"; };
 		26D0C6E1AC55D80C0516547086587126 /* ag_delete_disableIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_delete_disableIcon@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_delete_disableIcon@3x.png"; sourceTree = "<group>"; };
-		271CCB8BF6E5C90CBBCD724301E7443D /* mz_strm_buf.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_buf.c; path = SSZipArchive/minizip/mz_strm_buf.c; sourceTree = "<group>"; };
+		271CCB8BF6E5C90CBBCD724301E7443D /* mz_strm_buf.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_buf.c; path = SSZipArchive/minizip/mz_strm_buf.c; sourceTree = "<group>"; };
 		272C244A3C84773CCDB270DE0488F74D /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
 		27857B429F83E7BC23AA9561539923A5 /* MJRefreshNormalTrailer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshNormalTrailer.h; path = MJRefresh/Custom/Trailer/MJRefreshNormalTrailer.h; sourceTree = "<group>"; };
 		28251EBB75355D21871B025E4E827BEF /* MKFilterByPirProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByPirProtocol.h; path = MKFilterPagesModule/Classes/FilterByPirPage/Protocol/MKFilterByPirProtocol.h; sourceTree = "<group>"; };
 		28F92091CD4D80225299E033093D8ACD /* MKAGBleSettingsModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGBleSettingsModel.m; sourceTree = "<group>"; };
 		29292D2F64C7B9A81501F2F26D03AC04 /* Toast-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Toast-dummy.m"; sourceTree = "<group>"; };
 		29774EBCB2804115D88E3194F1C94B7C /* MKExcelCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKExcelCell.h; path = MKBaseModuleLibrary/Classes/Tools/MKExcelManager/MKExcelCell.h; sourceTree = "<group>"; };
-		29C1784983D1486CF7916ABB0CCBFFF6 /* rich_value_rel.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rich_value_rel.c; path = src/rich_value_rel.c; sourceTree = "<group>"; };
+		29C1784983D1486CF7916ABB0CCBFFF6 /* rich_value_rel.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = rich_value_rel.c; path = src/rich_value_rel.c; sourceTree = "<group>"; };
 		29F0DA56438CA5B0867D009A06265DE1 /* mz_strm_pkcrypt.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_strm_pkcrypt.h; path = SSZipArchive/minizip/mz_strm_pkcrypt.h; sourceTree = "<group>"; };
 		2ADA18DC5F6E4F7ADF0B98EF6236BF40 /* MKAGSynDataController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGSynDataController.h; sourceTree = "<group>"; };
 		2ADDCEB7D86DF4FC0C6480EE6EB371BA /* libxlsxwriter-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "libxlsxwriter-Info.plist"; sourceTree = "<group>"; };
@@ -1563,7 +1563,7 @@
 		2B5176A3D2636B4CCA1EA0EA551DAE0B /* MKFilterByBeaconController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByBeaconController.h; path = MKFilterPagesModule/Classes/FilterByBeaconPage/Controller/MKFilterByBeaconController.h; sourceTree = "<group>"; };
 		2B8868F7FB58D3440457C64505C72B6A /* UIView+MLInputDodger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MLInputDodger.h"; path = "Classes/UIView+MLInputDodger.h"; sourceTree = "<group>"; };
 		2B9254419A0BF33F11A0CA2D4056382B /* MKAGFilterByRawDataModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterByRawDataModel.m; sourceTree = "<group>"; };
-		2B94D41F759937D5F3F4455649B9E846 /* MKLoRaWAN-ST.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = "MKLoRaWAN-ST.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		2B94D41F759937D5F3F4455649B9E846 /* MKLoRaWAN-ST.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = "MKLoRaWAN-ST.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		2BA95B7FD7EC2A749A02D91E941829E0 /* MKCAFileSelectController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKCAFileSelectController.h; path = MKCustomUIModule/Classes/Controller/CASelectPage/Controller/MKCAFileSelectController.h; sourceTree = "<group>"; };
 		2BCAD7700C85649DBF3A19F46832D648 /* MJRefreshTrailer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshTrailer.m; path = MJRefresh/Base/MJRefreshTrailer.m; sourceTree = "<group>"; };
 		2D0C2021E4C003EE85C4B377567AB5E7 /* MKAGLCGpsFixModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGLCGpsFixModel.h; sourceTree = "<group>"; };
@@ -1583,23 +1583,23 @@
 		3014D77659255772D117377C1F4D2E75 /* MKAGFilterByBXPTagModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByBXPTagModel.h; sourceTree = "<group>"; };
 		30AC0B44A70FCC85A08B308B983965B8 /* mk_customUI_sliderThumbIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_sliderThumbIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_sliderThumbIcon@3x.png"; sourceTree = "<group>"; };
 		317305507127822B13AD6E72A53D62F1 /* MKAGTimeSegmentedAddCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGTimeSegmentedAddCell.h; sourceTree = "<group>"; };
-		31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST-MKLoRaWAN-ST */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MKLoRaWAN-ST-MKLoRaWAN-ST"; path = "MKLoRaWAN-ST.bundle"; sourceTree = BUILT_PRODUCTS_DIR; };
+		31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MKLoRaWAN-ST.bundle"; sourceTree = BUILT_PRODUCTS_DIR; };
 		31E020767371A7FFD8C0FE8775CD0D09 /* SettingsManager+Async.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "SettingsManager+Async.swift"; path = "iOSMcuManagerLibrary/Source/Managers/SettingsManager+Async.swift"; sourceTree = "<group>"; };
 		32062A1A557DF1E2063C1FD8F474597C /* MJRefreshFooter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshFooter.h; path = MJRefresh/Base/MJRefreshFooter.h; sourceTree = "<group>"; };
-		324B6E9D3B00CD20003C14E73B6D2EE3 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MKFilterPagesModule; path = MKFilterPagesModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		324B6E9D3B00CD20003C14E73B6D2EE3 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKFilterPagesModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		32BB58F1DBC518E1DD68122D76EB407C /* NSObject+MKModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+MKModel.h"; path = "MKBaseModuleLibrary/Classes/Category/NSObject+MKModel.h"; sourceTree = "<group>"; };
 		32C5B167AB2B0FF95F634644B1F19FEB /* HHInteractionTiltedTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHInteractionTiltedTransition.h; path = HHTransition/HHInteractionTiltedTransition.h; sourceTree = "<group>"; };
-		32E5FEDDF604AE28B4EDFCAE57729F3E /* relationships.c */ = {isa = PBXFileReference; includeInIndex = 1; name = relationships.c; path = src/relationships.c; sourceTree = "<group>"; };
+		32E5FEDDF604AE28B4EDFCAE57729F3E /* relationships.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = relationships.c; path = src/relationships.c; sourceTree = "<group>"; };
 		332B4200B633856C920DA3C915F8BF74 /* UISegmentedControl+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UISegmentedControl+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/UISegmentedControl+MKAdd.h"; sourceTree = "<group>"; };
-		3341AA51FE8AF36DF37590425D188F14 /* HHTransition */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = HHTransition; path = HHTransition.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3341AA51FE8AF36DF37590425D188F14 /* HHTransition.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = HHTransition.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3377A20AE00F2EF8B35E3CC6016EC27E /* MKHaveRefreshCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKHaveRefreshCollectionView.m; path = MKCustomUIModule/Classes/View/HaveRefreshView/MKHaveRefreshCollectionView.m; sourceTree = "<group>"; };
 		339FC2D0EC2C513EF641B4D8A73FDA5F /* MKAGBatteryConsumptionModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGBatteryConsumptionModel.m; sourceTree = "<group>"; };
 		34026E842876ED658E079330565A4811 /* MKAGMotionModeModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGMotionModeModel.m; sourceTree = "<group>"; };
 		3439B34E3F853DBE4EB54993C42B7455 /* McuMgrBleTransport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = McuMgrBleTransport.swift; path = iOSMcuManagerLibrary/Source/Bluetooth/McuMgrBleTransport.swift; sourceTree = "<group>"; };
 		344FAE2B35C456918213244F3603EA92 /* MKAboutPageCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKAboutPageCell.h; path = MKCustomUIModule/Classes/Controller/MKAboutPage/View/MKAboutPageCell.h; sourceTree = "<group>"; };
 		34B7BE72FD04797C764B8A0CD191FC77 /* custom.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = custom.h; path = include/xlsxwriter/custom.h; sourceTree = "<group>"; };
-		3518278A0689D55B7EB158BBB477A2B9 /* theme.c */ = {isa = PBXFileReference; includeInIndex = 1; name = theme.c; path = src/theme.c; sourceTree = "<group>"; };
+		3518278A0689D55B7EB158BBB477A2B9 /* theme.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = theme.c; path = src/theme.c; sourceTree = "<group>"; };
 		358FA02B1DAF745FB925BC7E9DFB7035 /* ag_slotSaveIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_slotSaveIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_slotSaveIcon@2x.png"; sourceTree = "<group>"; };
 		35E72D5B5F251977D4264830975E2D59 /* CTMediator-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CTMediator-Info.plist"; sourceTree = "<group>"; };
 		3617BA6DF64E00665671DBDDE250A7EC /* SSZipArchive-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SSZipArchive-prefix.pch"; sourceTree = "<group>"; };
@@ -1616,11 +1616,11 @@
 		37C1FF8A2659802FE740074BD5EE3320 /* NSBundle+MJRefresh.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSBundle+MJRefresh.h"; path = "MJRefresh/NSBundle+MJRefresh.h"; sourceTree = "<group>"; };
 		37DC19FA9922DE65A01D630951C70D8F /* MJRefreshHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshHeader.h; path = MJRefresh/Base/MJRefreshHeader.h; sourceTree = "<group>"; };
 		381FCF25CC679777D80FCD445DCD872B /* UIColor+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIColor+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/UIColor+MKAdd.h"; sourceTree = "<group>"; };
-		388486B76E712DF6AC846E6A8B01F0DB /* mz_crypt.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_crypt.c; path = SSZipArchive/minizip/mz_crypt.c; sourceTree = "<group>"; };
+		388486B76E712DF6AC846E6A8B01F0DB /* mz_crypt.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_crypt.c; path = SSZipArchive/minizip/mz_crypt.c; sourceTree = "<group>"; };
 		3886AE54CB3A9D921880B830D9364C78 /* mk_customUI_addUsIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_addUsIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_addUsIcon@3x.png"; sourceTree = "<group>"; };
 		38A8A561ECE39481DE61A91BB8E34E5D /* MKRegularsDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKRegularsDefine.h; path = MKBaseModuleLibrary/Classes/Defines/MKRegularsDefine.h; sourceTree = "<group>"; };
 		38B00C832B232BAFDEC12755C2FBC78E /* Pods-MKLoRaWAN-ST_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MKLoRaWAN-ST_Example.release.xcconfig"; sourceTree = "<group>"; };
-		392C940B85043C7AB45E057B9365D6EB /* mz_os.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_os.c; path = SSZipArchive/minizip/mz_os.c; sourceTree = "<group>"; };
+		392C940B85043C7AB45E057B9365D6EB /* mz_os.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_os.c; path = SSZipArchive/minizip/mz_os.c; sourceTree = "<group>"; };
 		399563E05916B46638050E42307FA9BE /* MASCompositeConstraint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASCompositeConstraint.h; path = Masonry/MASCompositeConstraint.h; sourceTree = "<group>"; };
 		3A51EC270157409AE179A80731E0C27D /* SSZipArchive.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SSZipArchive.debug.xcconfig; sourceTree = "<group>"; };
 		3B369804F1325B776127C7C7B590A723 /* NSDate+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDate+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/NSDate+MKAdd.m"; sourceTree = "<group>"; };
@@ -1635,8 +1635,8 @@
 		3EA050B62F1C9D4213F451413B2561EF /* MJRefreshConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshConfig.h; path = MJRefresh/MJRefreshConfig.h; sourceTree = "<group>"; };
 		3F41AC98E7F1259285FC7BEE588A12D6 /* MKDeviceInfoDfuCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKDeviceInfoDfuCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKDeviceInfoDfuCell/MKDeviceInfoDfuCell.h; sourceTree = "<group>"; };
 		3F46D375079CCC6EE1527DB15C439302 /* MKAGFilterByRawDataController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterByRawDataController.m; sourceTree = "<group>"; };
-		3F715135C939FA40CCDD36334118E083 /* utility.c */ = {isa = PBXFileReference; includeInIndex = 1; name = utility.c; path = src/utility.c; sourceTree = "<group>"; };
-		3F879CC1CBF89211DA3A978A9B27FF57 /* styles.c */ = {isa = PBXFileReference; includeInIndex = 1; name = styles.c; path = src/styles.c; sourceTree = "<group>"; };
+		3F715135C939FA40CCDD36334118E083 /* utility.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = utility.c; path = src/utility.c; sourceTree = "<group>"; };
+		3F879CC1CBF89211DA3A978A9B27FF57 /* styles.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = styles.c; path = src/styles.c; sourceTree = "<group>"; };
 		3FABD79D0BFD76E4D419E6C4ECB57902 /* xlsxwriter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = xlsxwriter.h; path = include/xlsxwriter.h; sourceTree = "<group>"; };
 		3FBB13D9D9B69B268D3052AEB6624DE0 /* Toast.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Toast.modulemap; sourceTree = "<group>"; };
 		3FCA520A18793E500B360768C8632558 /* MJRefreshBackFooter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshBackFooter.h; path = MJRefresh/Base/MJRefreshBackFooter.h; sourceTree = "<group>"; };
@@ -1674,14 +1674,14 @@
 		47E5212C7E5ED0655CA27E090EC32D16 /* ag_scan_voltageIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_scan_voltageIcon@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_scan_voltageIcon@3x.png"; sourceTree = "<group>"; };
 		48571A3FAA6BA9C409A8F2BF28215BDF /* McuMgrPackage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = McuMgrPackage.swift; path = iOSMcuManagerLibrary/Source/McuMgrPackage.swift; sourceTree = "<group>"; };
 		4859712E8A069BF5203605E3BFD1D5D5 /* ag_position_tabBarUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_position_tabBarUnselected@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_position_tabBarUnselected@2x.png"; sourceTree = "<group>"; };
-		48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = ZIPFoundation; path = ZIPFoundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZIPFoundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		49A2FB83FC3E4EFE76D906A891DDF8D6 /* McuMgrLogDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = McuMgrLogDelegate.swift; path = iOSMcuManagerLibrary/Source/McuMgrLogDelegate.swift; sourceTree = "<group>"; };
 		49D55AF9F7BC229FB900118E8BD43370 /* MKAGBatteryConsumptionModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGBatteryConsumptionModel.h; sourceTree = "<group>"; };
 		4A083A36D96F5F30674F044EB5F1B037 /* worksheet.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = worksheet.h; path = include/xlsxwriter/worksheet.h; sourceTree = "<group>"; };
 		4A21EC5931F00964550C3C98F8ED149E /* MKAGDebuggerButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGDebuggerButton.h; sourceTree = "<group>"; };
 		4A3C11E2BF0583B6B61D1A57CFB578E2 /* MKAGReportTimePointCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGReportTimePointCell.m; sourceTree = "<group>"; };
 		4A57E790F61B2D3ED4C8C988DA9E247D /* McuMgrTransport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = McuMgrTransport.swift; path = iOSMcuManagerLibrary/Source/McuMgrTransport.swift; sourceTree = "<group>"; };
-		4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN-ST */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "MKLoRaWAN-ST"; path = MKLoRaWAN_ST.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN_ST.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKLoRaWAN_ST.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4AE0FAA2AB692DCDA32C6E42BF7A2429 /* MKAGAboutController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGAboutController.m; sourceTree = "<group>"; };
 		4AEB5DC95280745EC0E393D49EF86D85 /* MJRefreshGifHeader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshGifHeader.m; path = MJRefresh/Custom/Header/MJRefreshGifHeader.m; sourceTree = "<group>"; };
 		4AEBBD556C02C0A832F2F9889131DB9D /* SingleValueEncodingContainer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SingleValueEncodingContainer.swift; path = Sources/Encoder/SingleValueEncodingContainer.swift; sourceTree = "<group>"; };
@@ -1706,7 +1706,7 @@
 		502A40327920F29BBE9DE649C50DCAB8 /* MKDFUWapper-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKDFUWapper-prefix.pch"; sourceTree = "<group>"; };
 		506275686F13B5F26C42DB15595D19DD /* UIView+HHTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+HHTransition.h"; path = "HHTransition/UIView+HHTransition.h"; sourceTree = "<group>"; };
 		50CB40309EABE3F2D3ED5FA67043A541 /* MKBaseModuleLibrary-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKBaseModuleLibrary-prefix.pch"; sourceTree = "<group>"; };
-		51E075B59612C9CA24C53F7360C89B1F /* app.c */ = {isa = PBXFileReference; includeInIndex = 1; name = app.c; path = src/app.c; sourceTree = "<group>"; };
+		51E075B59612C9CA24C53F7360C89B1F /* app.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = app.c; path = src/app.c; sourceTree = "<group>"; };
 		523CA60609FF1F0A14B8304A9A8DB715 /* MJRefresh-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MJRefresh-prefix.pch"; sourceTree = "<group>"; };
 		528365B6BB6FB8E6B99BA83954A4B5B6 /* MKAGDatabaseManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDatabaseManager.m; sourceTree = "<group>"; };
 		5302CBDA6544AC16DF7A69DF64D227F0 /* zip.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = zip.h; path = include/xlsxwriter/third_party/zip.h; sourceTree = "<group>"; };
@@ -1714,23 +1714,23 @@
 		53CEC7D03A1178B593383EE712111EEC /* ag_scan_lowBatteryIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_scan_lowBatteryIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_scan_lowBatteryIcon@2x.png"; sourceTree = "<group>"; };
 		53D12D6674C919DFDE1F782CF8307E63 /* MKBLEBaseSDKAdopter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKBLEBaseSDKAdopter.h; path = MKBaseBleModule/Classes/MKBLEBaseSDKAdopter.h; sourceTree = "<group>"; };
 		5459C96667C4494F6EDC574D19EE4F4A /* ag_debuggerUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_debuggerUnselected@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_debuggerUnselected@2x.png"; sourceTree = "<group>"; };
-		54CC50751A9B69440CCC2B9DF1C81BBD /* table.c */ = {isa = PBXFileReference; includeInIndex = 1; name = table.c; path = src/table.c; sourceTree = "<group>"; };
+		54CC50751A9B69440CCC2B9DF1C81BBD /* table.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = table.c; path = src/table.c; sourceTree = "<group>"; };
 		552C3D685D2583A6F8D9EE9510119563 /* UIScrollView+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIScrollView+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/UIScrollView+MKAdd.m"; sourceTree = "<group>"; };
 		555A438A5ABA2467C69A21EB95596051 /* View+MASAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "View+MASAdditions.m"; path = "Masonry/View+MASAdditions.m"; sourceTree = "<group>"; };
 		55AA49945DC876BE8B73D3064D06AC0B /* MKAGManDownController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGManDownController.h; sourceTree = "<group>"; };
-		55E0AFD333353D71ACC2207149E879D6 /* Toast */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Toast; path = Toast.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		561145E4ACB2296BF2D6518BBB791684 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Toast/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		55E0AFD333353D71ACC2207149E879D6 /* Toast.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Toast.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		561145E4ACB2296BF2D6518BBB791684 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Toast/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		563B76DEC685026474C79F9E2B6CB610 /* HHBaseAnimatedTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHBaseAnimatedTransition.h; path = HHTransition/HHBaseAnimatedTransition.h; sourceTree = "<group>"; };
 		5660A53DFEBDA221E0A65181B19ABD4D /* CircleProgressBar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CircleProgressBar-Info.plist"; sourceTree = "<group>"; };
 		57602DBBEBD2047706F9F3D82BF839B8 /* MKAGAxisSettingDataModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGAxisSettingDataModel.m; sourceTree = "<group>"; };
 		57628B199C80D5646B143D0634B94F3E /* MKFilterByUIDController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByUIDController.h; path = MKFilterPagesModule/Classes/FilterByUIDPage/Controller/MKFilterByUIDController.h; sourceTree = "<group>"; };
 		57D0EE624EECD8A73976BF9C29C4F940 /* MKFilterRawAdvDataCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterRawAdvDataCell.m; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKFilterRawAdvDataCell/MKFilterRawAdvDataCell.m; sourceTree = "<group>"; };
 		57D154E02B29C7A2A10E2E8DCF75AF07 /* MKAGBroadcastTxPowerCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGBroadcastTxPowerCell.m; sourceTree = "<group>"; };
-		582C1DB8229E684539960C8EE9AAE438 /* tmpfileplus.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tmpfileplus.c; path = third_party/tmpfileplus/tmpfileplus.c; sourceTree = "<group>"; };
+		582C1DB8229E684539960C8EE9AAE438 /* tmpfileplus.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = tmpfileplus.c; path = third_party/tmpfileplus/tmpfileplus.c; sourceTree = "<group>"; };
 		5859F49EAB6132965B1118DE7EEF940B /* MKFilterBeaconCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterBeaconCell.m; path = MKCustomUIModule/Classes/Cell/FilterCell/FilterBeaconCell/MKFilterBeaconCell.m; sourceTree = "<group>"; };
 		586555FE86FC732E5B1A822F7DADC40B /* MKFilterByTLMController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByTLMController.h; path = MKFilterPagesModule/Classes/FilterByTLMPage/Controller/MKFilterByTLMController.h; sourceTree = "<group>"; };
 		58919AA57D87436157CF399E3F857276 /* Masonry-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Masonry-umbrella.h"; sourceTree = "<group>"; };
-		589C422B10882547AF41455048790E5C /* hash_table.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hash_table.c; path = src/hash_table.c; sourceTree = "<group>"; };
+		589C422B10882547AF41455048790E5C /* hash_table.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = hash_table.c; path = src/hash_table.c; sourceTree = "<group>"; };
 		58C73A2D40D2F8643829DA2CF75AD752 /* MASConstraint.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MASConstraint.m; path = Masonry/MASConstraint.m; sourceTree = "<group>"; };
 		5932134220D0757A88597E0C4E6514EE /* MJRefreshAutoNormalFooter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshAutoNormalFooter.h; path = MJRefresh/Custom/Footer/Auto/MJRefreshAutoNormalFooter.h; sourceTree = "<group>"; };
 		594B23B20CC5DFF0D2E2568DAADA1D9C /* MKAGLoRaAppSettingController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGLoRaAppSettingController.h; sourceTree = "<group>"; };
@@ -1764,7 +1764,7 @@
 		60A6F420400B45CF6943C0D4092D3282 /* MJRefreshConst.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshConst.h; path = MJRefresh/MJRefreshConst.h; sourceTree = "<group>"; };
 		60F41CF30470590BA4A4143923336287 /* McuMgrBleTransport+CBCentralManagerDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "McuMgrBleTransport+CBCentralManagerDelegate.swift"; path = "iOSMcuManagerLibrary/Source/Bluetooth/McuMgrBleTransport+CBCentralManagerDelegate.swift"; sourceTree = "<group>"; };
 		612B7DADB1981954A5FFE4085D291645 /* Data+McuManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Data+McuManager.swift"; path = "iOSMcuManagerLibrary/Source/Extensions/Data+McuManager.swift"; sourceTree = "<group>"; };
-		6144BC5A1C7AF874AC0718348F9BD08A /* mz_strm_pkcrypt.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_pkcrypt.c; path = SSZipArchive/minizip/mz_strm_pkcrypt.c; sourceTree = "<group>"; };
+		6144BC5A1C7AF874AC0718348F9BD08A /* mz_strm_pkcrypt.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_pkcrypt.c; path = SSZipArchive/minizip/mz_strm_pkcrypt.c; sourceTree = "<group>"; };
 		617D75BE980F49620F49E89624EC84B6 /* ag_delete_disableIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_delete_disableIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_delete_disableIcon@2x.png"; sourceTree = "<group>"; };
 		62125B1F50A4B22FB7E4469F16D0EE70 /* ag_export_disableIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_export_disableIcon@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_export_disableIcon@3x.png"; sourceTree = "<group>"; };
 		628D9CBF004FAD3FBA343872317BB958 /* CTMediator.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CTMediator.debug.xcconfig; sourceTree = "<group>"; };
@@ -1786,7 +1786,7 @@
 		6728F01BE89832E82513A703365C7810 /* MKAGBatteryInfoCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGBatteryInfoCell.h; sourceTree = "<group>"; };
 		6741BA530D372660A6D0ED3D0160A018 /* MJRefreshHeader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshHeader.m; path = MJRefresh/Base/MJRefreshHeader.m; sourceTree = "<group>"; };
 		67515CE1FF0428D676B12D1F7DD4FD53 /* UIView+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/UIView+MKAdd.m"; sourceTree = "<group>"; };
-		6754A74EDF7C9657ADBB3CF44F08B688 /* md5.c */ = {isa = PBXFileReference; includeInIndex = 1; name = md5.c; path = third_party/md5/md5.c; sourceTree = "<group>"; };
+		6754A74EDF7C9657ADBB3CF44F08B688 /* md5.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = md5.c; path = third_party/md5/md5.c; sourceTree = "<group>"; };
 		677BFA8C614039EE5D1179AE7A41D3BE /* mk_customUI_addIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_addIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_addIcon@3x.png"; sourceTree = "<group>"; };
 		679A2AB1EF054637B125E71AD9FFACCB /* MLInputDodger-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MLInputDodger-Info.plist"; sourceTree = "<group>"; };
 		67AEC2B0D90C0D008087814DECC5CE51 /* MKAGDownlinkController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGDownlinkController.h; sourceTree = "<group>"; };
@@ -1794,13 +1794,13 @@
 		689B19F1DAFE4FBC20EB5596D0B1851B /* MKAGManDownController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGManDownController.m; sourceTree = "<group>"; };
 		68DA04B1897153015BFD7BFC9A5C3BB7 /* UIScrollView+MLInputDodger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIScrollView+MLInputDodger.m"; path = "Classes/UIScrollView+MLInputDodger.m"; sourceTree = "<group>"; };
 		68F17A8AC8AEF85F8023D75214A62CB1 /* mk_customUI_listButtonUnselectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_listButtonUnselectedIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_listButtonUnselectedIcon@3x.png"; sourceTree = "<group>"; };
-		68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CTMediator; path = CTMediator.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CTMediator.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		68FFBADFD5F36810D163BF0AE3C12DF7 /* MJRefreshComponent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshComponent.h; path = MJRefresh/Base/MJRefreshComponent.h; sourceTree = "<group>"; };
-		6905D1D581398937C4BA46D3C7DEA7C2 /* chart.c */ = {isa = PBXFileReference; includeInIndex = 1; name = chart.c; path = src/chart.c; sourceTree = "<group>"; };
+		6905D1D581398937C4BA46D3C7DEA7C2 /* chart.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = chart.c; path = src/chart.c; sourceTree = "<group>"; };
 		690B64684C4F299DCC89EB1249AAF3B2 /* FMDatabasePool.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FMDatabasePool.h; path = src/fmdb/FMDatabasePool.h; sourceTree = "<group>"; };
 		6972686A1B0BBB93DF2BCF4CE430600F /* MKFilterByURLController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterByURLController.m; path = MKFilterPagesModule/Classes/FilterByURLPage/Controller/MKFilterByURLController.m; sourceTree = "<group>"; };
 		69771F41C62E886BF1D15ECABBC3698F /* HHTransition-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "HHTransition-umbrella.h"; sourceTree = "<group>"; };
-		69BB5ABC163DFBDAF89EEE051ECDA033 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Sources/ZIPFoundation/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		69BB5ABC163DFBDAF89EEE051ECDA033 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Sources/ZIPFoundation/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		69BB64969F07455EBC61655E5FD08889 /* MKAGDeviceSettingModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDeviceSettingModel.m; sourceTree = "<group>"; };
 		69CA5C4022F273C2D2763278BC30BD6B /* MKMixedChoiceCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKMixedChoiceCell.m; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKMixedChoiceCell/MKMixedChoiceCell.m; sourceTree = "<group>"; };
 		6A91CEE399390319B5E78F3EF5698DE8 /* LogManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LogManager.swift; path = iOSMcuManagerLibrary/Source/Managers/LogManager.swift; sourceTree = "<group>"; };
@@ -1817,7 +1817,7 @@
 		6C1388CE910DDBCE421C915D3E523C30 /* MKAGVibrationController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGVibrationController.h; sourceTree = "<group>"; };
 		6C48094195E911B698F354709B44851B /* MJRefresh-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MJRefresh-dummy.m"; sourceTree = "<group>"; };
 		6C49148E862352B88889BC7A47DD2575 /* MKMQTTUserCredentialsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKMQTTUserCredentialsView.h; path = MKCustomUIModule/Classes/MQTTServerView/UserCredentials/MKMQTTUserCredentialsView.h; sourceTree = "<group>"; };
-		6C6DDDD9E86F632CDBC22F10D5EC75FE /* mz_compat.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_compat.c; path = SSZipArchive/minizip/mz_compat.c; sourceTree = "<group>"; };
+		6C6DDDD9E86F632CDBC22F10D5EC75FE /* mz_compat.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_compat.c; path = SSZipArchive/minizip/mz_compat.c; sourceTree = "<group>"; };
 		6CAF80E1E82F0722A71E3801B3B07F27 /* MKLoRaWAN-ST-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKLoRaWAN-ST-umbrella.h"; sourceTree = "<group>"; };
 		6CC3C27DCE9FA2EDF761FC22CE1A3E04 /* Pods-MKLoRaWAN-ST_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-MKLoRaWAN-ST_Example-frameworks.sh"; sourceTree = "<group>"; };
 		6CEEBE10BC6C6A820B35317197E0F7E7 /* FMDB.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FMDB.modulemap; sourceTree = "<group>"; };
@@ -1849,12 +1849,12 @@
 		725C5D9637C5897FBA5FB2D2A44648F0 /* MKAGLCGpsFixController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGLCGpsFixController.m; sourceTree = "<group>"; };
 		7281E716024A608E9FDBE87E414B9F8F /* MJRefreshNormalHeader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshNormalHeader.m; path = MJRefresh/Custom/Header/MJRefreshNormalHeader.m; sourceTree = "<group>"; };
 		7364BAEFE8462FC80979B1DEC36D5E98 /* MKAGPositionController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGPositionController.m; sourceTree = "<group>"; };
-		737F6B7BDB500A05F20FC54DB5109B60 /* mz_zip.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_zip.c; path = SSZipArchive/minizip/mz_zip.c; sourceTree = "<group>"; };
-		73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = iOSMcuManagerLibrary; path = iOSMcuManagerLibrary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		737F6B7BDB500A05F20FC54DB5109B60 /* mz_zip.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_zip.c; path = SSZipArchive/minizip/mz_zip.c; sourceTree = "<group>"; };
+		73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = iOSMcuManagerLibrary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		74067CA1E2B2EB8CAC39C57224D9786B /* MKLoRaWAN-ST.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "MKLoRaWAN-ST.release.xcconfig"; sourceTree = "<group>"; };
 		7413649B661BF7DFD2327574805AC302 /* MKAGDeviceInfoModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDeviceInfoModel.m; sourceTree = "<group>"; };
 		74219F0791C6B353D69D036DDD257B01 /* mk_customUI_switchSelectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_switchSelectedIcon@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_switchSelectedIcon@2x.png"; sourceTree = "<group>"; };
-		745345A23B700F435854B6BFDD42703B /* shared_strings.c */ = {isa = PBXFileReference; includeInIndex = 1; name = shared_strings.c; path = src/shared_strings.c; sourceTree = "<group>"; };
+		745345A23B700F435854B6BFDD42703B /* shared_strings.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = shared_strings.c; path = src/shared_strings.c; sourceTree = "<group>"; };
 		74DD2BF8AE0BC9693E745C68CCBAC53C /* FMDB-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FMDB-dummy.m"; sourceTree = "<group>"; };
 		74E8B4EA97880BDDDA291B999E7BCB9B /* MKAlertView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKAlertView.m; path = MKCustomUIModule/Classes/View/MKAlertView/MKAlertView.m; sourceTree = "<group>"; };
 		74FB26B9C2D8A07012D51A375E9F2072 /* MKTextFieldCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKTextFieldCell.m; path = MKCustomUIModule/Classes/Cell/NormalCell/MKTextFieldCell/MKTextFieldCell.m; sourceTree = "<group>"; };
@@ -1873,12 +1873,12 @@
 		77997518A11C5264B46B1DA7C26E6B77 /* libxlsxwriter-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "libxlsxwriter-prefix.pch"; sourceTree = "<group>"; };
 		785D95E8567D383EB09692E1EFAE214E /* MKAGFilterByUIDModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterByUIDModel.m; sourceTree = "<group>"; };
 		78826484F4F1A2E5AFE9C58BF9241832 /* String+McuManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "String+McuManager.swift"; path = "iOSMcuManagerLibrary/Source/Extensions/String+McuManager.swift"; sourceTree = "<group>"; };
-		7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CircleProgressBar; path = CircleProgressBar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MKCustomUIModule; path = MKCustomUIModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CircleProgressBar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKCustomUIModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		79CEC02623F63B1B494ED126FC381512 /* ZIPFoundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZIPFoundation-prefix.pch"; sourceTree = "<group>"; };
 		7A35B49FF3F5990369C255BAEA664584 /* ZipArchive.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ZipArchive.h; path = SSZipArchive/include/ZipArchive.h; sourceTree = "<group>"; };
 		7A709155CAB02511E7AA44DAFBDDF3C3 /* iOSMcuManagerLibrary-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "iOSMcuManagerLibrary-dummy.m"; sourceTree = "<group>"; };
-		7AAD8840148E5A7B653A02628BCB4ACB /* mz_crypt_apple.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_crypt_apple.c; path = SSZipArchive/minizip/mz_crypt_apple.c; sourceTree = "<group>"; };
+		7AAD8840148E5A7B653A02628BCB4ACB /* mz_crypt_apple.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_crypt_apple.c; path = SSZipArchive/minizip/mz_crypt_apple.c; sourceTree = "<group>"; };
 		7B57A86A2001AFBE7B49AF7F9D503C93 /* ViewController+MASAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "ViewController+MASAdditions.m"; path = "Masonry/ViewController+MASAdditions.m"; sourceTree = "<group>"; };
 		7B70F749C7719B076BC82D2493B1FDD5 /* ResourceBundle-MKBaseModuleLibrary-MKBaseModuleLibrary-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MKBaseModuleLibrary-MKBaseModuleLibrary-Info.plist"; sourceTree = "<group>"; };
 		7BC407403E2338D901C8741E377234F3 /* MKAGDeviceInfoModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGDeviceInfoModel.h; sourceTree = "<group>"; };
@@ -1895,7 +1895,7 @@
 		7D6B953F210F327F73632FAA24BA3BB2 /* MKAGSelftestController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGSelftestController.m; sourceTree = "<group>"; };
 		7DE1FA79D45F684420F0EDC85A403065 /* MKFilterByBXPTagController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByBXPTagController.h; path = MKFilterPagesModule/Classes/FilterByBXPTagPage/Controller/MKFilterByBXPTagController.h; sourceTree = "<group>"; };
 		7E267DA99F2368F9BC5C7CF2C9D98987 /* MKDFUWapper-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKDFUWapper-umbrella.h"; sourceTree = "<group>"; };
-		7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh-MJRefresh.Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MJRefresh-MJRefresh.Privacy"; path = MJRefresh.Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh.Privacy.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MJRefresh.Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		7E6248F97B3F33FB85887BCA51236FFC /* ag_export_disableIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_export_disableIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_export_disableIcon@2x.png"; sourceTree = "<group>"; };
 		7E839626E5CE6449A86FCA09E8F547EB /* MKAGSynDataController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGSynDataController.m; sourceTree = "<group>"; };
 		7EAD7C59676910370C98B61F364C8872 /* ag_setting_tabBarUnselected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_setting_tabBarUnselected@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_setting_tabBarUnselected@3x.png"; sourceTree = "<group>"; };
@@ -1946,7 +1946,7 @@
 		88F24FB2D6C7C3051A92DDBB828816DD /* ImageManager+Async.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ImageManager+Async.swift"; path = "iOSMcuManagerLibrary/Source/Managers/ImageManager+Async.swift"; sourceTree = "<group>"; };
 		89092169EEF4041865C88FECD18E5BE2 /* MKAGScanController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGScanController.m; sourceTree = "<group>"; };
 		89393F492A8467263023EBE9F1BF86EA /* MKAGTimeSegmentedController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGTimeSegmentedController.h; sourceTree = "<group>"; };
-		8978EEA30EEA231818FF939475CD0708 /* mz_strm_wzaes.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_wzaes.c; path = SSZipArchive/minizip/mz_strm_wzaes.c; sourceTree = "<group>"; };
+		8978EEA30EEA231818FF939475CD0708 /* mz_strm_wzaes.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_wzaes.c; path = SSZipArchive/minizip/mz_strm_wzaes.c; sourceTree = "<group>"; };
 		899EFA10391C3D3283B989AA48F3439F /* MKRawAdvDataOperationCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKRawAdvDataOperationCell.h; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKRawAdvDataOperationCell/MKRawAdvDataOperationCell.h; sourceTree = "<group>"; };
 		8A458C7B06DBA08233D5C51F28DB8545 /* HHPresentTiltedTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHPresentTiltedTransition.m; path = HHTransition/HHPresentTiltedTransition.m; sourceTree = "<group>"; };
 		8A82E7395B8EC08D7C12359AF31BF731 /* ag_setting_tabBarSelected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_setting_tabBarSelected@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_setting_tabBarSelected@3x.png"; sourceTree = "<group>"; };
@@ -1958,7 +1958,7 @@
 		8C6543F12C948741AD79B7D27E3FB008 /* MKAGOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKAGOperation.h; path = "MKLoRaWAN-ST/Classes/SDK/MKAGOperation.h"; sourceTree = "<group>"; };
 		8CBD238E0CCF64A36CD925CDD7EB03F8 /* MKAGMessageTypeModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGMessageTypeModel.m; sourceTree = "<group>"; };
 		8CC5F6CF2F886F0421E5E5E04D74762E /* SuitManager+Async.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "SuitManager+Async.swift"; path = "iOSMcuManagerLibrary/Source/Managers/SuitManager+Async.swift"; sourceTree = "<group>"; };
-		8CD5150BA5A4ED7C73F010F87F89D6E6 /* content_types.c */ = {isa = PBXFileReference; includeInIndex = 1; name = content_types.c; path = src/content_types.c; sourceTree = "<group>"; };
+		8CD5150BA5A4ED7C73F010F87F89D6E6 /* content_types.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = content_types.c; path = src/content_types.c; sourceTree = "<group>"; };
 		8D2363EFE6F15A95F7075DB6FF0383CF /* MJRefreshStateHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshStateHeader.h; path = MJRefresh/Custom/Header/MJRefreshStateHeader.h; sourceTree = "<group>"; };
 		8DC1536A09F22A56B2FE326D71D0C6F0 /* StatsManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StatsManager.swift; path = iOSMcuManagerLibrary/Source/Managers/StatsManager.swift; sourceTree = "<group>"; };
 		8DD92269BCB2B8CCCBB8D2B91C50BA91 /* MKAGVibrationDataModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGVibrationDataModel.m; sourceTree = "<group>"; };
@@ -1968,12 +1968,12 @@
 		8FC0EE04DCBA19BFD32D567A7B5C7932 /* ZIPFoundation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = ZIPFoundation.modulemap; sourceTree = "<group>"; };
 		8FC8C9299821BDA07A6CEE0B3A04222E /* app.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = app.h; path = include/xlsxwriter/app.h; sourceTree = "<group>"; };
 		8FD923E8154E78DD7F16475CA5C89635 /* MJRefreshBackNormalFooter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshBackNormalFooter.m; path = MJRefresh/Custom/Footer/Back/MJRefreshBackNormalFooter.m; sourceTree = "<group>"; };
-		90CA955C056A0D053FC0B460FEDDFF5A /* rich_value.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rich_value.c; path = src/rich_value.c; sourceTree = "<group>"; };
+		90CA955C056A0D053FC0B460FEDDFF5A /* rich_value.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = rich_value.c; path = src/rich_value.c; sourceTree = "<group>"; };
 		91032358055CFB67FEC9F331EA148E0B /* HHPresentBackScaleTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHPresentBackScaleTransition.h; path = HHTransition/HHPresentBackScaleTransition.h; sourceTree = "<group>"; };
 		9114D862539E9A38B9202D95BC9764A8 /* SSZipArchive-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SSZipArchive-umbrella.h"; sourceTree = "<group>"; };
 		915CBAF0D16F1A5E5325BF07A8FD1D52 /* ResultLock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResultLock.swift; path = iOSMcuManagerLibrary/Source/Utils/ResultLock.swift; sourceTree = "<group>"; };
 		917B22AD38508B9AE4267513C9948ABB /* mz_strm_split.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_strm_split.h; path = SSZipArchive/minizip/mz_strm_split.h; sourceTree = "<group>"; };
-		91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SSZipArchive; path = SSZipArchive.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SSZipArchive.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		923ED087A672BEB2DA01042287FABBB2 /* MKAGTimeSegmentedModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGTimeSegmentedModel.h; sourceTree = "<group>"; };
 		924EE0D987D3440EE81B1E0A1611FEDF /* chart.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = chart.h; path = include/xlsxwriter/chart.h; sourceTree = "<group>"; };
 		92C05110C8412B6416C6F7A54C70848E /* Pods-MKLoRaWAN-ST_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MKLoRaWAN-ST_Example.debug.xcconfig"; sourceTree = "<group>"; };
@@ -2014,20 +2014,20 @@
 		9B817927323F54DBDC6F0B7CE82FEDF7 /* MKFilterPagesModule-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MKFilterPagesModule-dummy.m"; sourceTree = "<group>"; };
 		9B8243B2C21D8187398B1CEF4C34880A /* MKNormalSliderCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKNormalSliderCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKNormalSliderCell/MKNormalSliderCell.h; sourceTree = "<group>"; };
 		9B8B695141D04B826A6E6BA0A8C98B4F /* NSArray+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSArray+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/NSArray+MKAdd.h"; sourceTree = "<group>"; };
-		9BA6BB619E734D28C311A92C2BB30785 /* packager.c */ = {isa = PBXFileReference; includeInIndex = 1; name = packager.c; path = src/packager.c; sourceTree = "<group>"; };
-		9BAE0524F476FC504163715EEDE471B9 /* mz_strm.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm.c; path = SSZipArchive/minizip/mz_strm.c; sourceTree = "<group>"; };
+		9BA6BB619E734D28C311A92C2BB30785 /* packager.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = packager.c; path = src/packager.c; sourceTree = "<group>"; };
+		9BAE0524F476FC504163715EEDE471B9 /* mz_strm.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm.c; path = SSZipArchive/minizip/mz_strm.c; sourceTree = "<group>"; };
 		9C09FA945930A09FC27117AAE27089D4 /* UTI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UTI.swift; path = iOSMcuManagerLibrary/Source/Utils/UTI.swift; sourceTree = "<group>"; };
 		9C116769CAA83C410D2FD5FEBB447946 /* MJRefreshComponent.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshComponent.m; path = MJRefresh/Base/MJRefreshComponent.m; sourceTree = "<group>"; };
-		9C55667E21E9469A6A885C0E31EA4B7D /* libxlsxwriter */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = libxlsxwriter; path = xlsxwriter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C55667E21E9469A6A885C0E31EA4B7D /* xlsxwriter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = xlsxwriter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		9CA32BC010C8104410999942F3C343E1 /* HHInteractionTopBackTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHInteractionTopBackTransition.h; path = HHTransition/HHInteractionTopBackTransition.h; sourceTree = "<group>"; };
 		9CADABB1E39417ED4EEB93850BBD8AD1 /* ResourceBundle-MKFilterPagesModule-MKFilterPagesModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MKFilterPagesModule-MKFilterPagesModule-Info.plist"; sourceTree = "<group>"; };
-		9CBBA6762FAC42B35B2596729E7FD283 /* rich_value_structure.c */ = {isa = PBXFileReference; includeInIndex = 1; name = rich_value_structure.c; path = src/rich_value_structure.c; sourceTree = "<group>"; };
+		9CBBA6762FAC42B35B2596729E7FD283 /* rich_value_structure.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = rich_value_structure.c; path = src/rich_value_structure.c; sourceTree = "<group>"; };
 		9CCC4EDEE28271D45D852BE81121598C /* MKAGTimeSegmentedAddCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGTimeSegmentedAddCell.m; sourceTree = "<group>"; };
 		9CF0DC4F7A23499629D16933CF244F24 /* CTMediator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTMediator.m; path = CTMediator/CTMediator/CTMediator.m; sourceTree = "<group>"; };
 		9D0EEA843DF8D3A96FFC55555E40EB66 /* FMDB.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FMDB.release.xcconfig; sourceTree = "<group>"; };
 		9D12F3945FBBB3333CB6EE4486031E27 /* BasicManager+Async.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "BasicManager+Async.swift"; path = "iOSMcuManagerLibrary/Source/Managers/BasicManager+Async.swift"; sourceTree = "<group>"; };
 		9D30271832092CE8AC8950114B877304 /* NSDateFormatter+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDateFormatter+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/NSDateFormatter+MKAdd.h"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		9D95CA901677EAA8F4D251E01F768477 /* MKCAFileSelectController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKCAFileSelectController.m; path = MKCustomUIModule/Classes/Controller/CASelectPage/Controller/MKCAFileSelectController.m; sourceTree = "<group>"; };
 		9DA94AC062F13D817C8FF1D6B5530572 /* MJRefresh.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MJRefresh.modulemap; sourceTree = "<group>"; };
 		9E0B17590F1DDA7F446E9CFF00D56A80 /* MKFilterEditSectionHeaderView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterEditSectionHeaderView.h; path = MKCustomUIModule/Classes/Cell/FilterCell/FilterEditSectionHeaderView/MKFilterEditSectionHeaderView.h; sourceTree = "<group>"; };
@@ -2035,7 +2035,7 @@
 		9E80C34E6D70A55CE92A7DF251B14020 /* iOSMcuManagerLibrary-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "iOSMcuManagerLibrary-prefix.pch"; sourceTree = "<group>"; };
 		9EB620721A2F64ADD81074CCCCC83179 /* ResourceBundle-Toast-Toast-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-Toast-Toast-Info.plist"; sourceTree = "<group>"; };
 		9EBAFA2925F1C01FA9F678C518CCCEC3 /* UIView+HHTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+HHTransition.m"; path = "HHTransition/UIView+HHTransition.m"; sourceTree = "<group>"; };
-		9EF499DB95593897F93CB1F22F20F525 /* mz_zip_rw.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_zip_rw.c; path = SSZipArchive/minizip/mz_zip_rw.c; sourceTree = "<group>"; };
+		9EF499DB95593897F93CB1F22F20F525 /* mz_zip_rw.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_zip_rw.c; path = SSZipArchive/minizip/mz_zip_rw.c; sourceTree = "<group>"; };
 		9F26E7E3ED2F3EB8A0E8685E5CD9B583 /* mz_zip.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_zip.h; path = SSZipArchive/minizip/mz_zip.h; sourceTree = "<group>"; };
 		9FA4775947071ACCF1BC79C24037B36C /* MKTrackerAboutController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKTrackerAboutController.h; path = MKCustomUIModule/Classes/Controller/MKTrackerAboutPage/Controller/MKTrackerAboutController.h; sourceTree = "<group>"; };
 		9FB264603E89523807CFBA78F487193E /* NSNumber+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSNumber+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/NSNumber+MKAdd.m"; sourceTree = "<group>"; };
@@ -2055,7 +2055,7 @@
 		A33C42767B6C8A1468F7894009F1F449 /* MKXMLReader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKXMLReader.m; path = MKBaseModuleLibrary/Classes/Tools/MKExcelManager/MKXMLReader.m; sourceTree = "<group>"; };
 		A353BEDFA15507825D73CD1291C268C4 /* MKAGAxisSettingController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGAxisSettingController.m; sourceTree = "<group>"; };
 		A39661860BF91F663D0CD25357E51648 /* MLInputDodger-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MLInputDodger-prefix.pch"; sourceTree = "<group>"; };
-		A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FMDB; path = FMDB.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FMDB.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A3D5813504B8BFCB6D99EEB590556C8F /* HHInteractionDrawerTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHInteractionDrawerTransition.m; path = HHTransition/HHInteractionDrawerTransition.m; sourceTree = "<group>"; };
 		A3FE4BFFBC515166698D3BC9E050BC89 /* MKFilterPagesModule.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MKFilterPagesModule.debug.xcconfig; sourceTree = "<group>"; };
 		A401ABA61740C7A5F33389814D119ABE /* MJRefreshStateHeader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshStateHeader.m; path = MJRefresh/Custom/Header/MJRefreshStateHeader.m; sourceTree = "<group>"; };
@@ -2068,7 +2068,7 @@
 		A5DACD30B3F296C2D142698CE14FA4EA /* MKMQTTSSLCertificateView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKMQTTSSLCertificateView.m; path = MKCustomUIModule/Classes/MQTTServerView/SSL/MKMQTTSSLCertificateView.m; sourceTree = "<group>"; };
 		A61CE8016B4A6B2718F04155AC397FCD /* MKAGOnOffSettingsModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGOnOffSettingsModel.h; sourceTree = "<group>"; };
 		A61E6ADFF09306941C32C0F26A8BF8FD /* MKDFUWapper.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MKDFUWapper.modulemap; sourceTree = "<group>"; };
-		A63BA2283EB6B5C2ABF85F63E3B156C9 /* zip.c */ = {isa = PBXFileReference; includeInIndex = 1; name = zip.c; path = third_party/minizip/zip.c; sourceTree = "<group>"; };
+		A63BA2283EB6B5C2ABF85F63E3B156C9 /* zip.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = zip.c; path = third_party/minizip/zip.c; sourceTree = "<group>"; };
 		A65D443F0436BDECE570D6A0FE8C4F7C /* mk_filterPages_slotSaveIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_filterPages_slotSaveIcon@3x.png"; path = "MKFilterPagesModule/Assets/mk_filterPages_slotSaveIcon@3x.png"; sourceTree = "<group>"; };
 		A699AF2E2E48E884DF83239E16726CE9 /* MKLoRaSettingCHCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKLoRaSettingCHCell.h; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKLoRaSettingCHCell/MKLoRaSettingCHCell.h; sourceTree = "<group>"; };
 		A6A2C2931E4DFBFD7E9B5EC413496E6E /* rich_value_rel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = rich_value_rel.h; path = include/xlsxwriter/rich_value_rel.h; sourceTree = "<group>"; };
@@ -2076,20 +2076,20 @@
 		A6C4ABF42A7690251FD758D34EF195D7 /* MKAGMotionModeController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGMotionModeController.h; sourceTree = "<group>"; };
 		A6C63285E2719A1F6BC8EFCB78A5986C /* ResourceBundle-MKLoRaWAN-ST-MKLoRaWAN-ST-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MKLoRaWAN-ST-MKLoRaWAN-ST-Info.plist"; sourceTree = "<group>"; };
 		A71065A1A48A2DDC38EC9636CDA5DF20 /* MKBaseBleModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKBaseBleModule-umbrella.h"; sourceTree = "<group>"; };
-		A7211A50C9E3464B5AB4F8C3206F1C3C /* mz_strm_split.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_split.c; path = SSZipArchive/minizip/mz_strm_split.c; sourceTree = "<group>"; };
+		A7211A50C9E3464B5AB4F8C3206F1C3C /* mz_strm_split.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_split.c; path = SSZipArchive/minizip/mz_strm_split.c; sourceTree = "<group>"; };
 		A727D73070F94F1EDB5E35DB37511866 /* MKCustomUIModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MKCustomUIModule-Info.plist"; sourceTree = "<group>"; };
 		A7575FEB0A3D96DEC240BBDE0C355ED5 /* AnyCodingKey.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyCodingKey.swift; path = Sources/AnyCodingKey.swift; sourceTree = "<group>"; };
 		A76B919137EFADA86B43B16198E7B1D5 /* MKAGDebuggerButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDebuggerButton.m; sourceTree = "<group>"; };
-		A7C9002B5195722495DD3315215C6814 /* mz_os_posix.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_os_posix.c; path = SSZipArchive/minizip/mz_os_posix.c; sourceTree = "<group>"; };
+		A7C9002B5195722495DD3315215C6814 /* mz_os_posix.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_os_posix.c; path = SSZipArchive/minizip/mz_os_posix.c; sourceTree = "<group>"; };
 		A7D14C3555F2BFD4FD3DCF916F37E77B /* MKAGFilterRelationshipCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterRelationshipCell.h; sourceTree = "<group>"; };
 		A804B5CD7446E2D2077B881810E65CC7 /* format.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = format.h; path = include/xlsxwriter/format.h; sourceTree = "<group>"; };
 		A818049CE7771EEA7F87825EEE23A5B3 /* MKDFUWapper-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MKDFUWapper-Info.plist"; sourceTree = "<group>"; };
 		A81BDF574169C478AF0B9145357F1396 /* MKAGScanPageModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGScanPageModel.h; sourceTree = "<group>"; };
 		A81C352F597E225AE9D8098DB73A07FF /* MASConstraint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASConstraint.h; path = Masonry/MASConstraint.h; sourceTree = "<group>"; };
-		A83844FF35BC072E66DCA55E60298DD5 /* drawing.c */ = {isa = PBXFileReference; includeInIndex = 1; name = drawing.c; path = src/drawing.c; sourceTree = "<group>"; };
+		A83844FF35BC072E66DCA55E60298DD5 /* drawing.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = drawing.c; path = src/drawing.c; sourceTree = "<group>"; };
 		A84EF93356F18D9FDFB960A8161EEEB0 /* ag_lora_tabBarSelected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_lora_tabBarSelected@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_lora_tabBarSelected@2x.png"; sourceTree = "<group>"; };
 		A89AD192F15AAD659F4DB57CD48381E5 /* MKAboutCellModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKAboutCellModel.m; path = MKCustomUIModule/Classes/Controller/MKAboutPage/Model/MKAboutCellModel.m; sourceTree = "<group>"; };
-		A8B2C55644A5465737041D0591CBE7EB /* metadata.c */ = {isa = PBXFileReference; includeInIndex = 1; name = metadata.c; path = src/metadata.c; sourceTree = "<group>"; };
+		A8B2C55644A5465737041D0591CBE7EB /* metadata.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = metadata.c; path = src/metadata.c; sourceTree = "<group>"; };
 		A96146C0CB675E3EA4EF1EF49C724BFE /* CTMediator+HandyTools.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CTMediator+HandyTools.h"; path = "CTMediator/CTMediator/CTMediator+HandyTools.h"; sourceTree = "<group>"; };
 		A96B4AB66B922DEB41803E02D6FEA1A1 /* MKAGGeneralPageModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGGeneralPageModel.h; sourceTree = "<group>"; };
 		A9724AC4BA597D7CBA1BCB6714505DB5 /* MLInputDodger-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MLInputDodger-dummy.m"; sourceTree = "<group>"; };
@@ -2099,7 +2099,7 @@
 		AA22E02433F30BC898E29B22594170F6 /* MKNormalSliderCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKNormalSliderCell.m; path = MKCustomUIModule/Classes/Cell/NormalCell/MKNormalSliderCell/MKNormalSliderCell.m; sourceTree = "<group>"; };
 		AA250AFE221AE17C3DD2769BA2D440FF /* mk_customUI_faxIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_faxIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_faxIcon@3x.png"; sourceTree = "<group>"; };
 		AA505CD943F7BA4B474AECF436CC70EA /* MKFilterByURLProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByURLProtocol.h; path = MKFilterPagesModule/Classes/FilterByURLPage/Protocol/MKFilterByURLProtocol.h; sourceTree = "<group>"; };
-		AA81C315979D231DBD14E3C6D85A9F43 /* chartsheet.c */ = {isa = PBXFileReference; includeInIndex = 1; name = chartsheet.c; path = src/chartsheet.c; sourceTree = "<group>"; };
+		AA81C315979D231DBD14E3C6D85A9F43 /* chartsheet.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = chartsheet.c; path = src/chartsheet.c; sourceTree = "<group>"; };
 		AA8C1C2A8ECA26DEAE4FDB5DDF852C9E /* MKFilterByNanoController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByNanoController.h; path = MKFilterPagesModule/Classes/FilterByNanoBeaconPage/Controller/MKFilterByNanoController.h; sourceTree = "<group>"; };
 		AA8ECA93622F8E4A83CC902AC6193FF6 /* HHTransitioningDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHTransitioningDelegate.h; path = HHTransition/HHTransitioningDelegate.h; sourceTree = "<group>"; };
 		AA8FD617013546391FC58421523FC6E2 /* MKAGLCGpsFixController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGLCGpsFixController.h; sourceTree = "<group>"; };
@@ -2108,8 +2108,8 @@
 		AAE52CCB1DFADB5ABC77B0F72E0225F3 /* MKAGIndicatorSettingsModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGIndicatorSettingsModel.h; sourceTree = "<group>"; };
 		AB1E80F38B97EFDE4F1FDE12A54DA4F1 /* ag_aboutIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_aboutIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_aboutIcon@2x.png"; sourceTree = "<group>"; };
 		AB3BB77C5FFDBBB3C2024F1CA0A89E2F /* MKAGSelftestController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGSelftestController.h; sourceTree = "<group>"; };
-		ABB1705C5FE810BB561A2D89456DE55C /* mz_strm_zlib.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_zlib.c; path = SSZipArchive/minizip/mz_strm_zlib.c; sourceTree = "<group>"; };
-		ABC80104F569E4193C7BBA3B8D1C76C9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = privacy/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		ABB1705C5FE810BB561A2D89456DE55C /* mz_strm_zlib.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_zlib.c; path = SSZipArchive/minizip/mz_strm_zlib.c; sourceTree = "<group>"; };
+		ABC80104F569E4193C7BBA3B8D1C76C9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = privacy/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AC31D0A104665ACA9B47E6A2D98B0E5C /* Archive+WritingDeprecated.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+WritingDeprecated.swift"; path = "Sources/ZIPFoundation/Archive+WritingDeprecated.swift"; sourceTree = "<group>"; };
 		ACB4D1B025E033360CCDAA4B27C3F74C /* MASViewConstraint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MASViewConstraint.h; path = Masonry/MASViewConstraint.h; sourceTree = "<group>"; };
 		ACF4E1D6BE6663BA1F7D5C5ADA3FAABD /* MKFilterByNanoBeaconCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterByNanoBeaconCell.m; path = MKFilterPagesModule/Classes/FilterByNanoBeaconPage/View/MKFilterByNanoBeaconCell.m; sourceTree = "<group>"; };
@@ -2138,7 +2138,7 @@
 		B12BDEDE3C8AC7699A8FFF1F8213CD51 /* MKFilterDataCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterDataCell.m; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKFilterDataCell/MKFilterDataCell.m; sourceTree = "<group>"; };
 		B1A8D37855311A4162CB858FFCAFE84F /* MKCustomNavigationBar.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKCustomNavigationBar.m; path = MKBaseModuleLibrary/Classes/Base/View/NavigationBar/MKCustomNavigationBar.m; sourceTree = "<group>"; };
 		B1DA56BC501A65070D827A5D04CDE843 /* HHPresentCircleTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHPresentCircleTransition.h; path = HHTransition/HHPresentCircleTransition.h; sourceTree = "<group>"; };
-		B258E5929346A6B43D31E9E552635865 /* xmlwriter.c */ = {isa = PBXFileReference; includeInIndex = 1; name = xmlwriter.c; path = src/xmlwriter.c; sourceTree = "<group>"; };
+		B258E5929346A6B43D31E9E552635865 /* xmlwriter.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = xmlwriter.c; path = src/xmlwriter.c; sourceTree = "<group>"; };
 		B261E6D1F2B83F0A2D06BCCDE52A440B /* MKAGStandbyModeModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGStandbyModeModel.m; sourceTree = "<group>"; };
 		B2C633B96379CA62AFBC556F2408C210 /* MLInputDodger.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MLInputDodger.debug.xcconfig; sourceTree = "<group>"; };
 		B2C8932AED0130683AECA1F5F23406FA /* mk_customUI_shouceIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_shouceIcon@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_shouceIcon@2x.png"; sourceTree = "<group>"; };
@@ -2147,7 +2147,7 @@
 		B3814BEF71682EAB11D4665EA50DBEE7 /* UIImage+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/UIImage+MKAdd.h"; sourceTree = "<group>"; };
 		B384B51C42C4F3472C303FA4C134A4E5 /* NSObject+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/NSObject+MKAdd.h"; sourceTree = "<group>"; };
 		B48CDDA04328C302C6CDF63080D72BD5 /* mk_customUI_switchSelectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_switchSelectedIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_switchSelectedIcon@3x.png"; sourceTree = "<group>"; };
-		B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MKBaseBleModule; path = MKBaseBleModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKBaseBleModule.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		B57E45673238CB7C4CC96FE41B2C2A1D /* MKAGAuxiliaryController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGAuxiliaryController.m; sourceTree = "<group>"; };
 		B6629956E08A2339B29192118F4EC367 /* UIView+MLInputDodger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MLInputDodger.m"; path = "Classes/UIView+MLInputDodger.m"; sourceTree = "<group>"; };
 		B744E8C1128E4B9FACDC03B7408894FE /* MKAGOutdoorFixModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGOutdoorFixModel.h; sourceTree = "<group>"; };
@@ -2186,12 +2186,12 @@
 		C1063D84069B465AE4909B1A4220D6FB /* MKExcelWookbook.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKExcelWookbook.h; path = MKBaseModuleLibrary/Classes/Tools/MKExcelManager/MKExcelWookbook.h; sourceTree = "<group>"; };
 		C172470E967C362B3F70CD1B29A64BC5 /* UIViewController+HHTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+HHTransition.m"; path = "HHTransition/UIViewController+HHTransition.m"; sourceTree = "<group>"; };
 		C1822E121BA89877B3502EE4A3B52FBD /* MKCustomUIModule.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MKCustomUIModule.release.xcconfig; sourceTree = "<group>"; };
-		C18B4E430C1F207424A26D9973921A0E /* vml.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vml.c; path = src/vml.c; sourceTree = "<group>"; };
+		C18B4E430C1F207424A26D9973921A0E /* vml.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = vml.c; path = src/vml.c; sourceTree = "<group>"; };
 		C18F47FF0AC0F2061FA5402EAF86AE25 /* HHPresentFlipTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = HHPresentFlipTransition.h; path = HHTransition/HHPresentFlipTransition.h; sourceTree = "<group>"; };
 		C1A40225ABF5AD3385D5D1839C6190A4 /* MKFilterByMacController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterByMacController.h; path = MKFilterPagesModule/Classes/FilterByMacPage/Controller/MKFilterByMacController.h; sourceTree = "<group>"; };
 		C1D66C54704FF294D65397B381BC8E12 /* MKSettingTextCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKSettingTextCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKSettingTextCell/MKSettingTextCell.h; sourceTree = "<group>"; };
 		C27D47EFF4C60E81E37F5AED72C29E25 /* MKAGBleFixController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGBleFixController.m; sourceTree = "<group>"; };
-		C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MLInputDodger; path = MLInputDodger.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MLInputDodger.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3038E0D79620180DD97F508D464A200 /* MKButtonMsgCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKButtonMsgCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKButtonMsgCell/MKButtonMsgCell.h; sourceTree = "<group>"; };
 		C31BDC4D63B76C00D50F24FE788606F9 /* MKAGDeviceInfoController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDeviceInfoController.m; sourceTree = "<group>"; };
 		C322A52A4F06218B7DD824C5C0458A22 /* UnkeyedEncodingContainer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UnkeyedEncodingContainer.swift; path = Sources/Encoder/UnkeyedEncodingContainer.swift; sourceTree = "<group>"; };
@@ -2202,7 +2202,7 @@
 		C493F604996A94590669D03456DD60AC /* MKLoRaAdvancedSettingCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKLoRaAdvancedSettingCell.h; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKAdvancedSettingCell/MKLoRaAdvancedSettingCell.h; sourceTree = "<group>"; };
 		C4EBECBFD59141764E9CC95A2D7577DB /* Archive+ZIP64.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+ZIP64.swift"; path = "Sources/ZIPFoundation/Archive+ZIP64.swift"; sourceTree = "<group>"; };
 		C5A4DF1832F9F883F4DF0171B3B5AEB9 /* MKAGFilterByUIDModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByUIDModel.h; sourceTree = "<group>"; };
-		C5DD5862E633CE9E3142DDE74E464C8F /* ioapi.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ioapi.c; path = third_party/minizip/ioapi.c; sourceTree = "<group>"; };
+		C5DD5862E633CE9E3142DDE74E464C8F /* ioapi.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = ioapi.c; path = third_party/minizip/ioapi.c; sourceTree = "<group>"; };
 		C66C8DDC16FFBAD5919105F17AD1D6E7 /* ag_sync_enableIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_sync_enableIcon@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_sync_enableIcon@2x.png"; sourceTree = "<group>"; };
 		C6D0022D85A0826A958758657612DDA2 /* FMDB-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FMDB-umbrella.h"; sourceTree = "<group>"; };
 		C717D2910D0892A6E48E3081CC412FF7 /* ag_scan_refreshIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_scan_refreshIcon@3x.png"; path = "MKLoRaWAN-ST/Assets/ag_scan_refreshIcon@3x.png"; sourceTree = "<group>"; };
@@ -2219,7 +2219,7 @@
 		C9AE656871C3909C1A4BA9CA506991C5 /* ResourceBundle-MJRefresh.Privacy-MJRefresh-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MJRefresh.Privacy-MJRefresh-Info.plist"; sourceTree = "<group>"; };
 		C9F14DB679620D471BF767F369DDF043 /* ResourceBundle-MKCustomUIModule-MKCustomUIModule-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MKCustomUIModule-MKCustomUIModule-Info.plist"; sourceTree = "<group>"; };
 		CA1A1BB0D45AD6F414960822E816AE39 /* MKTextSwitchCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKTextSwitchCell.h; path = MKCustomUIModule/Classes/Cell/NormalCell/MKTextSwitchCell/MKTextSwitchCell.h; sourceTree = "<group>"; };
-		CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation-ZIPFoundation_Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "ZIPFoundation-ZIPFoundation_Privacy"; path = ZIPFoundation_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation_Privacy.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZIPFoundation_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA55BD6D6A72FE00E2B67C8BF4CDE35D /* MKAGManDownDataModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGManDownDataModel.m; sourceTree = "<group>"; };
 		CA75DC43C34A14C705722500DE8B2C9A /* MKAGFilterByPirModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByPirModel.h; sourceTree = "<group>"; };
 		CA78E822852085ED79DD135731FB0373 /* MKAGLoRaSettingModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGLoRaSettingModel.m; sourceTree = "<group>"; };
@@ -2230,20 +2230,20 @@
 		CC6B5F98C1BFF0F2CAA568776237AB69 /* MKAGSynDataCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGSynDataCell.m; sourceTree = "<group>"; };
 		CCF82A230CC7D8E8207602B6A52F912C /* MKFilterByBXPSensorInfoController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterByBXPSensorInfoController.m; path = MKFilterPagesModule/Classes/FilterByBXPSensorInfoPage/Controller/MKFilterByBXPSensorInfoController.m; sourceTree = "<group>"; };
 		CDA1441F4D29EAAD3E4E480D4616DC83 /* ag_setting_tabBarUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "ag_setting_tabBarUnselected@2x.png"; path = "MKLoRaWAN-ST/Assets/ag_setting_tabBarUnselected@2x.png"; sourceTree = "<group>"; };
-		CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SwiftCBOR; path = SwiftCBOR.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SwiftCBOR.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE821FE1976E3660D5D72EAE491798AF /* MJRefreshGifHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MJRefreshGifHeader.h; path = MJRefresh/Custom/Header/MJRefreshGifHeader.h; sourceTree = "<group>"; };
 		CF20B64F0A9ED2C6877897A89F1A53FB /* mk_customUI_sliderThumbIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_sliderThumbIcon@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_sliderThumbIcon@2x.png"; sourceTree = "<group>"; };
 		CF765FF93D807C9DA81B88C305BEC6E7 /* MKAGManDownDataModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGManDownDataModel.h; sourceTree = "<group>"; };
 		CF83EF185569F6AD3562E820FC8FFE2D /* MKHudManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKHudManager.h; path = MKCustomUIModule/Classes/View/MKHudManager/MKHudManager.h; sourceTree = "<group>"; };
 		CFFA3DC2FC82773430B38A2D04DFB347 /* MKFilterEditSectionHeaderView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterEditSectionHeaderView.m; path = MKCustomUIModule/Classes/Cell/FilterCell/FilterEditSectionHeaderView/MKFilterEditSectionHeaderView.m; sourceTree = "<group>"; };
-		D0131CB8AA0AAD473549BD00AEA35866 /* custom.c */ = {isa = PBXFileReference; includeInIndex = 1; name = custom.c; path = src/custom.c; sourceTree = "<group>"; };
+		D0131CB8AA0AAD473549BD00AEA35866 /* custom.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = custom.c; path = src/custom.c; sourceTree = "<group>"; };
 		D07BE7493D0AB8E9C2204D1600C2D803 /* MKAGTimingModeController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGTimingModeController.m; sourceTree = "<group>"; };
 		D0A1351CF350D3F13E42B8E3B8F416FD /* mk_customUI_sliderMaximumTrackImage@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_sliderMaximumTrackImage@2x.png"; path = "MKCustomUIModule/Assets/mk_customUI_sliderMaximumTrackImage@2x.png"; sourceTree = "<group>"; };
 		D0D990CE6B2EDF860CBB49938D253315 /* MKBaseNavigationController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKBaseNavigationController.h; path = MKBaseModuleLibrary/Classes/Base/NavigationController/MKBaseNavigationController.h; sourceTree = "<group>"; };
 		D1218739A2282B43E3315A4641B94C5D /* MKHaveRefreshCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKHaveRefreshCollectionView.h; path = MKCustomUIModule/Classes/View/HaveRefreshView/MKHaveRefreshCollectionView.h; sourceTree = "<group>"; };
 		D173514B363D25C9AA9735C99DA76945 /* CTMediator.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CTMediator.modulemap; sourceTree = "<group>"; };
 		D19860DC30EF6A0A14C77A2BE57B8DD9 /* MKSearchConditionsView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKSearchConditionsView.m; path = MKCustomUIModule/Classes/View/MKSearchConditionsView/MKSearchConditionsView.m; sourceTree = "<group>"; };
-		D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule-MKCustomUIModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MKCustomUIModule-MKCustomUIModule"; path = MKCustomUIModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MKCustomUIModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2B4F921E19847AEA358997DA5E39A14 /* NSLayoutConstraint+MASDebugAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSLayoutConstraint+MASDebugAdditions.h"; path = "Masonry/NSLayoutConstraint+MASDebugAdditions.h"; sourceTree = "<group>"; };
 		D2BB6FB4D9C4D9870DFEC849058AC77D /* MKAGDeviceModeController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGDeviceModeController.m; sourceTree = "<group>"; };
 		D31A4252408A13034DFB1B01B970E81C /* HHPresentBackScaleTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHPresentBackScaleTransition.m; path = HHTransition/HHPresentBackScaleTransition.m; sourceTree = "<group>"; };
@@ -2269,7 +2269,7 @@
 		D9DE64B58C14C6F330C14DC0B1E1196A /* MKLoRaSettingCHCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKLoRaSettingCHCell.m; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKLoRaSettingCHCell/MKLoRaSettingCHCell.m; sourceTree = "<group>"; };
 		DA50EF44649B1E525E17B1DD454775BB /* MKFilterByBXPButtonController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKFilterByBXPButtonController.m; path = MKFilterPagesModule/Classes/FilterByBXPButtonPage/Controller/MKFilterByBXPButtonController.m; sourceTree = "<group>"; };
 		DA76A4FA1258F5FE112ADD75CBDF6463 /* MKAGLCGpsFixModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGLCGpsFixModel.m; sourceTree = "<group>"; };
-		DAF36B32EDD86441F32C499763F9382D /* workbook.c */ = {isa = PBXFileReference; includeInIndex = 1; name = workbook.c; path = src/workbook.c; sourceTree = "<group>"; };
+		DAF36B32EDD86441F32C499763F9382D /* workbook.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = workbook.c; path = src/workbook.c; sourceTree = "<group>"; };
 		DB1D742221692C1B0B55C75EEBA7DA19 /* HHTransition.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HHTransition.release.xcconfig; sourceTree = "<group>"; };
 		DB4C4868156E7BFE79AC545B083540C1 /* MKAGDeviceSettingController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGDeviceSettingController.h; sourceTree = "<group>"; };
 		DB53DCD99B7FBFB4CFA7DDA780512877 /* MKAGPeriodicModeController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGPeriodicModeController.h; sourceTree = "<group>"; };
@@ -2316,12 +2316,12 @@
 		E427C5700F79DD22E67EBF37D261D4EF /* mz_strm_os.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_strm_os.h; path = SSZipArchive/minizip/mz_strm_os.h; sourceTree = "<group>"; };
 		E45E40310F39FD071DD263DCD14FE42E /* MKBaseCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKBaseCell.m; path = MKBaseModuleLibrary/Classes/Base/MKBaseCell/MKBaseCell.m; sourceTree = "<group>"; };
 		E490F278CAD8D40881A7CB25D975C588 /* HHPresentFlipTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = HHPresentFlipTransition.m; path = HHTransition/HHPresentFlipTransition.m; sourceTree = "<group>"; };
-		E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MJRefresh; path = MJRefresh.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MJRefresh.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		E4CE31BAC02EF7F300DBDB70FBD204E5 /* MKAGDebuggerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGDebuggerController.h; sourceTree = "<group>"; };
 		E4ECA9B44A73A0998BD0B2D6E84060FC /* libxlsxwriter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = libxlsxwriter.release.xcconfig; sourceTree = "<group>"; };
 		E520A82C6CF22E2CCC97B3F292D3D0F1 /* MKAGBleSettingsController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGBleSettingsController.m; sourceTree = "<group>"; };
 		E55AA6501BF813570C2DE045CE35C785 /* CodableCBORDecoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodableCBORDecoder.swift; path = Sources/Decoder/CodableCBORDecoder.swift; sourceTree = "<group>"; };
-		E562ABB0A2D0D0B9B00C44686F558FF7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = MJRefresh/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E562ABB0A2D0D0B9B00C44686F558FF7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = MJRefresh/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		E56F941D953B90C345A6ADBF8796A2AF /* MKAGFilterByTLMModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByTLMModel.h; sourceTree = "<group>"; };
 		E5FFFB015177C4F439B19308C34AA9B3 /* mz_strm.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_strm.h; path = SSZipArchive/minizip/mz_strm.h; sourceTree = "<group>"; };
 		E601132AD400BE43699DBAF75FF4CA83 /* MKAGSDKDataAdopter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKAGSDKDataAdopter.m; path = "MKLoRaWAN-ST/Classes/SDK/MKAGSDKDataAdopter.m"; sourceTree = "<group>"; };
@@ -2330,7 +2330,7 @@
 		E67A8649FEA78EA9798EE080F4692D4F /* MKFilterPagesModule-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKFilterPagesModule-prefix.pch"; sourceTree = "<group>"; };
 		E6975AC4C3EED444B2E97231466F402A /* MKAGFilterRelationshipCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterRelationshipCell.m; sourceTree = "<group>"; };
 		E6E2A974FCC7E3BBEF3AC2DE0EF0B087 /* Archive+Progress.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+Progress.swift"; path = "Sources/ZIPFoundation/Archive+Progress.swift"; sourceTree = "<group>"; };
-		E6FBB4AEF107EF3E040B16A416965BB5 /* mz_strm_os_posix.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mz_strm_os_posix.c; path = SSZipArchive/minizip/mz_strm_os_posix.c; sourceTree = "<group>"; };
+		E6FBB4AEF107EF3E040B16A416965BB5 /* mz_strm_os_posix.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = mz_strm_os_posix.c; path = SSZipArchive/minizip/mz_strm_os_posix.c; sourceTree = "<group>"; };
 		E71C3DF0C2A624712B37C79172B33400 /* MKAGTabBarController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGTabBarController.m; sourceTree = "<group>"; };
 		E7AEE7439D295059C63045F290B8DDE1 /* MKFilterBeaconCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterBeaconCell.h; path = MKCustomUIModule/Classes/Cell/FilterCell/FilterBeaconCell/MKFilterBeaconCell.h; sourceTree = "<group>"; };
 		E80A8D2BE66804FF9C57E3E0029F120E /* UIViewController+HHTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+HHTransition.h"; path = "HHTransition/UIViewController+HHTransition.h"; sourceTree = "<group>"; };
@@ -2362,7 +2362,7 @@
 		EE369ED27E7F4333D901F25978249059 /* MKAGVibrationController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGVibrationController.m; sourceTree = "<group>"; };
 		EE89D00E2216DC54651ECAF222CFF9A6 /* MKBaseViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKBaseViewController.h; path = MKBaseModuleLibrary/Classes/Base/Controller/MKBaseViewController.h; sourceTree = "<group>"; };
 		EE9837A7192AA16E2AB80B5A4E1436A5 /* mz_os.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_os.h; path = SSZipArchive/minizip/mz_os.h; sourceTree = "<group>"; };
-		EF2677122AF6CC0D91E21E0B498033EE /* format.c */ = {isa = PBXFileReference; includeInIndex = 1; name = format.c; path = src/format.c; sourceTree = "<group>"; };
+		EF2677122AF6CC0D91E21E0B498033EE /* format.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = format.c; path = src/format.c; sourceTree = "<group>"; };
 		EF981D3466FC182D51EAC5CCADF59FB6 /* MKFilterDataCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKFilterDataCell.h; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKFilterDataCell/MKFilterDataCell.h; sourceTree = "<group>"; };
 		EFEC6AE05989552054963E72C74C2F66 /* MKAGFilterByBXPTagModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGFilterByBXPTagModel.m; sourceTree = "<group>"; };
 		F08595D3C22AC80B57DE5E75AEE3D28E /* FMDatabaseAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FMDatabaseAdditions.m; path = src/fmdb/FMDatabaseAdditions.m; sourceTree = "<group>"; };
@@ -2383,11 +2383,11 @@
 		F528DC8F2397C8A469AD841A3BABDD15 /* MKAGFilterByBXPButtonModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByBXPButtonModel.h; sourceTree = "<group>"; };
 		F54F275743F9DF8963A1B08D1C5E5A13 /* mk_customUI_searchGrayIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_searchGrayIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_searchGrayIcon@3x.png"; sourceTree = "<group>"; };
 		F609BFD2C4C71E7E69884A1C195E2EA9 /* MLInputDodger.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MLInputDodger.release.xcconfig; sourceTree = "<group>"; };
-		F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule-MKFilterPagesModule */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MKFilterPagesModule-MKFilterPagesModule"; path = MKFilterPagesModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MKFilterPagesModule.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		F62EFCF86CFF662760D9A54BC61D99B9 /* MKAGOnOffSettingsController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MKAGOnOffSettingsController.m; sourceTree = "<group>"; };
 		F64EDC3308A329907F5586EA241D38D8 /* mz_strm_wzaes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mz_strm_wzaes.h; path = SSZipArchive/minizip/mz_strm_wzaes.h; sourceTree = "<group>"; };
 		F6807D6E265C59CFA3B60009CBA3CC92 /* iOSMcuManagerLibrary-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "iOSMcuManagerLibrary-umbrella.h"; sourceTree = "<group>"; };
-		F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast-Toast */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Toast-Toast"; path = Toast.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Toast.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6B5C26930E7392667559D3FED12F990 /* MKMeasureTxPowerCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKMeasureTxPowerCell.h; path = MKCustomUIModule/Classes/Cell/LoRaCell/MKMeasureTxPowerCell/MKMeasureTxPowerCell.h; sourceTree = "<group>"; };
 		F7408A9F7D72DB48E521CF79EF6BF723 /* NSDictionary+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDictionary+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/NSDictionary+MKAdd.m"; sourceTree = "<group>"; };
 		F79F354C88B8AA9192CDF7728FBB81F3 /* mk_customUI_config_certAddIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "mk_customUI_config_certAddIcon@3x.png"; path = "MKCustomUIModule/Assets/mk_customUI_config_certAddIcon@3x.png"; sourceTree = "<group>"; };
@@ -2414,7 +2414,7 @@
 		FC815E5581D983E33775C45F2C993F95 /* UIApplication+MKAdd.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIApplication+MKAdd.m"; path = "MKBaseModuleLibrary/Classes/Category/UIApplication+MKAdd.m"; sourceTree = "<group>"; };
 		FC96D56E1223E3D30E5C5E3DADEA76E0 /* MKCustomUIModule-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MKCustomUIModule-umbrella.h"; sourceTree = "<group>"; };
 		FCCDB74075C5AA52225B13FBB41B4C41 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
-		FCD8536DF255E71CF3B62BA1BE9CF4FC /* worksheet.c */ = {isa = PBXFileReference; includeInIndex = 1; name = worksheet.c; path = src/worksheet.c; sourceTree = "<group>"; };
+		FCD8536DF255E71CF3B62BA1BE9CF4FC /* worksheet.c */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.c; name = worksheet.c; path = src/worksheet.c; sourceTree = "<group>"; };
 		FD367003EFB9C65052DC8B11F68E7FE7 /* MKProgressHUD.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKProgressHUD.m; path = MKCustomUIModule/Classes/View/MKHudManager/MKProgressHUD.m; sourceTree = "<group>"; };
 		FDA335D0B97AB0B6D5A462B2856A631A /* MJRefreshNormalTrailer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MJRefreshNormalTrailer.m; path = MJRefresh/Custom/Trailer/MJRefreshNormalTrailer.m; sourceTree = "<group>"; };
 		FDADB9AB36B28DD7BBE91C6C354EC555 /* MKButtonMsgCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MKButtonMsgCell.m; path = MKCustomUIModule/Classes/Cell/NormalCell/MKButtonMsgCell/MKButtonMsgCell.m; sourceTree = "<group>"; };
@@ -2422,7 +2422,7 @@
 		FE908ED3F26FDD6FC714B68DD3D44229 /* MKAGFilterByTofModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MKAGFilterByTofModel.h; sourceTree = "<group>"; };
 		FEA5DF56BF990BA092A047C2A5A2B80F /* MKSearchButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MKSearchButton.h; path = MKCustomUIModule/Classes/View/MKSearchButton/MKSearchButton.h; sourceTree = "<group>"; };
 		FEBDC7DF47C5BFD98A28DA094A5EA47A /* CircleProgressBar-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CircleProgressBar-umbrella.h"; sourceTree = "<group>"; };
-		FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MKDFUWapper; path = MKDFUWapper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MKDFUWapper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		FEE8EAECC71DB422549B982AD251D43A /* CircleProgressBar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CircleProgressBar.release.xcconfig; sourceTree = "<group>"; };
 		FEF71AA4C73A117775093D33892EA282 /* NSDictionary+MKAdd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDictionary+MKAdd.h"; path = "MKBaseModuleLibrary/Classes/Category/NSDictionary+MKAdd.h"; sourceTree = "<group>"; };
 		FF02CCECC3370AAD9BC36B42532B2200 /* Pods-MKLoRaWAN-ST_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MKLoRaWAN-ST_Example-dummy.m"; sourceTree = "<group>"; };
@@ -2703,7 +2703,6 @@
 				E28BD51157B16E0EB4E3B24D24DD4261 /* MKAGGeneralController.h */,
 				0768279EEBE3F38CE6A5EAC2B7DB7668 /* MKAGGeneralController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -2790,7 +2789,6 @@
 				B744E8C1128E4B9FACDC03B7408894FE /* MKAGOutdoorFixModel.h */,
 				2F58DA4D9C1B2BB13773B63057B32FA1 /* MKAGOutdoorFixModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -2843,7 +2841,6 @@
 				67AEC2B0D90C0D008087814DECC5CE51 /* MKAGDownlinkController.h */,
 				0EABB6D55963B7F277AF74437935648E /* MKAGDownlinkController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -2868,7 +2865,6 @@
 				E4CE31BAC02EF7F300DBDB70FBD204E5 /* MKAGDebuggerController.h */,
 				1898B200F44E384C1941E73F2F9EB38D /* MKAGDebuggerController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -2994,7 +2990,6 @@
 				7A35B49FF3F5990369C255BAEA664584 /* ZipArchive.h */,
 				30C7EF91080D718CAB9039276882AB62 /* Support Files */,
 			);
-			name = SSZipArchive;
 			path = SSZipArchive;
 			sourceTree = "<group>";
 		};
@@ -3021,7 +3016,6 @@
 				E33D2EE83A3E35ED31641F721F621B86 /* MKBLEBaseSDKDefines.h */,
 				F10101CD5A929038E52FF1A8B6E6B034 /* Support Files */,
 			);
-			name = MKBaseBleModule;
 			path = MKBaseBleModule;
 			sourceTree = "<group>";
 		};
@@ -3040,7 +3034,6 @@
 				6728F01BE89832E82513A703365C7810 /* MKAGBatteryInfoCell.h */,
 				DF55BDAAD0B692FBE62C461E26AA4C2B /* MKAGBatteryInfoCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -3118,7 +3111,6 @@
 				BB0C9951F808418FED848215A4C33709 /* MKAGFilterByMacModel.h */,
 				25B01BF05A7414C6232A0E0E2F18B844 /* MKAGFilterByMacModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3128,7 +3120,6 @@
 				E033AF95818E67A82E7C1C0E601C8E39 /* MKAGLoRaPageModel.h */,
 				C7B5CA9A70F941527026B464D35F77C2 /* MKAGLoRaPageModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3146,7 +3137,6 @@
 				E21D572788C3B04D44C501442EE0FB3D /* MKAGScanController.h */,
 				89092169EEF4041865C88FECD18E5BE2 /* MKAGScanController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3177,7 +3167,6 @@
 				49D55AF9F7BC229FB900118E8BD43370 /* MKAGBatteryConsumptionModel.h */,
 				339FC2D0EC2C513EF641B4D8A73FDA5F /* MKAGBatteryConsumptionModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3225,7 +3214,6 @@
 				ADAFCE5C292A6B4AEF86915FC712E3E7 /* MKAGStandbyModeModelController.h */,
 				A9D52EA2D908384155E388EF302645E7 /* MKAGStandbyModeModelController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3235,7 +3223,6 @@
 				0C4F0CEE78BCA9A9AEFEA7632683CC84 /* MKAGMessageTypeModel.h */,
 				8CBD238E0CCF64A36CD925CDD7EB03F8 /* MKAGMessageTypeModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3260,7 +3247,6 @@
 				2ADA18DC5F6E4F7ADF0B98EF6236BF40 /* MKAGSynDataController.h */,
 				7E839626E5CE6449A86FCA09E8F547EB /* MKAGSynDataController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3291,7 +3277,6 @@
 				A61CE8016B4A6B2718F04155AC397FCD /* MKAGOnOffSettingsModel.h */,
 				7BED2A4C32368FBA3D82F43FDA4458C4 /* MKAGOnOffSettingsModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3301,7 +3286,6 @@
 				AB3BB77C5FFDBBB3C2024F1CA0A89E2F /* MKAGSelftestController.h */,
 				7D6B953F210F327F73632FAA24BA3BB2 /* MKAGSelftestController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3311,7 +3295,6 @@
 				A81BDF574169C478AF0B9145357F1396 /* MKAGScanPageModel.h */,
 				0C2ECEEE6FC523287AAC335931605CC5 /* MKAGScanPageModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3321,7 +3304,6 @@
 				81B3EBBEE3ABFFC59C0D539F9C8DB78C /* MKAGBleSettingsModel.h */,
 				28F92091CD4D80225299E033093D8ACD /* MKAGBleSettingsModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3544,7 +3526,6 @@
 				6054B221A2F3E9C4C77ACC09B7BBC881 /* MKAGUpdateController.h */,
 				DE7860C74E8E57845F3E45F4DFF9778A /* MKAGUpdateController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3580,7 +3561,6 @@
 				5CBB4006A71AD654769D745ADF428268 /* MKAGOutdoorFixController.h */,
 				6C0CB622A2971A56892DCDE5C37D80ED /* MKAGOutdoorFixController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3629,7 +3609,6 @@
 				1699F994EA523CC62143D9B878E47299 /* MKAGLoRaSettingModel.h */,
 				CA78E822852085ED79DD135731FB0373 /* MKAGLoRaSettingModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3688,7 +3667,6 @@
 				EE2733FD565D13ED3FDF673E117A8FC9 /* Resources */,
 				E561E7B4198EC32491C573AB39830D2E /* Support Files */,
 			);
-			name = MJRefresh;
 			path = MJRefresh;
 			sourceTree = "<group>";
 		};
@@ -3701,7 +3679,6 @@
 				289460FA8203AF1E4CA093A2A92ED7F1 /* Resources */,
 				4EAC8DEA4A5E3D322EC4E2CB00EF0073 /* Support Files */,
 			);
-			name = Toast;
 			path = Toast;
 			sourceTree = "<group>";
 		};
@@ -3729,7 +3706,6 @@
 				9750EF44A994A76C79E01B939657D2C4 /* MKAGDeviceInfoController.h */,
 				C31BDC4D63B76C00D50F24FE788606F9 /* MKAGDeviceInfoController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3770,7 +3746,6 @@
 				D334B07D2BFB0AC42E2B70672D482C4A /* MKAGTiltDetectionTableHeader.h */,
 				DC688CD16F8796B20F03A604416E93D2 /* MKAGTiltDetectionTableHeader.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -3790,7 +3765,6 @@
 				1720C6290BE11607E372C7FC7208B359 /* MKAGAxisSettingController.h */,
 				A353BEDFA15507825D73CD1291C268C4 /* MKAGAxisSettingController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3800,7 +3774,6 @@
 				2D0C2021E4C003EE85C4B377567AB5E7 /* MKAGLCGpsFixModel.h */,
 				DA76A4FA1258F5FE112ADD75CBDF6463 /* MKAGLCGpsFixModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3810,7 +3783,6 @@
 				1562726AAC304004B632E34BE37C3FE2 /* MKAGTiltDetectionPageModel.h */,
 				0A21B0AF1A5284805DDB02306FDD5209 /* MKAGTiltDetectionPageModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3845,7 +3817,6 @@
 				7119E33179BB51C20B6A247119EB27A3 /* Util.swift */,
 				B924CF3732AA98661ADE974D0A087497 /* Support Files */,
 			);
-			name = SwiftCBOR;
 			path = SwiftCBOR;
 			sourceTree = "<group>";
 		};
@@ -3855,7 +3826,6 @@
 				5D9F2241EB89FCB80BB7A0FBB548FFCA /* MKAGLoRaController.h */,
 				18B3CAB783905FE5E5911E139D3AD049 /* MKAGLoRaController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -3867,7 +3837,6 @@
 				DD293CF26E3CF8A4828DD9988E29A711 /* MKAGTimingModeAddCell.h */,
 				E9A038C9653A82737F962DA387937FAF /* MKAGTimingModeAddCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -3879,7 +3848,6 @@
 				6ADECCFD588849AC72B5853BB4D179DC /* MKAGSynTableHeaderView.h */,
 				BF4E5904C516646907F3428BFBCF77A8 /* MKAGSynTableHeaderView.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -3926,7 +3894,6 @@
 				820484E1025A33EEC9C7DBC4AA42EEEC /* UIViewController+HHTransitionProperty.m */,
 				1E52023EE7EDE1558830CB3A3798331D /* Support Files */,
 			);
-			name = HHTransition;
 			path = HHTransition;
 			sourceTree = "<group>";
 		};
@@ -3974,7 +3941,6 @@
 				6B41B22D365B72E9A8EA4055B014D6DE /* MKAGSelftestModel.h */,
 				5D825724557BE7C61F837DE91714438E /* MKAGSelftestModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -3984,7 +3950,6 @@
 				F9B0F170DEF9549B7394ED7331B52C0F /* MKAGBroadcastTxPowerCell.h */,
 				57D154E02B29C7A2A10E2E8DCF75AF07 /* MKAGBroadcastTxPowerCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -3994,7 +3959,6 @@
 				A0D13B388EF1E955DB311B38CFB47914 /* MKAGTimingModeModel.h */,
 				3634B4762970C2D2ADE7A3A06D3606C1 /* MKAGTimingModeModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4022,7 +3986,6 @@
 				951419D4A5AC6099C90D3D747D2EE344 /* MKAGAxisSettingDataModel.h */,
 				57602DBBEBD2047706F9F3D82BF839B8 /* MKAGAxisSettingDataModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4056,7 +4019,6 @@
 				7B57A86A2001AFBE7B49AF7F9D503C93 /* ViewController+MASAdditions.m */,
 				AA6304767FA066C9D8D72B2088EC3F37 /* Support Files */,
 			);
-			name = Masonry;
 			path = Masonry;
 			sourceTree = "<group>";
 		};
@@ -4075,7 +4037,6 @@
 				DB4C4868156E7BFE79AC545B083540C1 /* MKAGDeviceSettingController.h */,
 				DE7F3FB1FB05BB5DABA08BFA0DBFF994 /* MKAGDeviceSettingController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4102,7 +4063,6 @@
 				C86162A6EC8ACAFAEB6C654BCFB256CE /* MKAGTimingModeController.h */,
 				D07BE7493D0AB8E9C2204D1600C2D803 /* MKAGTimingModeController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4131,7 +4091,6 @@
 				923ED087A672BEB2DA01042287FABBB2 /* MKAGTimeSegmentedModel.h */,
 				759E1A0A539D520E575A36FE032F8A8C /* MKAGTimeSegmentedModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4143,7 +4102,6 @@
 				E22015513D5C055C1A53B91659DB8BE4 /* MKAGTimeSegmentedCell.h */,
 				47AD8B7ED159D070AFCF56FD615B758D /* MKAGTimeSegmentedCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -4198,7 +4156,6 @@
 				04B84D6403401C52568394BDE9BE2AAB /* MKAGFilterByRawDataController.h */,
 				3F46D375079CCC6EE1527DB15C439302 /* MKAGFilterByRawDataController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4235,7 +4192,6 @@
 				417EACD056EC5AF1CF744B0A81612CF4 /* MKAGScanPageCell.h */,
 				213324A1CA07919739510C7D79F78ED4 /* MKAGScanPageCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -4245,7 +4201,6 @@
 				1EC1647D592B92E9E6940305E1DA294A /* MKAGOnOffSettingsController.h */,
 				F62EFCF86CFF662760D9A54BC61D99B9 /* MKAGOnOffSettingsController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4265,7 +4220,6 @@
 				AAE52CCB1DFADB5ABC77B0F72E0225F3 /* MKAGIndicatorSettingsModel.h */,
 				7F3230146024C3BA94BBF598DBE648C8 /* MKAGIndicatorSettingsModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4367,7 +4321,6 @@
 				7AF96BCC892791837C6E2773CBF4737D /* Resources */,
 				9F26333C2EB96214DE45E1A51124DD0D /* Support Files */,
 			);
-			name = ZIPFoundation;
 			path = ZIPFoundation;
 			sourceTree = "<group>";
 		};
@@ -4391,7 +4344,6 @@
 				01D2DB65788AF2A87F6055C5297796DE /* CTMediator+HandyTools.m */,
 				9EA974EDDDF0A983DD90C63A7D2F1B57 /* Support Files */,
 			);
-			name = CTMediator;
 			path = CTMediator;
 			sourceTree = "<group>";
 		};
@@ -4406,7 +4358,6 @@
 				0F9842004902A96C0A0D59B9057235FA /* UIAdopter */,
 				9B969AE0BF3169CEC4BCDCB78EACA4F6 /* View */,
 			);
-			name = MKCustomUIModule;
 			path = MKCustomUIModule;
 			sourceTree = "<group>";
 		};
@@ -4434,7 +4385,6 @@
 				10BE4379312A27C64A79B19501E81ADA /* MKAGBleSettingsController.h */,
 				E520A82C6CF22E2CCC97B3F292D3D0F1 /* MKAGBleSettingsController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4481,7 +4431,6 @@
 				F9A56248D36AC62564BAF52132952BF7 /* MKAGAboutController.h */,
 				4AE0FAA2AB692DCDA32C6E42BF7A2429 /* MKAGAboutController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4568,7 +4517,6 @@
 				E62A476E0B864E26C5C711AF398AE239 /* MKAGStandbyModeModel.h */,
 				B261E6D1F2B83F0A2D06BCCDE52A440B /* MKAGStandbyModeModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4586,7 +4534,6 @@
 				CF765FF93D807C9DA81B88C305BEC6E7 /* MKAGManDownDataModel.h */,
 				CA55BD6D6A72FE00E2B67C8BF4CDE35D /* MKAGManDownDataModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4604,7 +4551,6 @@
 				49831250CE1E8E6263E700F01F19F73D /* Resources */,
 				B71F82490027AA208E4AF326F391FBC3 /* Support Files */,
 			);
-			name = MLInputDodger;
 			path = MLInputDodger;
 			sourceTree = "<group>";
 		};
@@ -4614,7 +4560,6 @@
 				A96B4AB66B922DEB41803E02D6FEA1A1 /* MKAGGeneralPageModel.h */,
 				44CD7C10B8BE6F9B3F3B1B00205A767E /* MKAGGeneralPageModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4624,7 +4569,6 @@
 				440639AA96BEB5824C3C98E5EDF661A5 /* MKAGMotionModeModel.h */,
 				34026E842876ED658E079330565A4811 /* MKAGMotionModeModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4661,7 +4605,6 @@
 				37C128B4D46B21CE8C9264D57878D049 /* MKAGFilterByURLModel.h */,
 				D3C513D49DD5B1C70EA26EEA574CBE04 /* MKAGFilterByURLModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -4743,7 +4686,6 @@
 				F255EE22D73E17E38670C63DDC460FEC /* MKAGPositionController.h */,
 				7364BAEFE8462FC80979B1DEC36D5E98 /* MKAGPositionController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4753,7 +4695,6 @@
 				594B23B20CC5DFF0D2E2568DAADA1D9C /* MKAGLoRaAppSettingController.h */,
 				24BFBF8A690483554A7A13953515A6FC /* MKAGLoRaAppSettingController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4773,7 +4714,6 @@
 				6C1388CE910DDBCE421C915D3E523C30 /* MKAGVibrationController.h */,
 				EE369ED27E7F4333D901F25978249059 /* MKAGVibrationController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -4863,7 +4803,6 @@
 				5302CBDA6544AC16DF7A69DF64D227F0 /* zip.h */,
 				3E2BE02A27A17913C7367BBC38AEDD39 /* Support Files */,
 			);
-			name = libxlsxwriter;
 			path = libxlsxwriter;
 			sourceTree = "<group>";
 		};
@@ -4915,7 +4854,6 @@
 				E3D69589004A13F319613753741E947D /* MKAGSelftestCell.h */,
 				BE135EF58A9B2B5044CC29E93E667BE2 /* MKAGSelftestCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -4934,7 +4872,6 @@
 				142DC766A4F98BDDC5AB8AC3C9E23F45 /* MKAGBleFixController.h */,
 				C27D47EFF4C60E81E37F5AED72C29E25 /* MKAGBleFixController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5030,7 +4967,6 @@
 				63CD0F55A6D77906A77C9FEDC30DF858 /* MKAGPositionPageModel.h */,
 				C71E138735930EADDB400EC78B0F6DAD /* MKAGPositionPageModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5040,7 +4976,6 @@
 				4E99FFD7221FEE31354378E00340774F /* MKAGMessageTypeController.h */,
 				65CB50DAF471E83FB856A8E631A78343 /* MKAGMessageTypeController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5201,7 +5136,6 @@
 				9C09FA945930A09FC27117AAE27089D4 /* UTI.swift */,
 				9CE674BD0B108FBFC920EF8B861BACF8 /* Support Files */,
 			);
-			name = iOSMcuManagerLibrary;
 			path = iOSMcuManagerLibrary;
 			sourceTree = "<group>";
 		};
@@ -5242,7 +5176,6 @@
 				9690823EC404B76964F59B87DFE12F44 /* MKAGAuxiliaryController.h */,
 				B57E45673238CB7C4CC96FE41B2C2A1D /* MKAGAuxiliaryController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5292,7 +5225,6 @@
 				D67FD7F9C5F9DBE8F71A864E314FEFA2 /* MKAGLoRaSettingController.h */,
 				7BF047A3F72F85AD0F97031B435F8494 /* MKAGLoRaSettingController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5316,7 +5248,6 @@
 				B5DFBFDF636AE60058C5C92E4927C4B4 /* Support Files */,
 				D91F512C8216B908E38FACE7E5C92AB1 /* Tools */,
 			);
-			name = MKBaseModuleLibrary;
 			path = MKBaseModuleLibrary;
 			sourceTree = "<group>";
 		};
@@ -5326,7 +5257,6 @@
 				89393F492A8467263023EBE9F1BF86EA /* MKAGTimeSegmentedController.h */,
 				1F1616F73162D5884E79FE30657A8054 /* MKAGTimeSegmentedController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5336,7 +5266,6 @@
 				E41AA24E388E860C0F3DA486D6570084 /* MKAGIndicatorSettingsController.h */,
 				DD21F1A2F7D6C22D915178B56A8A16A2 /* MKAGIndicatorSettingsController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5372,7 +5301,6 @@
 				2DBBA87FC5B6B8B8467C47261703509B /* MKAGPeriodicModeModel.h */,
 				1ADE9A26C7836A63C6D545A98081AA52 /* MKAGPeriodicModeModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5430,7 +5358,6 @@
 				1B019FCFD28B4C0A0837233751AAEC36 /* CircleProgressBar.m */,
 				4DFE7B7F32A17FB1090682ED5A5D3F85 /* Support Files */,
 			);
-			name = CircleProgressBar;
 			path = CircleProgressBar;
 			sourceTree = "<group>";
 		};
@@ -5470,7 +5397,6 @@
 				AAB6DB42A772395A0B1FE7571CB60DD1 /* MKAGDebuggerCell.h */,
 				21FC607A2DA03DC2F90944627F8D20A8 /* MKAGDebuggerCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -5499,7 +5425,6 @@
 				BC2BAC1D2B900715B10AD28C09C64A66 /* MKAGVibrationDataModel.h */,
 				8DD92269BCB2B8CCCBB8D2B91C50BA91 /* MKAGVibrationDataModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5534,7 +5459,6 @@
 				A7D14C3555F2BFD4FD3DCF916F37E77B /* MKAGFilterRelationshipCell.h */,
 				E6975AC4C3EED444B2E97231466F402A /* MKAGFilterRelationshipCell.m */,
 			);
-			name = View;
 			path = View;
 			sourceTree = "<group>";
 		};
@@ -5544,7 +5468,6 @@
 				DE33015519EEB14B980DE32F827916FF /* MKAGDeviceSettingModel.h */,
 				69BB64969F07455EBC61655E5FD08889 /* MKAGDeviceSettingModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5578,7 +5501,6 @@
 				67091E14083CB65AF73FAFB3F297FD4E /* MKAGTiltDetectionController.h */,
 				2D637BD14C8018A1B5DFCDE2CF076BFD /* MKAGTiltDetectionController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5597,7 +5519,6 @@
 				AA8FD617013546391FC58421523FC6E2 /* MKAGLCGpsFixController.h */,
 				725C5D9637C5897FBA5FB2D2A44648F0 /* MKAGLCGpsFixController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5615,7 +5536,6 @@
 				08E340454337ECBAAD525CFFA5F1D5DC /* MKAGTabBarController.h */,
 				E71C3DF0C2A624712B37C79172B33400 /* MKAGTabBarController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5645,7 +5565,6 @@
 				997F980D8844FBBC3BE28952D9948BC0 /* MKAGDeviceModeController.h */,
 				D2BB6FB4D9C4D9870DFEC849058AC77D /* MKAGDeviceModeController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5733,34 +5652,34 @@
 		DD99B49E133C92E14032798C6A20C9B4 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar */,
-				68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator */,
-				A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB */,
-				148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB-FMDB_Privacy */,
-				3341AA51FE8AF36DF37590425D188F14 /* HHTransition */,
-				73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary */,
-				9C55667E21E9469A6A885C0E31EA4B7D /* libxlsxwriter */,
-				1FFED36A657123030ABB700256D73F15 /* Masonry */,
-				E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh */,
-				7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh-MJRefresh.Privacy */,
-				B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule */,
-				2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary */,
-				05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary-MKBaseModuleLibrary */,
-				795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule */,
-				D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule-MKCustomUIModule */,
-				FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper */,
-				326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule */,
-				F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule-MKFilterPagesModule */,
-				4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN-ST */,
-				31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST-MKLoRaWAN-ST */,
-				C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger */,
-				01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods-MKLoRaWAN-ST_Example */,
-				91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive */,
-				CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR */,
-				55E0AFD333353D71ACC2207149E879D6 /* Toast */,
-				F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast-Toast */,
-				48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation */,
-				CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation-ZIPFoundation_Privacy */,
+				7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar.framework */,
+				68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator.framework */,
+				A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB.framework */,
+				148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB_Privacy.bundle */,
+				3341AA51FE8AF36DF37590425D188F14 /* HHTransition.framework */,
+				73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary.framework */,
+				9C55667E21E9469A6A885C0E31EA4B7D /* xlsxwriter.framework */,
+				1FFED36A657123030ABB700256D73F15 /* Masonry.framework */,
+				E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh.framework */,
+				7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh.Privacy.bundle */,
+				B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule.framework */,
+				2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary.framework */,
+				05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary.bundle */,
+				795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule.framework */,
+				D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule.bundle */,
+				FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper.framework */,
+				326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule.framework */,
+				F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule.bundle */,
+				4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN_ST.framework */,
+				31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST.bundle */,
+				C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger.framework */,
+				01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods_MKLoRaWAN_ST_Example.framework */,
+				91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive.framework */,
+				CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR.framework */,
+				55E0AFD333353D71ACC2207149E879D6 /* Toast.framework */,
+				F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast.bundle */,
+				48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation.framework */,
+				CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation_Privacy.bundle */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -5771,7 +5690,6 @@
 				E02FBD6AEFC4E43765EF99B492E28A65 /* Core */,
 				CCE191D4222020ABE904DB147CA0E1F4 /* Support Files */,
 			);
-			name = FMDB;
 			path = FMDB;
 			sourceTree = "<group>";
 		};
@@ -5790,7 +5708,6 @@
 				361F4B57143A68BA476A15689C922C38 /* MKDFUWrapper.swift */,
 				DFF5F1792DEF65B0C95A6E62AB53C4CF /* Support Files */,
 			);
-			name = MKDFUWapper;
 			path = MKDFUWapper;
 			sourceTree = "<group>";
 		};
@@ -5854,7 +5771,6 @@
 				96F802FE1632928D91CF791474ED2440 /* MKAGLoRaAppSettingModel.h */,
 				95D933B3C41563358C93ADB6404700C2 /* MKAGLoRaAppSettingModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5892,7 +5808,6 @@
 				DB53DCD99B7FBFB4CFA7DDA780512877 /* MKAGPeriodicModeController.h */,
 				705C19B51C3655FB38041ED651629C31 /* MKAGPeriodicModeController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5927,7 +5842,6 @@
 				C93BB3D0B7F90ED4CE67BB36952609A8 /* MKAGBatteryConsumptionController.h */,
 				59CBEDC12CECB97D277FF2AC22C6B9AB /* MKAGBatteryConsumptionController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -5956,7 +5870,6 @@
 				8700CF5C36BE165BC632E67126C827EB /* MKAGDFUModule.h */,
 				368021A4E2D3198B6CD38F17D7D9B5C1 /* MKAGDFUModule.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -5995,7 +5908,6 @@
 				A6C4ABF42A7690251FD758D34EF195D7 /* MKAGMotionModeController.h */,
 				2DAE53464325C10B2EC06E0B3A09D4DA /* MKAGMotionModeController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -6043,7 +5955,6 @@
 				DC8109B3F4207C168B2994AA0986F56C /* Resources */,
 				B1AD909B7A180E16675F1DB81A899FCD /* Support Files */,
 			);
-			name = MKFilterPagesModule;
 			path = MKFilterPagesModule;
 			sourceTree = "<group>";
 		};
@@ -6053,7 +5964,6 @@
 				7BC407403E2338D901C8741E377234F3 /* MKAGDeviceInfoModel.h */,
 				7413649B661BF7DFD2327574805AC302 /* MKAGDeviceInfoModel.m */,
 			);
-			name = Model;
 			path = Model;
 			sourceTree = "<group>";
 		};
@@ -6081,7 +5991,6 @@
 				55AA49945DC876BE8B73D3064D06AC0B /* MKAGManDownController.h */,
 				689B19F1DAFE4FBC20EB5596D0B1851B /* MKAGManDownController.m */,
 			);
-			name = Controller;
 			path = Controller;
 			sourceTree = "<group>";
 		};
@@ -6625,7 +6534,7 @@
 			);
 			name = MKBaseBleModule;
 			productName = MKBaseBleModule;
-			productReference = B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule */;
+			productReference = B558AD58183C7859004AD2D69E181FEA /* MKBaseBleModule.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		1A30FB90AB3CAA2A9893291D92F53962 /* MKLoRaWAN-ST */ = {
@@ -6653,7 +6562,7 @@
 			);
 			name = "MKLoRaWAN-ST";
 			productName = MKLoRaWAN_ST;
-			productReference = 4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN-ST */;
+			productReference = 4ABBA9B7B65964F92E769636D3ADA9E4 /* MKLoRaWAN_ST.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		1C3B970C35431FDCC74F6832A8F5BD44 /* MKFilterPagesModule */ = {
@@ -6675,7 +6584,7 @@
 			);
 			name = MKFilterPagesModule;
 			productName = MKFilterPagesModule;
-			productReference = 326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule */;
+			productReference = 326FD896DF85CADAE3EB1FFDB8644340 /* MKFilterPagesModule.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		229BFCB3B92545208E20EC735885AD14 /* MKLoRaWAN-ST-MKLoRaWAN-ST */ = {
@@ -6692,7 +6601,7 @@
 			);
 			name = "MKLoRaWAN-ST-MKLoRaWAN-ST";
 			productName = "MKLoRaWAN-ST";
-			productReference = 31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST-MKLoRaWAN-ST */;
+			productReference = 31C2EF8EFB08F92E47025B372755F664 /* MKLoRaWAN-ST.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		4323D5BE4E7DA0BD95DF856498CA4D3E /* HHTransition */ = {
@@ -6710,7 +6619,7 @@
 			);
 			name = HHTransition;
 			productName = HHTransition;
-			productReference = 3341AA51FE8AF36DF37590425D188F14 /* HHTransition */;
+			productReference = 3341AA51FE8AF36DF37590425D188F14 /* HHTransition.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		55AF53E6C77A10ED4985E04D74A8878E /* Masonry */ = {
@@ -6728,7 +6637,7 @@
 			);
 			name = Masonry;
 			productName = Masonry;
-			productReference = 1FFED36A657123030ABB700256D73F15 /* Masonry */;
+			productReference = 1FFED36A657123030ABB700256D73F15 /* Masonry.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		6868056D761E163D10FDAF8CF1C4D9B8 /* MJRefresh */ = {
@@ -6747,7 +6656,7 @@
 			);
 			name = MJRefresh;
 			productName = MJRefresh;
-			productReference = E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh */;
+			productReference = E49D6D248DD1CEE584E6776B9164A1B2 /* MJRefresh.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		6A222DBB9D71B481EE8F2DACD77F8A61 /* CTMediator */ = {
@@ -6765,7 +6674,7 @@
 			);
 			name = CTMediator;
 			productName = CTMediator;
-			productReference = 68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator */;
+			productReference = 68FD71EBA2CC98523D3AACCE8A0D43C8 /* CTMediator.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		7A534299236C2C3C0C940497BB968D49 /* libxlsxwriter */ = {
@@ -6787,7 +6696,7 @@
 			);
 			name = libxlsxwriter;
 			productName = xlsxwriter;
-			productReference = 9C55667E21E9469A6A885C0E31EA4B7D /* libxlsxwriter */;
+			productReference = 9C55667E21E9469A6A885C0E31EA4B7D /* xlsxwriter.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		83AB5031998E119DFDFFDA70C3749F33 /* SwiftCBOR */ = {
@@ -6805,7 +6714,7 @@
 			);
 			name = SwiftCBOR;
 			productName = SwiftCBOR;
-			productReference = CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR */;
+			productReference = CE09E24D8F193EB05E20CB2CD76EA1A7 /* SwiftCBOR.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		857B66AE655D8648879FA53A1A1C7A09 /* MKCustomUIModule-MKCustomUIModule */ = {
@@ -6822,7 +6731,7 @@
 			);
 			name = "MKCustomUIModule-MKCustomUIModule";
 			productName = MKCustomUIModule;
-			productReference = D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule-MKCustomUIModule */;
+			productReference = D299E571E016B9E6B94A53EE5C782D2B /* MKCustomUIModule.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		8592E0E389D40AC17881400ADC67ABC0 /* FMDB */ = {
@@ -6841,7 +6750,7 @@
 			);
 			name = FMDB;
 			productName = FMDB;
-			productReference = A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB */;
+			productReference = A3A80BA70CFB7F75C5391BEBBBA8C9DA /* FMDB.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		973B9A51B49701F13767694DCAF5C37D /* FMDB-FMDB_Privacy */ = {
@@ -6858,7 +6767,7 @@
 			);
 			name = "FMDB-FMDB_Privacy";
 			productName = FMDB_Privacy;
-			productReference = 148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB-FMDB_Privacy */;
+			productReference = 148D9AC15C4A9777E5ACBB46C03FE218 /* FMDB_Privacy.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		9972C9CC43A34349C035FE6C913368BF /* Toast-Toast */ = {
@@ -6875,7 +6784,7 @@
 			);
 			name = "Toast-Toast";
 			productName = Toast;
-			productReference = F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast-Toast */;
+			productReference = F6A5F09CA59AF20B5A450FA1B72ECFB5 /* Toast.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		9CC6445F99B0695348CB65DA67F896ED /* MKCustomUIModule */ = {
@@ -6898,7 +6807,7 @@
 			);
 			name = MKCustomUIModule;
 			productName = MKCustomUIModule;
-			productReference = 795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule */;
+			productReference = 795D65D255D403824054D0CBE90E32B9 /* MKCustomUIModule.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		A138F2A5C86DBACD15FAA2550EA6604F /* MKFilterPagesModule-MKFilterPagesModule */ = {
@@ -6915,7 +6824,7 @@
 			);
 			name = "MKFilterPagesModule-MKFilterPagesModule";
 			productName = MKFilterPagesModule;
-			productReference = F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule-MKFilterPagesModule */;
+			productReference = F60C7FA0F8E4C57EB3FD1D44CCA2E540 /* MKFilterPagesModule.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		A80A4D6B185BA43BC06122FED0C15F94 /* Toast */ = {
@@ -6934,7 +6843,7 @@
 			);
 			name = Toast;
 			productName = Toast;
-			productReference = 55E0AFD333353D71ACC2207149E879D6 /* Toast */;
+			productReference = 55E0AFD333353D71ACC2207149E879D6 /* Toast.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		AA15C8469D67684160CC2A7098EB841C /* ZIPFoundation */ = {
@@ -6953,7 +6862,7 @@
 			);
 			name = ZIPFoundation;
 			productName = ZIPFoundation;
-			productReference = 48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation */;
+			productReference = 48A4A6EDC08C8AC933D0DCD507E9D173 /* ZIPFoundation.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		ABFC91F8B43879C1DAE94ACD8E9774E1 /* Pods-MKLoRaWAN-ST_Example */ = {
@@ -6990,7 +6899,7 @@
 			);
 			name = "Pods-MKLoRaWAN-ST_Example";
 			productName = Pods_MKLoRaWAN_ST_Example;
-			productReference = 01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods-MKLoRaWAN-ST_Example */;
+			productReference = 01B1292A5ECD7DFA32DBFB44CDA2B324 /* Pods_MKLoRaWAN_ST_Example.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		AE6E4A032845604C9189530A41B8A3AC /* iOSMcuManagerLibrary */ = {
@@ -7010,7 +6919,7 @@
 			);
 			name = iOSMcuManagerLibrary;
 			productName = iOSMcuManagerLibrary;
-			productReference = 73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary */;
+			productReference = 73FA65F431FF730708B23AB6FC8B2834 /* iOSMcuManagerLibrary.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		B26054DF1DEA11585A231AF6D1D80D5E /* MJRefresh-MJRefresh.Privacy */ = {
@@ -7027,7 +6936,7 @@
 			);
 			name = "MJRefresh-MJRefresh.Privacy";
 			productName = MJRefresh.Privacy;
-			productReference = 7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh-MJRefresh.Privacy */;
+			productReference = 7E3097CFEFDA621E9FB0E62009FF87FC /* MJRefresh.Privacy.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		B3C3E0CD2EEF525F0504539EBBCA7200 /* MLInputDodger */ = {
@@ -7045,7 +6954,7 @@
 			);
 			name = MLInputDodger;
 			productName = MLInputDodger;
-			productReference = C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger */;
+			productReference = C291AC0DBEA2986CD250F2466A26691D /* MLInputDodger.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		C7A8D82E407CD3FDC3BA55CEE519B252 /* ZIPFoundation-ZIPFoundation_Privacy */ = {
@@ -7062,7 +6971,7 @@
 			);
 			name = "ZIPFoundation-ZIPFoundation_Privacy";
 			productName = ZIPFoundation_Privacy;
-			productReference = CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation-ZIPFoundation_Privacy */;
+			productReference = CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation_Privacy.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		CA90AF0E1A27AF2B4F700D6F71D1E793 /* MKBaseModuleLibrary-MKBaseModuleLibrary */ = {
@@ -7079,7 +6988,7 @@
 			);
 			name = "MKBaseModuleLibrary-MKBaseModuleLibrary";
 			productName = MKBaseModuleLibrary;
-			productReference = 05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary-MKBaseModuleLibrary */;
+			productReference = 05CCF915CDB5CA9948F0AA95329FEBDB /* MKBaseModuleLibrary.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
 		D3C6FCE46A8F1DB1D649ED30B3AEF9D2 /* MKDFUWapper */ = {
@@ -7098,7 +7007,7 @@
 			);
 			name = MKDFUWapper;
 			productName = MKDFUWapper;
-			productReference = FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper */;
+			productReference = FEC95C181B2ECC9CE162AB64F34D61B2 /* MKDFUWapper.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		E566CA03BC93C7DE8636C6718294E0D9 /* MKBaseModuleLibrary */ = {
@@ -7121,7 +7030,7 @@
 			);
 			name = MKBaseModuleLibrary;
 			productName = MKBaseModuleLibrary;
-			productReference = 2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary */;
+			productReference = 2607EE853833050B3E9A5C78A8B0F771 /* MKBaseModuleLibrary.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		E9C1CF485EFB620F37EEE07E2B8CF679 /* CircleProgressBar */ = {
@@ -7139,7 +7048,7 @@
 			);
 			name = CircleProgressBar;
 			productName = CircleProgressBar;
-			productReference = 7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar */;
+			productReference = 7948FA343D314AE2DEBBA7CA6076F151 /* CircleProgressBar.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		F60E38364AFF5E1349FF07415B944396 /* SSZipArchive */ = {
@@ -7157,7 +7066,7 @@
 			);
 			name = SSZipArchive;
 			productName = SSZipArchive;
-			productReference = 91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive */;
+			productReference = 91B23470DEB9A986332BEB5034234BC7 /* SSZipArchive.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -7178,8 +7087,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = DD99B49E133C92E14032798C6A20C9B4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -7312,7 +7219,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0CC2E0400E114C0D58CB41CA69C4F98F /* MKFilterPagesModule-MKFilterPagesModule in Resources */,
+				0CC2E0400E114C0D58CB41CA69C4F98F /* MKFilterPagesModule.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7328,7 +7235,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EFB8EAFA51BF52ABC12B116408DC0249 /* MKCustomUIModule-MKCustomUIModule in Resources */,
+				EFB8EAFA51BF52ABC12B116408DC0249 /* MKCustomUIModule.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7336,7 +7243,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AD6233DF5191F961EC34F8B6F4ED9566 /* MKBaseModuleLibrary-MKBaseModuleLibrary in Resources */,
+				AD6233DF5191F961EC34F8B6F4ED9566 /* MKBaseModuleLibrary.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7392,7 +7299,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				36BA841D87FCB11F818A9421D8B41AB3 /* MJRefresh.bundle in Resources */,
-				E695D568BF28D89609FFF69583975B7D /* MJRefresh-MJRefresh.Privacy in Resources */,
+				E695D568BF28D89609FFF69583975B7D /* MJRefresh.Privacy.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7414,7 +7321,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED9A33A7E6643D746EB5E1C62099A60A /* FMDB-FMDB_Privacy in Resources */,
+				ED9A33A7E6643D746EB5E1C62099A60A /* FMDB_Privacy.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7443,7 +7350,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C2E314C1E8EFF4C45C5848C5675B701F /* Toast-Toast in Resources */,
+				C2E314C1E8EFF4C45C5848C5675B701F /* Toast.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7451,7 +7358,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FC85782217BD5628377023416ADDB81F /* ZIPFoundation-ZIPFoundation_Privacy in Resources */,
+				FC85782217BD5628377023416ADDB81F /* ZIPFoundation_Privacy.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7473,7 +7380,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C96791C9743F04742E5DBC5AB0CC5410 /* MKLoRaWAN-ST-MKLoRaWAN-ST in Resources */,
+				C96791C9743F04742E5DBC5AB0CC5410 /* MKLoRaWAN-ST.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -10371,8 +10278,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
@@ -10487,8 +10393,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};

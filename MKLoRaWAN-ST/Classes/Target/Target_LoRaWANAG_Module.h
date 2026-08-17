@@ -14,7 +14,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 
 /// 扫描页面
-/// - Parameter params: @{@"deviceType":@"0"}
+/// - Parameter params: @{}
 - (UIViewController *)Action_LoRaWANAG_Module_ScanController:(NSDictionary *)params;
 
 /// 关于页面
