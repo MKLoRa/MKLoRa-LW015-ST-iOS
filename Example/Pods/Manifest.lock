@@ -449,8 +449,8 @@ PODS:
     - MJRefresh (~> 3.7.5)
     - MKBaseModuleLibrary
     - MKCustomUIModule/View/MKTextField
-  - MKDFUWapper (1.0.2):
-    - iOSMcuManagerLibrary (~> 1.7)
+  - MKDFUWapper (1.0.5):
+    - iOSMcuManagerLibrary (~> 1.14)
   - MKFilterPagesModule (0.0.10):
     - MKBaseModuleLibrary
     - MKCustomUIModule
@@ -758,7 +758,7 @@ SPEC CHECKSUMS:
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKDFUWapper: 663bee77510d89f38a86b0b8d7fd5a2650e182c7
+  MKDFUWapper: 6ee3ef39425d0f0842ea89c10471ff30a51ceb87
   MKFilterPagesModule: ae233db0335512b5bd95aeed8fae1a1469d55347
   MKLoRaWAN-ST: f2df75db37387219d1d3be7a243732c795caec59
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
