@@ -1,6 +1,0 @@
-framework module MKDFUWapper {
-  umbrella header "MKDFUWapper-umbrella.h"
-
-  export *
-  module * { export * }
-}
