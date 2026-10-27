@@ -1,1 +1,0 @@
-../Functions/TiltDetectionPage/View/MKAGTiltDetectionAngleCell.h
