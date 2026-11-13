@@ -16,7 +16,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKDFUWapper.git", from: "1.0.6"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.12"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.17"),
     ],
     targets: [
         .target(
@@ -58,6 +58,7 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/BatteryConsumptionPage/View"),
                 .headerSearchPath("Classes/Functions/BleFixPage/Controller"),
                 .headerSearchPath("Classes/Functions/BleFixPage/Model"),
+                .headerSearchPath("Classes/Functions/BleFixPage/Protocol"),
                 .headerSearchPath("Classes/Functions/BleFixPage/View"),
                 .headerSearchPath("Classes/Functions/BleSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/BleSettingsPage/Model"),
@@ -72,6 +73,7 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/DownlinkPage/Controller"),
                 .headerSearchPath("Classes/Functions/FilterByRawDataPage/Controller"),
                 .headerSearchPath("Classes/Functions/FilterByRawDataPage/Model"),
+                .headerSearchPath("Classes/Functions/FilterByRawDataPage/Protocol"),
                 .headerSearchPath("Classes/Functions/GeneralPage/Controller"),
                 .headerSearchPath("Classes/Functions/GeneralPage/Model"),
                 .headerSearchPath("Classes/Functions/IndicatorSettingsPage/Controller"),
