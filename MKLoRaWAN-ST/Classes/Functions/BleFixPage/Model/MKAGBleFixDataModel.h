@@ -6,16 +6,16 @@
 //  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
-#import <Foundation/Foundation.h>
+#import "MKFilterBleFixProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGBleFixDataModel : NSObject
+@interface MKAGBleFixDataModel : NSObject <MKFilterBleFixProtocol>
 
 /// 1~10
 @property (nonatomic, copy)NSString *timeout;
 
-/// 1~5
+/// 1~15
 @property (nonatomic, copy)NSString *number;
 
 /// @"0":Time Priority, @"1":Rssi Priority.

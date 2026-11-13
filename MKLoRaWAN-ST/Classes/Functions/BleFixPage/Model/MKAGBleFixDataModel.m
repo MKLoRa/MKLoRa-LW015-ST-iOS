@@ -9,9 +9,16 @@
 #import "MKAGBleFixDataModel.h"
 
 #import "MKMacroDefines.h"
+#import "UIView+MKAdd.h"
 
 #import "MKAGInterface.h"
 #import "MKAGInterface+MKAGConfig.h"
+
+#import "MKFilterByMacController.h"
+#import "MKFilterByAdvNameController.h"
+#import "MKAGFilterByMacModel.h"
+#import "MKAGFilterByAdvNameModel.h"
+#import "MKAGFilterByRawDataController.h"
 
 @interface MKAGBleFixDataModel ()
 
@@ -249,6 +256,65 @@
         _readQueue = dispatch_queue_create("BleFixQueue", DISPATCH_QUEUE_SERIAL);
     }
     return _readQueue;
+}
+
+#pragma mark - MKFilterBleFixProtocol
+
+- (NSString *)pageTitle {
+    return @"Bluetooth Fix";
+}
+
+- (UIImage *)saveIcon {
+    return LOADICON(@"MKLoRaWAN-ST", @"MKAGBleFixController", @"ag_slotSaveIcon.png");
+}
+
+- (NSArray<NSString *> *)priorityDataList {
+    return @[@"Time Priority", @"RSSI Priority"];
+}
+
+- (NSArray<NSString *> *)relationshipDataList {
+    return @[@"Null", @"Only MAC", @"Only ADV Name", @"Only Raw Data", @"ADV Name & Raw Data", @"MAC & ADV Name & Raw Data", @"ADV Name | Raw Data"];
+}
+
+- (void)timeoutTextFieldValueChanged:(NSString *)value {
+    self.timeout = value;
+}
+
+- (void)numberOfMACTextFieldValueChanged:(NSString *)value {
+    self.number = value;
+}
+
+- (void)rssiSliderValueChanged:(NSInteger)value {
+    self.rssi = value;
+}
+
+- (void)priorityRelationshipChanged:(NSInteger)index {
+    self.priority = index;
+}
+
+- (void)filterRelationshipChanged:(NSInteger)index {
+    self.relationship = index;
+}
+
+- (void)pushFilterByMACControllerWithNav:(UINavigationController *)nav {
+    MKFilterByMacController *vc = [[MKFilterByMacController alloc] init];
+    MKAGFilterByMacModel *model = [[MKAGFilterByMacModel alloc] init];
+    model.pageTitle = @"Filter by MAC";
+    vc.protocol = model;
+    [nav pushViewController:vc animated:YES];
+}
+
+- (void)pushFilterByAdvNameControllerWithNav:(UINavigationController *)nav {
+    MKFilterByAdvNameController *vc = [[MKFilterByAdvNameController alloc] init];
+    MKAGFilterByAdvNameModel *model = [[MKAGFilterByAdvNameModel alloc] init];
+    model.pageTitle = @"Filter by ADV Name";
+    vc.protocol = model;
+    [nav pushViewController:vc animated:YES];
+}
+
+- (void)pushFilterByRawDataControllerWithNav:(UINavigationController *)nav {
+    MKAGFilterByRawDataController *vc = [[MKAGFilterByRawDataController alloc] init];
+    [nav pushViewController:vc animated:YES];
 }
 
 @end

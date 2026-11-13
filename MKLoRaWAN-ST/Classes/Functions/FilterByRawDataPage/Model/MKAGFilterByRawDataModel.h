@@ -6,11 +6,11 @@
 //  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
-#import <Foundation/Foundation.h>
+#import "MKFilterByRawDataProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGFilterByRawDataModel : NSObject
+@interface MKAGFilterByRawDataModel : NSObject <MKFilterByRawDataProtocol>
 
 @property (nonatomic, assign)BOOL iBeacon;
 

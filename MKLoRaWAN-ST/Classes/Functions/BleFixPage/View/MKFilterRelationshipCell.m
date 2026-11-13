@@ -1,12 +1,12 @@
 //
-//  MKAGFilterRelationshipCell.m
-//  MKLoRaWAN-ST_Example
+//  MKFilterRelationshipCell.m
+//  MKFilterPagesModule
 //
-//  Created by aa on 2024/7/2.
-//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
+//  Created by aa on 2025/6/10.
+//  Copyright © 2025 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKAGFilterRelationshipCell.h"
+#import "MKFilterRelationshipCell.h"
 
 #import "Masonry.h"
 
@@ -15,10 +15,10 @@
 #import "MKCustomUIAdopter.h"
 #import "MKPickerView.h"
 
-@implementation MKAGFilterRelationshipCellModel
+@implementation MKFilterRelationshipCellModel
 @end
 
-@interface MKAGFilterRelationshipCell ()
+@interface MKFilterRelationshipCell ()
 
 @property (nonatomic, strong)UILabel *msgLabel;
 
@@ -26,12 +26,12 @@
 
 @end
 
-@implementation MKAGFilterRelationshipCell
+@implementation MKFilterRelationshipCell
 
-+ (MKAGFilterRelationshipCell *)initCellWithTableView:(UITableView *)tableView {
-    MKAGFilterRelationshipCell *cell = [tableView dequeueReusableCellWithIdentifier:@"MKAGFilterRelationshipCellIdenty"];
++ (MKFilterRelationshipCell *)initCellWithTableView:(UITableView *)tableView {
+    MKFilterRelationshipCell *cell = [tableView dequeueReusableCellWithIdentifier:@"MKFilterRelationshipCellIdenty"];
     if (!cell) {
-        cell = [[MKAGFilterRelationshipCell alloc] initWithStyle:UITableViewCellStyleDefault reuseIdentifier:@""];
+        cell = [[MKFilterRelationshipCell alloc] initWithStyle:UITableViewCellStyleDefault reuseIdentifier:@""];
     }
     return cell;
 }
@@ -62,7 +62,6 @@
 
 #pragma mark - event method
 - (void)rightButtonPressed {
-    //如果想要键盘取消第一响应者，则需要发出MKTextFieldNeedHiddenKeyboard通知即可
     [[NSNotificationCenter defaultCenter] postNotificationName:@"MKTextFieldNeedHiddenKeyboard" object:nil];
     if (!ValidArray(self.dataModel.dataList)) {
         return;
@@ -77,17 +76,17 @@
     MKPickerView *pickView = [[MKPickerView alloc] init];
     [pickView showPickViewWithDataList:self.dataModel.dataList selectedRow:index block:^(NSInteger currentRow) {
         [self.rightButton setTitle:_dataModel.dataList[currentRow] forState:UIControlStateNormal];
-        if ([self.delegate respondsToSelector:@selector(ag_filterRelationshipChanged:dataListIndex:)]) {
-            [self.delegate ag_filterRelationshipChanged:self.dataModel.index dataListIndex:currentRow];
+        if ([self.delegate respondsToSelector:@selector(mk_filterRelationshipChanged:dataListIndex:)]) {
+            [self.delegate mk_filterRelationshipChanged:self.dataModel.index dataListIndex:currentRow];
         }
     }];
 }
 
 #pragma mark - setter
-- (void)setDataModel:(MKAGFilterRelationshipCellModel *)dataModel {
+- (void)setDataModel:(MKFilterRelationshipCellModel *)dataModel {
     _dataModel = nil;
     _dataModel = dataModel;
-    if (!_dataModel || ![_dataModel isKindOfClass:MKAGFilterRelationshipCellModel.class]) {
+    if (!_dataModel || ![_dataModel isKindOfClass:MKFilterRelationshipCellModel.class]) {
         return;
     }
     self.msgLabel.text = SafeStr(_dataModel.msg);
