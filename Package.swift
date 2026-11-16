@@ -17,6 +17,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKDFUWapper.git", from: "1.0.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.19"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKLoRaDeviceModePageModule.git", from: "0.0.11"),
     ],
     targets: [
         .target(
@@ -36,6 +37,7 @@ let package = Package(
                 .product(name: "FMDB", package: "fmdb"),
                 "MKDFUWapper",
                 "MKFilterPagesModule",
+                "MKLoRaDeviceModePageModule",
             ],
             path: "MKLoRaWAN-ST",
             exclude: ["Classes/SDK"],
