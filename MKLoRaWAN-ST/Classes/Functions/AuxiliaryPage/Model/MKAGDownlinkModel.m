@@ -1,23 +1,9 @@
-//
-//  MKAGDownlinkController.m
-//  MKLoRaWAN-ST_Example
-//
-//  Created by aa on 2021/5/25.
-//  Copyright © 2021 aadyx2007@163.com. All rights reserved.
-//
-
-#import "MKAGDownlinkController.h"
+#import "MKAGDownlinkModel.h"
 
 #import "MKAGInterface.h"
 #import "MKAGInterface+MKAGConfig.h"
 
-@interface MKAGDownlinkPageAdapter : NSObject <MKLoRaDownlinkPageProtocol>
-
-@property (nonatomic, assign) NSInteger positioningStrategy;
-
-@end
-
-@implementation MKAGDownlinkPageAdapter
+@implementation MKAGDownlinkModel
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     [MKAGInterface ag_readDownlinkPositioningStrategyWithSucBlock:^(id  _Nonnull returnData) {
@@ -34,17 +20,6 @@
             sucBlock();
         }
     } failedBlock:failedBlock];
-}
-
-@end
-
-@implementation MKAGDownlinkController
-
-- (instancetype)init {
-    if (self = [super init]) {
-        self.protocol = [[MKAGDownlinkPageAdapter alloc] init];
-    }
-    return self;
 }
 
 @end

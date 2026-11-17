@@ -10,6 +10,8 @@
 
 #import "MKAGSDKNormalDefines.h"
 
+#import "MKLoRaTimeSegmentedPageProtocol.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
 @interface MKAGTimeSegmentedTimePeriodModel : NSObject<mk_ag_timeSegmentedModeTimePeriodSettingProtocol>
@@ -31,7 +33,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface MKAGTimeSegmentedModel : NSObject
+@interface MKAGTimeSegmentedModel : NSObject<MKLoRaTimeSegmentedPageProtocol>
 
 /*
  0:BLE
@@ -42,13 +44,17 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property (nonatomic, assign)NSInteger strategy;
 
-@property (nonatomic, strong)NSArray <MKAGTimeSegmentedTimePeriodModel *>*pointList;
+@property (nonatomic, strong)NSArray <MKLoRaTimeSegmentedTimePeriodModel *>*pointList;
+
+@property (nonatomic, assign)NSInteger maxPointList;
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 
-- (void)configData:(NSArray <MKAGTimeSegmentedTimePeriodModel *>*)pointList
+- (void)configData:(NSArray <MKLoRaTimeSegmentedTimePeriodModel *>*)pointList
           sucBlock:(void (^)(void))sucBlock
        failedBlock:(void (^)(NSError *error))failedBlock;
+
+
 
 @end
 
