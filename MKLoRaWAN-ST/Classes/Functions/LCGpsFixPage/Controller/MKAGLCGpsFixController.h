@@ -6,11 +6,11 @@
 //  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKLoRaLCGpsFixController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGLCGpsFixController : MKBaseViewController
+@interface MKAGLCGpsFixController : MKLoRaLCGpsFixController
 
 @end
 

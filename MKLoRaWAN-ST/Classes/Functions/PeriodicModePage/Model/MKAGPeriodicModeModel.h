@@ -7,11 +7,11 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "MKPeriodicModePageProtocol.h"
+#import "MKLoRaPeriodicModePageProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGPeriodicModeModel : NSObject<MKPeriodicModePageProtocol>
+@interface MKAGPeriodicModeModel : NSObject<MKLoRaPeriodicModePageProtocol>
 
 @end
 

@@ -9,6 +9,7 @@
 #import <Foundation/Foundation.h>
 
 #import "MKAGSDKNormalDefines.h"
+#import "MKLoRaTimingModePageProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -22,7 +23,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface MKAGTimingModeModel : NSObject
+@interface MKAGTimingModeModel : NSObject<MKLoRaTimingModePageProtocol>
+
+/// 最大可以添加的时间点个数，默认10
+@property (nonatomic, assign)NSInteger maxPointList;
 
 /*
  0:BLE
