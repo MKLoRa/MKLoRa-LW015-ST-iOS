@@ -19,8 +19,12 @@
 #import "MKNormalTextCell.h"
 #import "MKTextSwitchCell.h"
 
-#import "MKAGDownlinkController.h"
-#import "MKAGVibrationController.h"
+#import "MKLoRaDownlinkController.h"
+
+#import "MKAGDownlinkModel.h"
+#import "MKLoRaVibrationController.h"
+
+#import "MKAGVibrationDataModel.h"
 #import "MKLoRaManDownController.h"
 #import "MKAGTiltDetectionController.h"
 
@@ -55,13 +59,15 @@ UITableViewDataSource>
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 0 && indexPath.row == 0) {
         //Downlink  For Position
-        MKAGDownlinkController *vc = [[MKAGDownlinkController alloc] init];
+        MKLoRaDownlinkController *vc = [[MKLoRaDownlinkController alloc] init];
+        vc.protocol = [[MKAGDownlinkModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 0 && indexPath.row == 1) {
         //Vibration Detection
-        MKAGVibrationController *vc = [[MKAGVibrationController alloc] init];
+        MKLoRaVibrationController *vc = [[MKLoRaVibrationController alloc] init];
+        vc.protocol = [[MKAGVibrationDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
