@@ -7,10 +7,11 @@
 //
 
 #import <Foundation/Foundation.h>
+#import "MKLoRaOutdoorFixPageProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGOutdoorFixModel : NSObject
+@interface MKAGOutdoorFixModel : NSObject<MKLoRaOutdoorFixPageProtocol>
 
 @property (nonatomic, copy)NSString *bleInterval;
 

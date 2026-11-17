@@ -6,11 +6,11 @@
 //  Copyright © 2024 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKLoRaSettingController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGLoRaSettingController : MKBaseViewController
+@interface MKAGLoRaSettingController : MKLoRaSettingController
 
 @end
 

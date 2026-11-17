@@ -117,7 +117,7 @@
 
 - (NSArray<NSNumber *> *)supportedRawDataTypesForSection2 {
     return @[@(mk_filterByRawDataType_BXPButton),
-             @(mk_filterByRawDataType_BXPTS),
+             @(mk_filterByRawDataType_BXPTag),
              @(mk_filterByRawDataType_PIR),
              @(mk_filterByRawDataType_TOF),
              @(mk_filterByRawDataType_Other)];
@@ -180,7 +180,7 @@
             [nav pushViewController:vc animated:YES];
             break;
         }
-        case mk_filterByRawDataType_BXPTS: {
+        case mk_filterByRawDataType_BXPTag: {
             MKFilterByBXPTagController *vc = [[MKFilterByBXPTagController alloc] init];
             MKAGFilterByBXPTagModel *model = [[MKAGFilterByBXPTagModel alloc] init];
             model.pageTitle = @"BXP-T&S";
