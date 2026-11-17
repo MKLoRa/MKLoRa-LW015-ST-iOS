@@ -2,15 +2,15 @@
 //  MKAGBleSettingsController.h
 //  MKLoRaWAN-ST_Example
 //
-//  Created by aa on 2024/7/2.
-//  Copyright © 2024 aadyx2007@163.com. All rights reserved.
+//  Created by aa on 2022/6/11.
+//  Copyright © 2022 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKLoRaBleSettingsController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGBleSettingsController : MKBaseViewController
+@interface MKAGBleSettingsController : MKLoRaBleSettingsController
 
 @end
 
