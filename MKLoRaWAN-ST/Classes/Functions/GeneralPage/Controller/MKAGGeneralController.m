@@ -26,8 +26,11 @@
 
 #import "MKAGDeviceModeController.h"
 #import "MKAGAuxiliaryController.h"
-#import "MKAGAxisSettingController.h"
-#import "MKAGBleSettingsController.h"
+#import "MKLoRaAxisSettingController.h"
+#import "MKLoRaBleSettingsController.h"
+
+#import "MKAGAxisSettingDataModel.h"
+#import "MKAGBleSettingsModel.h"
 
 @interface MKAGGeneralController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -110,13 +113,17 @@ MKTextFieldCellDelegate>
     }
     if (indexPath.section == 2 && indexPath.row == 0) {
         //Bluetooth Settings
-        MKAGBleSettingsController *vc = [[MKAGBleSettingsController alloc] init];
+        MKLoRaBleSettingsController *vc = [[MKLoRaBleSettingsController alloc] init];
+        MKAGBleSettingsModel *model = [[MKAGBleSettingsModel alloc] init];
+        model.settingsController = vc;
+        vc.protocol = model;
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 3 && indexPath.row == 0) {
         //3-Axis Settings
-        MKAGAxisSettingController *vc = [[MKAGAxisSettingController alloc] init];
+        MKLoRaAxisSettingController *vc = [[MKLoRaAxisSettingController alloc] init];
+        vc.protocol = [[MKAGAxisSettingDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }

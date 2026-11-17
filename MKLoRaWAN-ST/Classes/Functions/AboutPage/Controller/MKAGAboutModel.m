@@ -8,6 +8,8 @@
 
 #import "MKAGAboutModel.h"
 
+#import "MKMacroDefines.h"
+
 @implementation MKAGAboutModel
 
 - (instancetype)init {
@@ -16,6 +18,14 @@
         self.firmwareLabel = @"FW Version:V1.0";
     }
     return self;
+}
+
+- (UIImage *)aboutIcon {
+    return LOADICON(@"MKLoRaWAN-ST", @"MKAGAboutModel", @"ag_aboutIcon.png");
+}
+
+- (UIImage *)bottomIcon {
+    return LOADICON(@"MKLoRaWAN-ST", @"MKAGAboutModel", @"ag_aboutBottomIcon.png");
 }
 
 @end
