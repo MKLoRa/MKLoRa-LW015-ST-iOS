@@ -19,4 +19,9 @@
     return self;
 }
 
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGOutdoorFixController", @"ag_slotSaveIcon.png") forState:UIControlStateNormal];
+}
+
 @end

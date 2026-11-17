@@ -19,4 +19,9 @@
     return self;
 }
 
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGVibrationController", @"ag_slotSaveIcon.png") forState:UIControlStateNormal];
+}
+
 @end
