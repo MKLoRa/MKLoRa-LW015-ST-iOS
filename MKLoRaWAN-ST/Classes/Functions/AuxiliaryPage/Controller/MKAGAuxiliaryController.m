@@ -21,8 +21,10 @@
 
 #import "MKAGDownlinkController.h"
 #import "MKAGVibrationController.h"
-#import "MKAGManDownController.h"
+#import "MKLoRaManDownController.h"
 #import "MKAGTiltDetectionController.h"
+
+#import "MKAGManDownDataModel.h"
 
 @interface MKAGAuxiliaryController ()<UITableViewDelegate,
 UITableViewDataSource>
@@ -65,7 +67,8 @@ UITableViewDataSource>
     }
     if (indexPath.section == 0 && indexPath.row == 2) {
         //ManDown Detection
-        MKAGManDownController *vc = [[MKAGManDownController alloc] init];
+        MKLoRaManDownController *vc = [[MKLoRaManDownController alloc] init];
+        vc.protocol = [[MKAGManDownDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
