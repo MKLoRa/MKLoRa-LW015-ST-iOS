@@ -37,7 +37,7 @@ let package = Package(
                 .product(name: "FMDB", package: "fmdb"),
                 "MKDFUWapper",
                 "MKFilterPagesModule",
-                "MKLoRaCommonModule",
+                .product(name: "MKLoRaCommonModule", package: "LoRaCommonModule"),
             ],
             path: "MKLoRaWAN-ST",
             exclude: ["Classes/SDK"],
