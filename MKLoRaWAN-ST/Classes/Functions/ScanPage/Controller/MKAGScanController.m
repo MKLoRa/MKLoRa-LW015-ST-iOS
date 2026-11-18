@@ -23,7 +23,7 @@
 #import "MKCustomUIAdopter.h"
 #import "MKAlertView.h"
 
-#import "MKAGDatabaseManager.h"
+#import "MKLoRaSyncDatabaseManager.h"
 
 #import "MKAGSDK.h"
 
@@ -423,8 +423,8 @@ MKAGTabBarControllerDelegate>
     //读取设备存储的扫描信息页面，显示的设备总共存储了多少条的扫描数据
     [[NSUserDefaults standardUserDefaults] setObject:@"" forKey:@"ag_recordDataTotalSumKey"];
     
-    [MKAGDatabaseManager clearDataTable];
-    [MKAGDatabaseManager initDataBase];
+    [MKLoRaSyncDatabaseManager clearDataTableWithDatabaseName:@"LoRaWANMTDB" tableName:@"LoRaWANMTTable"];
+    [MKLoRaSyncDatabaseManager initDataBaseWithDatabaseName:@"LoRaWANMTDB" tableName:@"LoRaWANMTTable"];
 }
 
 - (void)pushTabBarPage {
