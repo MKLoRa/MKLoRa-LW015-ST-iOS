@@ -265,7 +265,7 @@
 }
 
 - (UIImage *)saveIcon {
-    return LOADICON(@"MKLoRaWAN-ST", @"MKAGBleFixController", @"ag_slotSaveIcon.png");
+    return LOADICON(@"MKLoRaWAN-ST", @"MKAGBleFixDataModel", @"ag_slotSaveIcon.png");
 }
 
 - (NSArray<NSString *> *)priorityDataList {
