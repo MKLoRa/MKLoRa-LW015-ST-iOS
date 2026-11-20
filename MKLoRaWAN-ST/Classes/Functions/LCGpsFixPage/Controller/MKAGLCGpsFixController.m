@@ -21,7 +21,7 @@
 
 - (void)viewDidLoad {
     [super viewDidLoad];
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGLCGpsFixController", @"ag_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGLCGpsFixController", @"ag_slotSaveIcon@2x.png") forState:UIControlStateNormal];
 }
 
 @end
