@@ -13,7 +13,8 @@
 
 #import "MKAlertView.h"
 
-#import "MKAGLoRaController.h"
+#import "MKLoRaController.h"
+#import "MKAGLoRaPageModel.h"
 #import "MKAGPositionController.h"
 #import "MKAGGeneralController.h"
 #import "MKAGDeviceSettingController.h"
@@ -198,7 +199,8 @@
 }
 
 - (void)loadSubPages {
-    MKAGLoRaController *loraPage = [[MKAGLoRaController alloc] init];
+    MKLoRaController *loraPage = [[MKLoRaController alloc] init];
+    loraPage.protocol = [[MKAGLoRaPageModel alloc] init];
     loraPage.tabBarItem.title = @"LORA";
     loraPage.tabBarItem.image = LOADICON(@"MKLoRaWAN-ST", @"MKAGTabBarController", @"ag_lora_tabBarUnselected.png");
     loraPage.tabBarItem.selectedImage = LOADICON(@"MKLoRaWAN-ST", @"MKAGTabBarController", @"ag_lora_tabBarSelected.png");
