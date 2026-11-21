@@ -25,8 +25,10 @@
 
 #import "MKFilterBleFixController.h"
 #import "MKAGBleFixDataModel.h"
-#import "MKAGLCGpsFixController.h"
-#import "MKAGOutdoorFixController.h"
+#import "MKLoRaLCGpsFixController.h"
+#import "MKAGLCGpsFixModel.h"
+#import "MKLoRaOutdoorFixController.h"
+#import "MKAGOutdoorFixModel.h"
 
 @interface MKAGPositionController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -105,13 +107,15 @@ mk_textSwitchCellDelegate>
     }
     if (indexPath.section == 0 && indexPath.row == 1) {
         //GPS Fix
-        MKAGLCGpsFixController *vc = [[MKAGLCGpsFixController alloc] init];
+        MKLoRaLCGpsFixController *vc = [[MKLoRaLCGpsFixController alloc] init];
+        vc.protocol = [[MKAGLCGpsFixModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 2 && indexPath.row == 0) {
         //BLE&GPS
-        MKAGOutdoorFixController *vc = [[MKAGOutdoorFixController alloc] init];
+        MKLoRaOutdoorFixController *vc = [[MKLoRaOutdoorFixController alloc] init];
+        vc.protocol = [[MKAGOutdoorFixModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }

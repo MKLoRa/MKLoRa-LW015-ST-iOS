@@ -12,6 +12,7 @@
 
 #import "MKAGInterface.h"
 #import "MKAGInterface+MKAGConfig.h"
+#import "MKAGMessageTypeController.h"
 
 @interface MKAGLoRaAppSettingModel ()
 
@@ -148,6 +149,11 @@
         _readQueue = dispatch_queue_create("LoRaAppSettingQueue", DISPATCH_QUEUE_SERIAL);
     }
     return _readQueue;
+}
+
+- (void)pushToMessageTypePageFromController:(UIViewController *)controller {
+    MKAGMessageTypeController *vc = [[MKAGMessageTypeController alloc] init];
+    [controller.navigationController pushViewController:vc animated:YES];
 }
 
 @end

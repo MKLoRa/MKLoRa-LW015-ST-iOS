@@ -455,7 +455,7 @@ MKTextFieldCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Device Settings";
-    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGDeviceSettingController", @"ag_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKLoRaWAN-ST", @"MKAGDeviceSettingController", @"ag_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
