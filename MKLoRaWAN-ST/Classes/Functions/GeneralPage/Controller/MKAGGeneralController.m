@@ -25,12 +25,20 @@
 #import "MKAGGeneralPageModel.h"
 
 #import "MKAGDeviceModeController.h"
-#import "MKAGAuxiliaryController.h"
+#import "MKLoRaAuxiliaryController.h"
 #import "MKLoRaAxisSettingController.h"
 #import "MKLoRaBleSettingsController.h"
 
 #import "MKAGAxisSettingDataModel.h"
 #import "MKAGBleSettingsModel.h"
+
+#import "MKLoRaDownlinkController.h"
+#import "MKAGDownlinkModel.h"
+#import "MKLoRaVibrationController.h"
+#import "MKAGVibrationDataModel.h"
+#import "MKLoRaManDownController.h"
+#import "MKAGManDownDataModel.h"
+#import "MKAGTiltDetectionController.h"
 
 @interface MKAGGeneralController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -107,7 +115,28 @@ MKTextFieldCellDelegate>
     }
     if (indexPath.section == 1 && indexPath.row == 0) {
         //Auxiliary Operation
-        MKAGAuxiliaryController *vc = [[MKAGAuxiliaryController alloc] init];
+        NSArray *rows = @[
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"Downlink For Position" tapHandler:^(UIViewController *fromViewController) {
+                MKLoRaDownlinkController *vc = [[MKLoRaDownlinkController alloc] init];
+                vc.protocol = [[MKAGDownlinkModel alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"Shock Detection" tapHandler:^(UIViewController *fromViewController) {
+                MKLoRaVibrationController *vc = [[MKLoRaVibrationController alloc] init];
+                vc.protocol = [[MKAGVibrationDataModel alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"ManDown Detection" tapHandler:^(UIViewController *fromViewController) {
+                MKLoRaManDownController *vc = [[MKLoRaManDownController alloc] init];
+                vc.protocol = [[MKAGManDownDataModel alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"Tilt Detection" tapHandler:^(UIViewController *fromViewController) {
+                MKAGTiltDetectionController *vc = [[MKAGTiltDetectionController alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+        ];
+        MKLoRaAuxiliaryController *vc = [[MKLoRaAuxiliaryController alloc] initWithRows:rows];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
