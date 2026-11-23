@@ -16,7 +16,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.19"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.41"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.51"),
     ],
     targets: [
         .target(
@@ -75,8 +75,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/SelftestPage/Controller"),
                 .headerSearchPath("Classes/Functions/SelftestPage/Model"),
                 .headerSearchPath("Classes/Functions/SelftestPage/View"),
-                .headerSearchPath("Classes/Functions/SynDataPage/Controller"),
-                .headerSearchPath("Classes/Functions/SynDataPage/View"),
                 .headerSearchPath("Classes/Functions/TabBarPage/Controller"),
                 .headerSearchPath("Classes/Functions/TabBarPage/Model"),
                 .headerSearchPath("Classes/Functions/TiltDetectionPage/Controller"),
