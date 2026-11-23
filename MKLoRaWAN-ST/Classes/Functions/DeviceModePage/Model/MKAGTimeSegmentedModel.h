@@ -14,22 +14,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKAGTimeSegmentedTimePeriodModel : NSObject<mk_ag_timeSegmentedModeTimePeriodSettingProtocol>
-
-/// 0~23
-@property (nonatomic, assign)NSInteger startHour;
-
-/// 0-59
-@property (nonatomic, assign)NSInteger startMinuteGear;
-
-/// 0~23
-@property (nonatomic, assign)NSInteger endHour;
-
-/// 0-59
-@property (nonatomic, assign)NSInteger endMinuteGear;
-
-/// Report Interval   30s - 86400s
-@property (nonatomic, assign)NSInteger interval;
+@interface MKAGTimeSegmentedTimePeriodModel : MKLoRaTimeSegmentedTimePeriodModel<mk_ag_timeSegmentedModeTimePeriodSettingProtocol>
 
 @end
 

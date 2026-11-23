@@ -43,6 +43,9 @@
 
 @implementation MKAGFilterByRawDataModel
 
+@synthesize pageTitle = _pageTitle;
+@synthesize nanoBeacon = _nanoBeacon;
+
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self readFilterByRawDataStatus]) {
@@ -123,8 +126,8 @@
              @(mk_filterByRawDataType_Other)];
 }
 
-- (void)pushFilterControllerForType:(NSInteger)type navController:(UINavigationController *)nav {
-    switch (type) {
+- (void)pushFilterControllerForRawType:(mk_filterByRawDataType)rawType navController:(UINavigationController *)nav {
+    switch (rawType) {
         case 0: {
             // iBeacon
             MKFilterByBeaconController *vc = [[MKFilterByBeaconController alloc] init];

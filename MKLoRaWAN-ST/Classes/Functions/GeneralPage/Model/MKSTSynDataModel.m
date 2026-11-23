@@ -56,7 +56,9 @@
 }
 
 - (void)keepAlive {
-    [MKAGInterface ag_readThreeAxisWakeupConditionsWithSucBlock:nil failedBlock:nil];
+    [MKAGInterface ag_readThreeAxisWakeupConditionsWithSucBlock:^(id  _Nonnull returnData) {
+    } failedBlock:^(NSError * _Nonnull error) {
+    }];
 }
 
 - (NSDictionary *)parseSynDataSummary:(NSString *)content {

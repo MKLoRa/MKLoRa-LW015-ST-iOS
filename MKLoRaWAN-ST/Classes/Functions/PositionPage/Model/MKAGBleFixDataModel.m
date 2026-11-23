@@ -31,6 +31,8 @@
 
 @implementation MKAGBleFixDataModel
 
+@synthesize pageTitle = _pageTitle;
+
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self readBlePositioningTimeout]) {
@@ -289,11 +291,11 @@
     self.rssi = value;
 }
 
-- (void)priorityRelationshipChanged:(NSInteger)index {
+- (void)priorityChanged:(NSInteger)index {
     self.priority = index;
 }
 
-- (void)filterRelationshipChanged:(NSInteger)index {
+- (void)relationshipChanged:(NSInteger)index {
     self.relationship = index;
 }
 
