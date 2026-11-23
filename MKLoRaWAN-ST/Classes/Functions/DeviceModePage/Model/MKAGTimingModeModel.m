@@ -44,7 +44,11 @@
     });
 }
 
-- (void)configData:(NSArray <MKAGTimingModeTimePointModel *>*)pointList
+- (void)configDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError * _Nonnull error))failedBlock {
+    [self configData:self.pointList sucBlock:sucBlock failedBlock:failedBlock];
+}
+
+- (void)configData:(NSArray <MKLoRaTimingModeTimePointModel *>*)pointList
           sucBlock:(void (^)(void))sucBlock
        failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
@@ -112,9 +116,16 @@
     return success;
 }
 
-- (BOOL)configReportingTimePoint:(NSArray <MKAGTimingModeTimePointModel *>*)pointList {
+- (BOOL)configReportingTimePoint:(NSArray <MKLoRaTimingModeTimePointModel *>*)pointList {
+    NSMutableArray <id<mk_ag_timingModeReportingTimePointProtocol>>*localList = [NSMutableArray array];
+    for (MKLoRaTimingModeTimePointModel *point in pointList) {
+        MKAGTimingModeTimePointModel *localPoint = [[MKAGTimingModeTimePointModel alloc] init];
+        localPoint.hour = point.hour;
+        localPoint.minuteGear = point.minuteGear;
+        [localList addObject:localPoint];
+    }
     __block BOOL success = NO;
-    [MKAGInterface ag_configTimingModeReportingTimePoint:pointList sucBlock:^{
+    [MKAGInterface ag_configTimingModeReportingTimePoint:(NSArray <mk_ag_timingModeReportingTimePointProtocol>*)localList sucBlock:^{
         success = YES;
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {

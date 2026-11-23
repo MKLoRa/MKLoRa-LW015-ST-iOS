@@ -8,9 +8,19 @@
 
 #import "MKAGDeviceInfoModel.h"
 
+#import <UIKit/UIKit.h>
+
 #import "MKMacroDefines.h"
 
 #import "MKAGInterface.h"
+
+#import "MKLoRaUpdateController.h"
+#import "MKLoRaDebuggerController.h"
+
+#import "MKAGUpdateModel.h"
+#import "MKAGDebuggerModel.h"
+#import "MKAGBatteryConsumptionController.h"
+#import "MKAGSelftestController.h"
 
 @interface MKAGDeviceInfoModel ()
 
@@ -56,6 +66,33 @@
             sucBlock();
         });
     });
+}
+
+#pragma mark - MKLoRaDeviceInfoPageProtocol
+
+- (BOOL)deviceInfoPageShouldHandleFirmwareTap {
+    MKLoRaUpdateController *vc = [[MKLoRaUpdateController alloc] init];
+    vc.protocol = [[MKAGUpdateModel alloc] init];
+    [self.deviceInfoController.navigationController pushViewController:vc animated:YES];
+    return YES;
+}
+
+- (void)deviceInfoPageDidSelectBatteryConsumption {
+    MKAGBatteryConsumptionController *vc = [[MKAGBatteryConsumptionController alloc] init];
+    [self.deviceInfoController.navigationController pushViewController:vc animated:YES];
+}
+
+- (void)deviceInfoPageDidSelectDebuggerWithMacAddress:(NSString *)macAddress {
+    MKLoRaDebuggerController *vc = [[MKLoRaDebuggerController alloc] init];
+    MKAGDebuggerModel *debuggerModel = [[MKAGDebuggerModel alloc] init];
+    debuggerModel.macAddress = macAddress;
+    vc.protocol = debuggerModel;
+    [self.deviceInfoController.navigationController pushViewController:vc animated:YES];
+}
+
+- (void)deviceInfoPageDidTripleTap {
+    MKAGSelftestController *vc = [[MKAGSelftestController alloc] init];
+    [self.deviceInfoController.navigationController pushViewController:vc animated:YES];
 }
 
 #pragma mark - interface

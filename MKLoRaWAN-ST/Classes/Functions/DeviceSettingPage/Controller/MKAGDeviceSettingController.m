@@ -34,7 +34,8 @@
 
 #import "MKSTSynDataModel.h"
 #import "MKAGIndicatorSettingsController.h"
-#import "MKAGDeviceInfoController.h"
+#import "MKLoRaDeviceInfoController.h"
+#import "MKAGDeviceInfoModel.h"
 #import "MKAGOnOffSettingsController.h"
 
 @interface MKAGDeviceSettingController ()<UITableViewDelegate,
@@ -140,7 +141,10 @@ MKTextFieldCellDelegate>
     }
     if (indexPath.section == 7 && indexPath.row == 0) {
         //Device Info
-        MKAGDeviceInfoController *vc = [[MKAGDeviceInfoController alloc] init];
+        MKLoRaDeviceInfoController *vc = [[MKLoRaDeviceInfoController alloc] init];
+        MKAGDeviceInfoModel *model = [[MKAGDeviceInfoModel alloc] init];
+        model.deviceInfoController = vc;
+        vc.protocol = model;
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
